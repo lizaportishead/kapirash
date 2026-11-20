@@ -1,0 +1,165 @@
+{
+ "sections": [
+  {
+   "title": "Meaning",
+   "icon": "idea",
+   "about": "What happens in the video",
+   "questions": [
+    {
+     "q": "Which capital does the mother ask about first?",
+     "o": [
+      "Brazil",
+      "France",
+      "Italy",
+      "Japan"
+     ],
+     "a": 0,
+     "e": "In the video: \"koji je glavni grad Brazila\" — what is the capital of Brazil."
+    },
+    {
+     "q": "What does the son answer about the First World War?",
+     "o": [
+      "from 1914 to 1980",
+      "from 1939 to 1945",
+      "from 1900 to 1910",
+      "he does not answer"
+     ],
+     "a": 0,
+     "e": "In the video: \"Od 1914 do 1980\" — from 1914 to 1980 (wrong)."
+    },
+    {
+     "q": "How does the son define the equator?",
+     "o": [
+      "an imaginary line dividing the earth",
+      "a river in Africa",
+      "a high mountain",
+      "an ocean current"
+     ],
+     "a": 0,
+     "e": "In the video: \"Zamišljena linija koja deli zemlju na dva dela\" — an imaginary line that divides the earth into two parts."
+    },
+    {
+     "q": "Why does the mother think knowledge matters?",
+     "o": [
+      "so as not to embarrass himself on a date",
+      "to pass an exam",
+      "to find a job",
+      "to become a teacher"
+     ],
+     "a": 0,
+     "e": "In the video: \"nećeš da znaš, obrukaćeš se\" — you will not know, you will embarrass yourself."
+    }
+   ]
+  },
+  {
+   "title": "Vocabulary",
+   "icon": "translate",
+   "about": "Words from the video and their translations",
+   "questions": [
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "A šta je *ekvator*?",
+     "o": [
+      "equator",
+      "pole",
+      "ocean",
+      "continent"
+     ],
+     "a": 0,
+     "e": "Ekvator — the equator."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Ne interesuje me, *gledam* nešto.",
+     "o": [
+      "I watch",
+      "I read",
+      "I eat",
+      "I listen"
+     ],
+     "a": 0,
+     "e": "Gledati — to watch."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Ajde bre, pa kako te *smaram*?",
+     "o": [
+      "I annoy",
+      "I love",
+      "I teach",
+      "I hear"
+     ],
+     "a": 0,
+     "e": "Smarati — to annoy."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "A ako sutra ideš sa devojkom na *dejt*,",
+     "o": [
+      "date",
+      "job",
+      "seaside",
+      "concert"
+     ],
+     "a": 0,
+     "e": "Dejt — a date (from English)."
+    }
+   ]
+  },
+  {
+   "title": "Grammar",
+   "icon": "puzzle",
+   "about": "Cases and prepositions",
+   "questions": [
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Željko, koji je glavni grad ___?",
+     "o": [
+      "Brazila",
+      "Brazil",
+      "Brazilu",
+      "Brazilom"
+     ],
+     "a": 0,
+     "e": "Genitive: the capital of what? — Brazila."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "A kada je bio ___ svetski rat?",
+     "o": [
+      "Prvi",
+      "Prva",
+      "Prvo",
+      "Prvog"
+     ],
+     "a": 0,
+     "e": "Agrees with rat (masc.): Prvi svetski rat."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Zamišljena linija koja deli zemlju na dva ___.",
+     "o": [
+      "dela",
+      "deo",
+      "delu",
+      "delom"
+     ],
+     "a": 0,
+     "e": "After dva — genitive singular: dva dela."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Valjda moraš da znaš ___ kulturu, bre, dete.",
+     "o": [
+      "opštu",
+      "opšta",
+      "opšte",
+      "opštoj"
+     ],
+     "a": 0,
+     "e": "Accusative feminine: opštu kulturu."
+    }
+   ]
+  }
+ ]
+}

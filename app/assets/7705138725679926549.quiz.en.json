@@ -1,0 +1,165 @@
+{
+ "sections": [
+  {
+   "title": "Meaning",
+   "icon": "idea",
+   "about": "What happens in the video",
+   "questions": [
+    {
+     "q": "How tall a guy does the girl want?",
+     "o": [
+      "170",
+      "180",
+      "190",
+      "200"
+     ],
+     "a": 2,
+     "e": "In the video: \"Koliko visok? 190\" — how tall? 190."
+    },
+    {
+     "q": "What does the girl mean by \"dangerous\"?",
+     "o": [
+      "being the boss in town",
+      "having a car",
+      "fighting",
+      "wearing black"
+     ],
+     "a": 0,
+     "e": "In the video: \"Da bude glavni u gradu\" — that he is the boss in town."
+    },
+    {
+     "q": "What red flag in a boyfriend does the girl name?",
+     "o": [
+      "too jealous",
+      "too tall",
+      "too quiet",
+      "too rich"
+     ],
+     "a": 0,
+     "e": "In the video: \"Da je previše ljubomoran\" — that he is too jealous."
+    },
+    {
+     "q": "What red flag in a girlfriend does the guy name?",
+     "o": [
+      "goes out a lot with her best friend",
+      "spends a lot",
+      "gets up late",
+      "does not cook"
+     ],
+     "a": 0,
+     "e": "In the video: \"Da previše izlazi sa najboljim drugom\" — that she goes out too much with her best friend."
+    }
+   ]
+  },
+  {
+   "title": "Vocabulary",
+   "icon": "translate",
+   "about": "Words from the video and their translations",
+   "questions": [
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Koji je tvoj *tip* momka?",
+     "o": [
+      "type",
+      "colour",
+      "age",
+      "city"
+     ],
+     "a": 0,
+     "e": "Tip — type."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Da je onako *niža* od mene, da je plavuša.",
+     "o": [
+      "shorter",
+      "taller",
+      "older",
+      "smarter"
+     ],
+     "a": 0,
+     "e": "Niža — shorter (fem.)."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Pa mogu da budem *glavni*.",
+     "o": [
+      "the boss",
+      "kind",
+      "tall",
+      "brave"
+     ],
+     "a": 0,
+     "e": "Glavni — main, the boss."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Da previše *izlazi* sa najboljim drugom.",
+     "o": [
+      "goes out",
+      "quarrels",
+      "works",
+      "lives"
+     ],
+     "a": 0,
+     "e": "Izlaziti — to go out."
+    }
+   ]
+  },
+  {
+   "title": "Grammar",
+   "icon": "puzzle",
+   "about": "Cases and prepositions",
+   "questions": [
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Da li si ti ___, dečko?",
+     "o": [
+      "opasan",
+      "opasna",
+      "opasno",
+      "opasni"
+     ],
+     "a": 0,
+     "e": "Agrees with ti (masc.): opasan."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Šta ti voliš kod ___?",
+     "o": [
+      "devojaka",
+      "devojke",
+      "devojkama",
+      "devojku"
+     ],
+     "a": 0,
+     "e": "Kod + genitive plural: kod devojaka."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Da previše izlazi sa najboljim ___.",
+     "o": [
+      "drugom",
+      "drug",
+      "druga",
+      "drugu"
+     ],
+     "a": 0,
+     "e": "Sa + instrumental: sa drugom."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Da li imaš najboljeg ___?",
+     "o": [
+      "druga",
+      "drug",
+      "drugu",
+      "drugom"
+     ],
+     "a": 0,
+     "e": "Imati + accusative (animate): najboljeg druga."
+    }
+   ]
+  }
+ ]
+}

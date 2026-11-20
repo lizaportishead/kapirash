@@ -1,0 +1,165 @@
+{
+ "sections": [
+  {
+   "title": "Meaning",
+   "icon": "idea",
+   "about": "What happens in the video",
+   "questions": [
+    {
+     "q": "What does the first man ask his friend?",
+     "o": [
+      "whether he is free tomorrow",
+      "whether he has a car",
+      "when he is leaving",
+      "how much a house costs"
+     ],
+     "a": 0,
+     "e": "In the video: \"jesi slobodan sutra pre podne\" — are you free tomorrow morning."
+    },
+    {
+     "q": "Where does the friend say he is going tomorrow?",
+     "o": [
+      "to Belgrade for a check-up",
+      "to the seaside",
+      "to Novi Sad",
+      "to Niš"
+     ],
+     "a": 0,
+     "e": "In the video: \"idem do BG na neki pregled sutra\" — I am going to Belgrade for a check-up tomorrow."
+    },
+    {
+     "q": "Why did the first man want to invite his friend to dinner?",
+     "o": [
+      "he bought a car",
+      "it is his birthday",
+      "he got a job",
+      "he got married"
+     ],
+     "a": 0,
+     "e": "In the video: \"zato što sam kupio auto\" — because I bought a car."
+    },
+    {
+     "q": "What does the first man really need?",
+     "o": [
+      "to have his firewood moved",
+      "to paint a fence",
+      "to fix a car",
+      "help moving house"
+     ],
+     "a": 0,
+     "e": "In the video: \"treba da mi prebaciš drva\" — you have to move my firewood."
+    }
+   ]
+  },
+  {
+   "title": "Vocabulary",
+   "icon": "translate",
+   "about": "Words from the video and their translations",
+   "questions": [
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Ej, jesi *slobodan* sutra pre podne?",
+     "o": [
+      "free",
+      "busy",
+      "ill",
+      "ready"
+     ],
+     "a": 0,
+     "e": "Slobodan — free."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Aaa, mogu ja sutra uveče, mogu, *otkazaću* ja pregled.",
+     "o": [
+      "I will cancel",
+      "I will do",
+      "I will buy",
+      "I will move"
+     ],
+     "a": 0,
+     "e": "Otkazati — to cancel."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Tačno sam znao da *lažeš* i da ne ideš u BG.",
+     "o": [
+      "you lie",
+      "you sleep",
+      "you run",
+      "you cry"
+     ],
+     "a": 0,
+     "e": "Lagati — to lie."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "E pa ne idemo na večeru, nego treba da mi prebaciš *drva*.",
+     "o": [
+      "firewood",
+      "water",
+      "stones",
+      "furniture"
+     ],
+     "a": 0,
+     "e": "Drva — firewood."
+    }
+   ]
+  },
+  {
+   "title": "Grammar",
+   "icon": "puzzle",
+   "about": "Cases and prepositions",
+   "questions": [
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Ej, jesi slobodan sutra pre ___?",
+     "o": [
+      "podne",
+      "podneva",
+      "podnevu",
+      "podnem"
+     ],
+     "a": 0,
+     "e": "Fixed phrase: pre podne — before noon."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Eee, pa idem do BG na neki ___ sutra, što?",
+     "o": [
+      "pregled",
+      "pregleda",
+      "pregledu",
+      "pregledom"
+     ],
+     "a": 0,
+     "e": "Where to? — accusative: na pregled."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "E, stvarno šteta, hteo sam da te ___ večerom zato što sam kupio auto.",
+     "o": [
+      "častim",
+      "častio",
+      "časti",
+      "častiš"
+     ],
+     "a": 0,
+     "e": "Da + present, 1st person: da te častim."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Sad ne možeš da mi kažeš ne, znam da ne ___ ništa.",
+     "o": [
+      "radiš",
+      "radi",
+      "radim",
+      "rade"
+     ],
+     "a": 0,
+     "e": "2nd person singular: ti radiš."
+    }
+   ]
+  }
+ ]
+}

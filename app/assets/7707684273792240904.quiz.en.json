@@ -1,0 +1,165 @@
+{
+ "sections": [
+  {
+   "title": "Meaning",
+   "icon": "idea",
+   "about": "What happens in the video",
+   "questions": [
+    {
+     "q": "When did she buy the ticket?",
+     "o": [
+      "three hours before the start",
+      "a week ago",
+      "yesterday",
+      "a month ago"
+     ],
+     "a": 0,
+     "e": "In the video: \"tri sata pre nego što koncert treba da počne\" — three hours before the concert starts."
+    },
+    {
+     "q": "What does she regret?",
+     "o": [
+      "that she will not be bald",
+      "that she is late",
+      "that the ticket is expensive",
+      "that she did not take a friend"
+     ],
+     "a": 0,
+     "e": "In the video: \"jedino što mi je žao je što neće biti ćelava\" — the only thing I regret is that I will not be bald."
+    },
+    {
+     "q": "Why does it \"serve her right\"?",
+     "o": [
+      "she does everything at the last moment",
+      "she lost money",
+      "she did not listen to friends",
+      "she did not sleep"
+     ],
+     "a": 0,
+     "e": "In the video: \"kada sve radim u posljednjem trenutku\" — when I do everything at the last moment."
+    },
+    {
+     "q": "What is she looking forward to?",
+     "o": [
+      "seeing all the bald ones",
+      "eating",
+      "leaving",
+      "sleeping"
+     ],
+     "a": 0,
+     "e": "In the video: \"jedva čekam da vidim sve ćelave\" — I cannot wait to see all the bald ones."
+    }
+   ]
+  },
+  {
+   "title": "Vocabulary",
+   "icon": "translate",
+   "about": "Words from the video and their translations",
+   "questions": [
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Ja sam *kartu* za Pitbullov koncert kupila sada",
+     "o": [
+      "ticket",
+      "car",
+      "hat",
+      "jacket"
+     ],
+     "a": 0,
+     "e": "Karta — a ticket."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "i *jedino* što mi je žao je što neće biti ćelava",
+     "o": [
+      "the only thing",
+      "the main thing",
+      "the last thing",
+      "the first thing"
+     ],
+     "a": 0,
+     "e": "Jedino — the only thing."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Tako mi i treba kada sve radim u posljednjem *trenutku*",
+     "o": [
+      "moment",
+      "city",
+      "year",
+      "house"
+     ],
+     "a": 0,
+     "e": "Trenutak — a moment."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "i nadam se da ćete mi *oprostiti*",
+     "o": [
+      "forgive",
+      "forget",
+      "give",
+      "buy"
+     ],
+     "a": 0,
+     "e": "Oprostiti — to forgive."
+    }
+   ]
+  },
+  {
+   "title": "Grammar",
+   "icon": "puzzle",
+   "about": "Cases and prepositions",
+   "questions": [
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Ja sam kartu za Pitbullov ___ kupila sada",
+     "o": [
+      "koncert",
+      "koncerta",
+      "koncertu",
+      "koncertom"
+     ],
+     "a": 0,
+     "e": "Za + accusative: za koncert."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "tri sata pre nego što koncert treba da ___",
+     "o": [
+      "počne",
+      "počeo",
+      "počinjanje",
+      "počinjem"
+     ],
+     "a": 0,
+     "e": "Da + present, 3rd person: da počne."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Tako mi i treba kada sve radim u ___ trenutku",
+     "o": [
+      "posljednjem",
+      "posljednji",
+      "posljednje",
+      "posljednjeg"
+     ],
+     "a": 0,
+     "e": "Locative: u posljednjem trenutku."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "i jedva čekam da ___ sve ćelave",
+     "o": [
+      "vidim",
+      "vidiš",
+      "vidi",
+      "videti"
+     ],
+     "a": 0,
+     "e": "Da + present, 1st person: da vidim."
+    }
+   ]
+  }
+ ]
+}

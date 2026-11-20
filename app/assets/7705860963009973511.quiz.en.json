@@ -1,0 +1,165 @@
+{
+ "sections": [
+  {
+   "title": "Meaning",
+   "icon": "idea",
+   "about": "What happens in the video",
+   "questions": [
+    {
+     "q": "Where did the girl take her friend?",
+     "o": [
+      "to a dinner with her friend's favourite food",
+      "to the cinema",
+      "to the theatre",
+      "to the park"
+     ],
+     "a": 0,
+     "e": "In the video: \"ja sam je izvela na večeru i to na njenu omiljenu hranu\" — I took her out to dinner, to her favourite food."
+    },
+    {
+     "q": "Who is the gossip mostly about?",
+     "o": [
+      "about guys",
+      "about teachers",
+      "about neighbours",
+      "about bloggers"
+     ],
+     "a": 0,
+     "e": "In the video: \"to se uglavnom odnosi na momke\" — it is mostly about guys."
+    },
+    {
+     "q": "What is sake?",
+     "o": [
+      "Japanese rakija",
+      "wine",
+      "tea",
+      "beer"
+     ],
+     "a": 0,
+     "e": "In the video: \"to je japanska rakija\" — it is Japanese rakija."
+    },
+    {
+     "q": "How does the gossip party end?",
+     "o": [
+      "taking photos",
+      "dancing",
+      "sleep",
+      "an argument"
+     ],
+     "a": 0,
+     "e": "In the video: \"a to je slikanje\" — and that is taking photos."
+    }
+   ]
+  },
+  {
+   "title": "Vocabulary",
+   "icon": "translate",
+   "about": "Words from the video and their translations",
+   "questions": [
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Moram da kažem da su ove šrimp kuglice bile *preukusne*",
+     "o": [
+      "delicious",
+      "cold",
+      "spicy",
+      "expensive"
+     ],
+     "a": 0,
+     "e": "Preukusan — delicious."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Nije me zaustavljalo ni to što ne znam da koristim *štapiće*",
+     "o": [
+      "chopsticks",
+      "fork",
+      "spoon",
+      "knife"
+     ],
+     "a": 0,
+     "e": "Štapić — a stick, chopstick."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "I nakon što smo se najele i *ispričale* sve što nam se desilo minimum pet puta",
+     "o": [
+      "told",
+      "forgot",
+      "ate",
+      "lost"
+     ],
+     "a": 0,
+     "e": "Ispričati — to tell."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "I danas idete na jedan *trač* parti sa nama",
+     "o": [
+      "gossip",
+      "tea",
+      "dance",
+      "sports"
+     ],
+     "a": 0,
+     "e": "Trač — gossip."
+    }
+   ]
+  },
+  {
+   "title": "Grammar",
+   "icon": "puzzle",
+   "about": "Cases and prepositions",
+   "questions": [
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "I danas idete na jedan trač parti ___ nama",
+     "o": [
+      "sa",
+      "za",
+      "kod",
+      "bez"
+     ],
+     "a": 0,
+     "e": "Sa + instrumental: sa nama — with us."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "A pošto momci nisu dobri, ja sam je izvela na ___ i to na njenu omiljenu hranu.",
+     "o": [
+      "večeru",
+      "večera",
+      "večere",
+      "večeri"
+     ],
+     "a": 0,
+     "e": "Where to? — accusative: na večeru."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "i to na ___ omiljenu hranu",
+     "o": [
+      "njenu",
+      "njena",
+      "njene",
+      "njoj"
+     ],
+     "a": 0,
+     "e": "Accusative feminine: njenu hranu."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "postoji samo jedan način da se ___ trač partija",
+     "o": [
+      "završi",
+      "završio",
+      "završiti",
+      "završen"
+     ],
+     "a": 0,
+     "e": "Da + present, 3rd person: da se završi."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "sections": [
+  {
+   "title": "Смысл",
+   "icon": "idea",
+   "about": "Что происходит в ролике",
+   "questions": [
+    {
+     "q": "Кто угадывает сербские слова?",
+     "o": [
+      "кореец",
+      "японец",
+      "турок",
+      "немец"
+     ],
+     "a": 0,
+     "e": "В ролике: «Korejac pogađa srpske reči» — кореец угадывает сербские слова."
+    },
+    {
+     "q": "Что значит «džabalebaroš»?",
+     "o": [
+      "бездельник, сидящий по кафе",
+      "учитель",
+      "повар",
+      "водитель"
+     ],
+     "a": 0,
+     "e": "В ролике: «neko ko tipa po ceo dan sedi po kafićima i ne radi ništa» — тот, кто целый день сидит по кафе и ничего не делает."
+    },
+    {
+     "q": "Почему герой закрыл окна?",
+     "o": [
+      "ему сказали, что сквозняк",
+      "шёл дождь",
+      "было шумно",
+      "стало жарко"
+     ],
+     "a": 0,
+     "e": "В ролике: «i onda kaže, jao, promaja» — а она говорит: ой, сквозняк."
+    },
+    {
+     "q": "Что значит слово «šalabajzer»?",
+     "o": [
+      "ненадёжный человек",
+      "хороший друг",
+      "учитель",
+      "сосед"
+     ],
+     "a": 0,
+     "e": "В ролике: «To je kao neka nepouzdana osoba» — это что-то вроде ненадёжного человека."
+    }
+   ]
+  },
+  {
+   "title": "Лексика",
+   "icon": "translate",
+   "about": "Слова из ролика и их перевод",
+   "questions": [
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Džabalebaroš znači neko ko tipa po ceo dan sedi po *kafićima* i ne radi ništa.",
+     "o": [
+      "кафе",
+      "школам",
+      "улицам",
+      "домам"
+     ],
+     "a": 0,
+     "e": "Kafić — кафе."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "To je kao neka *nepouzdana* osoba, ne možeš da mu veruješ.",
+     "o": [
+      "ненадёжная",
+      "умная",
+      "красивая",
+      "старая"
+     ],
+     "a": 0,
+     "e": "Nepouzdan — ненадёжный."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Neki bi mi rekli da sam *korenski* udbaš.",
+     "o": [
+      "стопроцентный",
+      "бывший",
+      "молодой",
+      "одинокий"
+     ],
+     "a": 0,
+     "e": "Korenski — коренной, до мозга костей."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Znaš, hteo sam da otvorim *prozore* i onda kaže, jao, promaja.",
+     "o": [
+      "окна",
+      "двери",
+      "шкафы",
+      "коробки"
+     ],
+     "a": 0,
+     "e": "Prozor — окно."
+    }
+   ]
+  },
+  {
+   "title": "Грамматика",
+   "icon": "puzzle",
+   "about": "Падежи и предлоги",
+   "questions": [
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Džabalebaroš znači neko ko tipa po ceo ___ sedi po kafićima i ne radi ništa.",
+     "o": [
+      "dan",
+      "dana",
+      "danu",
+      "danom"
+     ],
+     "a": 0,
+     "e": "Po ceo dan — весь день (винительный)."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Znaš, hteo sam da otvorim ___ i onda kaže, jao, promaja.",
+     "o": [
+      "prozore",
+      "prozora",
+      "prozorom",
+      "prozoru"
+     ],
+     "a": 0,
+     "e": "Винительный мн. ч.: otvoriti prozore."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "I onda sam morao da ___ prozore.",
+     "o": [
+      "zatvorim",
+      "zatvorio",
+      "zatvaranje",
+      "zatvori"
+     ],
+     "a": 0,
+     "e": "Morati da + настоящее: da zatvorim."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Neki bi mi rekli da ___ korenski udbaš.",
+     "o": [
+      "sam",
+      "je",
+      "si",
+      "smo"
+     ],
+     "a": 0,
+     "e": "Da sam — «что я»."
+    }
+   ]
+  }
+ ]
+}

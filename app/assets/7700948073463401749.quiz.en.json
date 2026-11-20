@@ -1,0 +1,165 @@
+{
+ "sections": [
+  {
+   "title": "Meaning",
+   "icon": "idea",
+   "about": "What happens in the video",
+   "questions": [
+    {
+     "q": "What has to be calculated?",
+     "o": [
+      "divide 30 by a half and add 10",
+      "30 times 2",
+      "30 minus 10",
+      "half of 30"
+     ],
+     "a": 0,
+     "e": "In the video: \"Ako 30 podeliš sa pola i dodaš 10\" — if you divide 30 by a half and add 10."
+    },
+    {
+     "q": "What is the correct answer?",
+     "o": [
+      "70",
+      "25",
+      "15",
+      "40"
+     ],
+     "a": 0,
+     "e": "In the video: \"Ako 30 podeliš sa pola i dodaš 10, koliko je to? 70\" — if you divide 30 by a half and add 10, how much is that? 70."
+    },
+    {
+     "q": "Which wrong answers are given first?",
+     "o": [
+      "15 and 25",
+      "100 and 200",
+      "0 and 1",
+      "50 and 60"
+     ],
+     "a": 0,
+     "e": "In the video: \"15. 25.\" — 15, 25."
+    },
+    {
+     "q": "What does the second participant ask to clarify?",
+     "o": [
+      "half of what",
+      "how much time",
+      "whose question",
+      "where the answer is"
+     ],
+     "a": 0,
+     "e": "In the video: \"Pola čega, moraš mi razjasniti\" — half of what, you have to clarify for me."
+    }
+   ]
+  },
+  {
+   "title": "Vocabulary",
+   "icon": "translate",
+   "about": "Words from the video and their translations",
+   "questions": [
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Pet *sekundi*.",
+     "o": [
+      "seconds",
+      "minutes",
+      "hours",
+      "days"
+     ],
+     "a": 0,
+     "e": "Sekunda — second; pet sekundi — five seconds."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Okej, bravo, bravo, *doktore*.",
+     "o": [
+      "doctor",
+      "friend",
+      "teacher",
+      "boss"
+     ],
+     "a": 0,
+     "e": "Doktore — vocative of doktor."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Lepo je *znao*, bravo.",
+     "o": [
+      "knew",
+      "saw",
+      "waited",
+      "said"
+     ],
+     "a": 0,
+     "e": "Znati — to know."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Da, brate, ali mislio sam da me *zafrkavaš*.",
+     "o": [
+      "you tease",
+      "you love",
+      "you teach",
+      "you listen to"
+     ],
+     "a": 0,
+     "e": "Zafrkavati — to tease."
+    }
+   ]
+  },
+  {
+   "title": "Grammar",
+   "icon": "puzzle",
+   "about": "Cases and prepositions",
+   "questions": [
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Ako 30 ___ sa pola i dodaš 10, koliko je to?",
+     "o": [
+      "podeliš",
+      "podelim",
+      "podeli",
+      "podeliti"
+     ],
+     "a": 0,
+     "e": "2nd person singular: ti podeliš."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Pola čega, moraš mi ___.",
+     "o": [
+      "razjasniti",
+      "razjasnim",
+      "razjasnio",
+      "razjasni"
+     ],
+     "a": 0,
+     "e": "Moraš + infinitive: razjasniti."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Uzmi da ti ___.",
+     "o": [
+      "kažem",
+      "kažeš",
+      "kaže",
+      "kazati"
+     ],
+     "a": 0,
+     "e": "Da + present, 1st person: da ti kažem."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Lepo je ___, bravo.",
+     "o": [
+      "znao",
+      "znala",
+      "znalo",
+      "znati"
+     ],
+     "a": 0,
+     "e": "Past masc.: je znao."
+    }
+   ]
+  }
+ ]
+}
