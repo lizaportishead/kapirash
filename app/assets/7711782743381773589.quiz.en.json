@@ -1,0 +1,165 @@
+{
+ "sections": [
+  {
+   "title": "Meaning",
+   "icon": "idea",
+   "about": "What happens in the video",
+   "questions": [
+    {
+     "q": "What did the girl say she left in the car?",
+     "o": [
+      "a bag",
+      "a phone",
+      "a ring",
+      "a necklace"
+     ],
+     "a": 3,
+     "e": "In the video: \"zaboravila sam jednu ogrlicu u kolima\" — I left a necklace in the car."
+    },
+    {
+     "q": "What does she tell the customer?",
+     "o": [
+      "that the ring is cheap",
+      "that the shop is closed",
+      "that they have 11 fingers",
+      "that there is a discount"
+     ],
+     "a": 2,
+     "e": "In the video: \"da li ste znali da imate 11 prstiju\" — did you know you have 11 fingers?"
+    },
+    {
+     "q": "What does she promise to do?",
+     "o": [
+      "call later",
+      "give a refund",
+      "show it now",
+      "leave"
+     ],
+     "a": 2,
+     "e": "In the video: \"Sada ću da vam pokažem\" — I will show you now."
+    },
+    {
+     "q": "What is she asked at the end?",
+     "o": [
+      "where the car is",
+      "how she did it",
+      "how much it is",
+      "who the manager is"
+     ],
+     "a": 1,
+     "e": "In the video: \"Kako si to uradila\" — how did you do that?"
+    }
+   ]
+  },
+  {
+   "title": "Vocabulary",
+   "icon": "translate",
+   "about": "Words from the video and their translations",
+   "questions": [
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "E, *zaboravila* sam jednu ogrlicu u kolima",
+     "o": [
+      "forgot",
+      "bought",
+      "sold",
+      "found"
+     ],
+     "a": 0,
+     "e": "Zaboraviti — to forget."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Dobar dan, da li ste znali da imate 11 *prstiju*?",
+     "o": [
+      "fingers",
+      "rings",
+      "hands",
+      "teeth"
+     ],
+     "a": 0,
+     "e": "Prst — a finger."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Sada ću da vam *pokažem*.",
+     "o": [
+      "tell",
+      "sell",
+      "give",
+      "show"
+     ],
+     "a": 3,
+     "e": "Pokazati — to show."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "ova 3 ćemo da *ostavimo* za kasnije",
+     "o": [
+      "throw away",
+      "buy",
+      "leave",
+      "count"
+     ],
+     "a": 2,
+     "e": "Ostaviti — to leave."
+    }
+   ]
+  },
+  {
+   "title": "Grammar",
+   "icon": "puzzle",
+   "about": "Cases and prepositions",
+   "questions": [
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "E, zaboravila sam jednu ogrlicu u ___",
+     "o": [
+      "kola",
+      "kolu",
+      "kolima",
+      "kolom"
+     ],
+     "a": 2,
+     "e": "U + locative: u kolima (plural)."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "da li ste znali da imate 11 ___?",
+     "o": [
+      "prst",
+      "prstiju",
+      "prsta",
+      "prsti"
+     ],
+     "a": 1,
+     "e": "After 11 — genitive plural: prstiju."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Znači imamo 1, 2, ova 3 ćemo da ostavimo za ___",
+     "o": [
+      "kasnije",
+      "kasni",
+      "kasnom",
+      "kasno"
+     ],
+     "a": 0,
+     "e": "Za kasnije — for later."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Kako si to ___?",
+     "o": [
+      "uradila",
+      "uradio",
+      "uradilo",
+      "uraditi"
+     ],
+     "a": 0,
+     "e": "Addressing a woman: si uradila."
+    }
+   ]
+  }
+ ]
+}

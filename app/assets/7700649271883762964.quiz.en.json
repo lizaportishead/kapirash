@@ -1,0 +1,165 @@
+{
+ "sections": [
+  {
+   "title": "Meaning",
+   "icon": "idea",
+   "about": "What happens in the video",
+   "questions": [
+    {
+     "q": "How long have the girls been friends?",
+     "o": [
+      "five years",
+      "a year",
+      "a week",
+      "five months"
+     ],
+     "a": 3,
+     "e": "In the video: \"Pet meseci\" — five months."
+    },
+    {
+     "q": "What secret does the first girl reveal?",
+     "o": [
+      "that she cheated",
+      "that she is moving",
+      "that her friend's boyfriend was texting her",
+      "that she lost money"
+     ],
+     "a": 2,
+     "e": "In the video: \"on je meni pisao\" — he was writing to me."
+    },
+    {
+     "q": "What does the second girl answer?",
+     "o": [
+      "she is glad",
+      "she does not believe it",
+      "that she had been texting her friend's boyfriend",
+      "she is leaving"
+     ],
+     "a": 2,
+     "e": "In the video: \"Ja sam pisala sa tvojim\" — I was texting yours."
+    },
+    {
+     "q": "What does the host say at the end?",
+     "o": [
+      "that they made up",
+      "that he broke a friendship",
+      "that the contest is over",
+      "that they are sisters"
+     ],
+     "a": 1,
+     "e": "In the video: \"sad sam rasturio prijateljstvo\" — now I broke a friendship."
+    }
+   ]
+  },
+  {
+   "title": "Vocabulary",
+   "icon": "translate",
+   "about": "Words from the video and their translations",
+   "questions": [
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Reci mi najveću *tajnu* koju nisi rekla drugarici.",
+     "o": [
+      "secret",
+      "joke",
+      "song",
+      "request"
+     ],
+     "a": 0,
+     "e": "Tajna — a secret."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Ali bilo mi je jako *glupo* da ti kažem",
+     "o": [
+      "awkward",
+      "fun",
+      "easy",
+      "scary"
+     ],
+     "a": 0,
+     "e": "Glupo mi je — I feel awkward."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Ja sam pisala sa tvojim, baš si ispala *dvolična*.",
+     "o": [
+      "kind",
+      "brave",
+      "cheerful",
+      "two-faced"
+     ],
+     "a": 3,
+     "e": "Dvoličan — two-faced."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Ok, ok, *rasturam* veze",
+     "o": [
+      "create",
+      "look for",
+      "break up",
+      "count"
+     ],
+     "a": 2,
+     "e": "Rasturati — to break up."
+    }
+   ]
+  },
+  {
+   "title": "Grammar",
+   "icon": "puzzle",
+   "about": "Cases and prepositions",
+   "questions": [
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Reci mi najveću tajnu koju nisi rekla ___.",
+     "o": [
+      "drugarica",
+      "drugaricu",
+      "drugarici",
+      "drugaricom"
+     ],
+     "a": 2,
+     "e": "To whom? — dative: drugarici."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Pa, dok si bila sa ___, i kad si bila s Pavlom kod njega",
+     "o": [
+      "Marko",
+      "Markom",
+      "Marka",
+      "Marku"
+     ],
+     "a": 1,
+     "e": "Sa + instrumental: sa Markom."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Nije do mene, to je do tvog ___.",
+     "o": [
+      "dečka",
+      "dečko",
+      "dečku",
+      "dečkom"
+     ],
+     "a": 0,
+     "e": "Do + genitive: do tvog dečka."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Koliko dugo se ___?",
+     "o": [
+      "družite",
+      "družim",
+      "druži",
+      "družio"
+     ],
+     "a": 0,
+     "e": "2nd pl.: vi se družite."
+    }
+   ]
+  }
+ ]
+}

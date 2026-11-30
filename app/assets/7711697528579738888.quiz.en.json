@@ -1,0 +1,165 @@
+{
+ "sections": [
+  {
+   "title": "Meaning",
+   "icon": "idea",
+   "about": "What happens in the video",
+   "questions": [
+    {
+     "q": "Who does the girl talk about first?",
+     "o": [
+      "about her mum",
+      "about a teacher",
+      "about a neighbour",
+      "about her friend's ex"
+     ],
+     "a": 3,
+     "e": "In the video: \"Pa ovog tvog\" — that guy of yours."
+    },
+    {
+     "q": "What does the friend say about him at first?",
+     "o": [
+      "she misses him",
+      "she calls him",
+      "he does not interest her anymore",
+      "he is sweet"
+     ],
+     "a": 2,
+     "e": "In the video: \"mene više ne interesuje\" — he does not interest me anymore."
+    },
+    {
+     "q": "Who was the ex with?",
+     "o": [
+      "with a friend",
+      "with his mum",
+      "with some blonde",
+      "alone"
+     ],
+     "a": 2,
+     "e": "In the video: \"neka plavuša\" — some blonde."
+    },
+    {
+     "q": "Where were they?",
+     "o": [
+      "in a café",
+      "in the Kills shop because of sales",
+      "at the cinema",
+      "at the beach"
+     ],
+     "a": 1,
+     "e": "In the video: \"U Kills radnji su bili\" — they were in the Kills shop."
+    }
+   ]
+  },
+  {
+   "title": "Vocabulary",
+   "icon": "translate",
+   "about": "Words from the video and their translations",
+   "questions": [
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Ne stvarno, nemoj više da mi ga *spominješ*.",
+     "o": [
+      "mention",
+      "call",
+      "buy",
+      "look for"
+     ],
+     "a": 0,
+     "e": "Spominjati — to mention."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Ne znam ko je, ali neka *plavuša*.",
+     "o": [
+      "blonde",
+      "brunette",
+      "saleswoman",
+      "neighbour"
+     ],
+     "a": 0,
+     "e": "Plavuša — a blonde."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Ima 30% *popusta* na sve proizvode",
+     "o": [
+      "tax",
+      "choice",
+      "debt",
+      "discount"
+     ],
+     "a": 3,
+     "e": "Popust — discount."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Lepo je on mene *zamenio*.",
+     "o": [
+      "called",
+      "forgave",
+      "replaced",
+      "forgot"
+     ],
+     "a": 2,
+     "e": "Zameniti — to replace."
+    }
+   ]
+  },
+  {
+   "title": "Grammar",
+   "icon": "puzzle",
+   "about": "Cases and prepositions",
+   "questions": [
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Znaš ___ sam vidjela?",
+     "o": [
+      "ko",
+      "kome",
+      "koga",
+      "kim"
+     ],
+     "a": 2,
+     "e": "Accusative animate: koga."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "S ___ je bio?",
+     "o": [
+      "ko",
+      "kim",
+      "koga",
+      "kome"
+     ],
+     "a": 1,
+     "e": "S + instrumental: s kim."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "40% popusta na ovu kremu za ___.",
+     "o": [
+      "ruke",
+      "ruka",
+      "rukama",
+      "ruci"
+     ],
+     "a": 0,
+     "e": "Za + accusative: za ruke."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "U Kills ___ su bili",
+     "o": [
+      "radnji",
+      "radnja",
+      "radnju",
+      "radnjom"
+     ],
+     "a": 0,
+     "e": "Where? — locative: u radnji."
+    }
+   ]
+  }
+ ]
+}

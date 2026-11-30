@@ -1,0 +1,165 @@
+{
+ "sections": [
+  {
+   "title": "Meaning",
+   "icon": "idea",
+   "about": "What happens in the video",
+   "questions": [
+    {
+     "q": "What does Luka promise?",
+     "o": [
+      "to pay 200 euros",
+      "to give a ride",
+      "to feed",
+      "to buy whatever is drawn"
+     ],
+     "a": 3,
+     "e": "In the video: \"Šta god nacrtate, to vam kupimo\" — whatever you draw, we will buy it."
+    },
+    {
+     "q": "What does the old man draw?",
+     "o": [
+      "a house",
+      "a car",
+      "a tree for firewood",
+      "a dog"
+     ],
+     "a": 2,
+     "e": "In the video: \"Za loženje\" — for heating."
+    },
+    {
+     "q": "How old is Baki?",
+     "o": [
+      "69",
+      "89",
+      "79",
+      "59"
+     ],
+     "a": 2,
+     "e": "In the video: \"Koliko vi imate godina? 79\" — how old are you? 79."
+    },
+    {
+     "q": "How long was he married?",
+     "o": [
+      "twenty",
+      "over forty",
+      "ten",
+      "fifty-five"
+     ],
+     "a": 1,
+     "e": "In the video: \"40 i nešto godina\" — forty-something years."
+    }
+   ]
+  },
+  {
+   "title": "Vocabulary",
+   "icon": "translate",
+   "about": "Words from the video and their translations",
+   "questions": [
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "A vi *živite* sami ili?",
+     "o": [
+      "live",
+      "work",
+      "walk",
+      "sleep"
+     ],
+     "a": 0,
+     "e": "Živeti — to live."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Jeste imali neku kućnog *ljubimca*?",
+     "o": [
+      "pet",
+      "neighbour",
+      "friend",
+      "doctor"
+     ],
+     "a": 0,
+     "e": "Kućni ljubimac — a pet."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Biće *topla* zima.",
+     "o": [
+      "cold",
+      "long",
+      "snowy",
+      "warm"
+     ],
+     "a": 3,
+     "e": "Topao — warm."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Znači, *ljubav* sve spašava.",
+     "o": [
+      "work",
+      "luck",
+      "love",
+      "money"
+     ],
+     "a": 2,
+     "e": "Ljubav — love."
+    }
+   ]
+  },
+  {
+   "title": "Grammar",
+   "icon": "puzzle",
+   "about": "Cases and prepositions",
+   "questions": [
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "A šta ćemo da radimo s ___?",
+     "o": [
+      "drvo",
+      "drveta",
+      "drvetom",
+      "drvetu"
+     ],
+     "a": 2,
+     "e": "S + instrumental: s drvetom."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Koliko dugo ste bili u braku sa ___?",
+     "o": [
+      "žena",
+      "ženom",
+      "ženu",
+      "ženi"
+     ],
+     "a": 1,
+     "e": "Sa + instrumental: sa ženom."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Do kraja ___?",
+     "o": [
+      "zime",
+      "zima",
+      "zimu",
+      "zimi"
+     ],
+     "a": 0,
+     "e": "Do + genitive: do kraja zime."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Koliko vi imate ___?",
+     "o": [
+      "godina",
+      "godinu",
+      "godine",
+      "godini"
+     ],
+     "a": 0,
+     "e": "Koliko + genitive plural: godina."
+    }
+   ]
+  }
+ ]
+}

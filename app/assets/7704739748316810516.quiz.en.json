@@ -1,0 +1,165 @@
+{
+ "sections": [
+  {
+   "title": "Meaning",
+   "icon": "idea",
+   "about": "What happens in the video",
+   "questions": [
+    {
+     "q": "What does the customer ask for if she guesses?",
+     "o": [
+      "a gift",
+      "a coffee",
+      "nothing",
+      "a small discount"
+     ],
+     "a": 3,
+     "e": "In the video: \"hoćete mi dati mali popust\" — will you give me a little discount?"
+    },
+    {
+     "q": "What are the necklaces made of?",
+     "o": [
+      "gold",
+      "silver",
+      "alpaca silver",
+      "plastic"
+     ],
+     "a": 2,
+     "e": "In the video: \"dve velike ogrlice od alpake\" — two big alpaca silver necklaces."
+    },
+    {
+     "q": "What is her estimate for both?",
+     "o": [
+      "three thousand",
+      "two thousand",
+      "five and a half thousand",
+      "six thousand"
+     ],
+     "a": 2,
+     "e": "In the video: \"Moja procena je da je pet i po su zajedno\" — my estimate is five and a half together."
+    },
+    {
+     "q": "How much does she pay in the end?",
+     "o": [
+      "5500",
+      "4500",
+      "1500",
+      "1000"
+     ],
+     "a": 1,
+     "e": "In the video: \"vaš račun onda iznosi 4500\" — your bill comes to 4500."
+    }
+   ]
+  },
+  {
+   "title": "Vocabulary",
+   "icon": "translate",
+   "about": "Words from the video and their translations",
+   "questions": [
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "hoćete mi dati mali *popust*",
+     "o": [
+      "discount",
+      "gift",
+      "receipt",
+      "bag"
+     ],
+     "a": 0,
+     "e": "Popust — a discount."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Ova je veća i ima više *detalja*",
+     "o": [
+      "details",
+      "stones",
+      "colours",
+      "rings"
+     ],
+     "a": 0,
+     "e": "Detalj — detail."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Bravo, *pogodili* ste!",
+     "o": [
+      "were wrong",
+      "bought",
+      "chose",
+      "guessed"
+     ],
+     "a": 3,
+     "e": "Pogoditi — to guess right."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Izvolite, hvala vam puno, *prijatno*!",
+     "o": [
+      "see you tomorrow",
+      "sorry",
+      "have a nice day",
+      "you are welcome"
+     ],
+     "a": 2,
+     "e": "Prijatno — have a nice day."
+    }
+   ]
+  },
+  {
+   "title": "Grammar",
+   "icon": "puzzle",
+   "about": "Cases and prepositions",
+   "questions": [
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "E, ako ___ cenu ove dve ogrlice, hoćete mi dati mali popust.",
+     "o": [
+      "pogodiš",
+      "pogodio",
+      "pogodim",
+      "pogoditi"
+     ],
+     "a": 2,
+     "e": "Ako + present, 1st person: ako pogodim."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Znači ovako, imamo dve velike ogrlice od ___.",
+     "o": [
+      "alpaka",
+      "alpake",
+      "alpaku",
+      "alpaki"
+     ],
+     "a": 1,
+     "e": "Od + genitive: od alpake."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Ova je ___ i ima više detalja",
+     "o": [
+      "veća",
+      "veći",
+      "veće",
+      "velika"
+     ],
+     "a": 0,
+     "e": "Feminine comparative: veća."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "a ova je manja, ali opet jako ___",
+     "o": [
+      "lepa",
+      "lep",
+      "lepo",
+      "lepe"
+     ],
+     "a": 0,
+     "e": "Agrees with ogrlica: lepa."
+    }
+   ]
+  }
+ ]
+}

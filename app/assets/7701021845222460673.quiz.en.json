@@ -1,0 +1,165 @@
+{
+ "sections": [
+  {
+   "title": "Meaning",
+   "icon": "idea",
+   "about": "What happens in the video",
+   "questions": [
+    {
+     "q": "How long have the guys been friends?",
+     "o": [
+      "five years",
+      "a month",
+      "ten years",
+      "about a year"
+     ],
+     "a": 3,
+     "e": "In the video: \"Pa neki godinu dana\" — well, about a year."
+    },
+    {
+     "q": "What secret does one of them reveal?",
+     "o": [
+      "that he crashed a car",
+      "that he owes money",
+      "that his friend's girlfriend was flirting with him",
+      "that he quit studying"
+     ],
+     "a": 2,
+     "e": "In the video: \"ona je mene muvala\" — she was flirting with me."
+    },
+    {
+     "q": "Is the friend upset?",
+     "o": [
+      "yes, very",
+      "he leaves",
+      "no, he does not mind",
+      "he cries"
+     ],
+     "a": 2,
+     "e": "In the video: \"ne smeta mi\" — I do not mind."
+    },
+    {
+     "q": "How does the test end?",
+     "o": [
+      "they quarrel",
+      "they stay best friends",
+      "they part",
+      "they fight"
+     ],
+     "a": 1,
+     "e": "In the video: \"Znači, vi ćete ostati najbolji drugari\" — so you will stay best friends?"
+    }
+   ]
+  },
+  {
+   "title": "Vocabulary",
+   "icon": "translate",
+   "about": "Words from the video and their translations",
+   "questions": [
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Reci mi *tajnu* koju nikad nisi rekao svom drugaru.",
+     "o": [
+      "secret",
+      "truth",
+      "story",
+      "joke"
+     ],
+     "a": 0,
+     "e": "Tajna — a secret."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Ništa ne *kriješ* od njega?",
+     "o": [
+      "hide",
+      "take",
+      "wait",
+      "ask"
+     ],
+     "a": 0,
+     "e": "Kriti — to hide."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "ona je mene *muvala*.",
+     "o": [
+      "taught",
+      "called",
+      "hurt",
+      "flirted with"
+     ],
+     "a": 3,
+     "e": "Muvati — to flirt."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Pa, ima jedno *četiri* meseca.",
+     "o": [
+      "five",
+      "three",
+      "four",
+      "ten"
+     ],
+     "a": 2,
+     "e": "Četiri — four."
+    }
+   ]
+  },
+  {
+   "title": "Grammar",
+   "icon": "puzzle",
+   "about": "Cases and prepositions",
+   "questions": [
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Reci mi tajnu koju nikad nisi rekao svom ___.",
+     "o": [
+      "drugar",
+      "drugara",
+      "drugaru",
+      "drugarom"
+     ],
+     "a": 2,
+     "e": "To whom? — dative: svom drugaru."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Pa pre nego što si bio u vezi s ___, ona je mene muvala.",
+     "o": [
+      "Marija",
+      "Marijom",
+      "Mariju",
+      "Marije"
+     ],
+     "a": 1,
+     "e": "S + instrumental: s Marijom."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Ništa ne kriješ od ___?",
+     "o": [
+      "njega",
+      "on",
+      "njemu",
+      "njim"
+     ],
+     "a": 0,
+     "e": "Od + genitive: od njega."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "To je bilo pre ___, sad su u vezi",
+     "o": [
+      "veze",
+      "veza",
+      "vezu",
+      "vezi"
+     ],
+     "a": 0,
+     "e": "Pre + genitive: pre veze."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "sections": [
+  {
+   "title": "Meaning",
+   "icon": "idea",
+   "about": "What happens in the video",
+   "questions": [
+    {
+     "q": "Where is she going?",
+     "o": [
+      "to the seaside",
+      "to America",
+      "to Belgrade",
+      "to her village"
+     ],
+     "a": 3,
+     "e": "In the video: \"idemo na moje selo\" — we are going to my village."
+    },
+    {
+     "q": "What did grandma say?",
+     "o": [
+      "that she lost weight",
+      "that she grew",
+      "that she has become prettier",
+      "that she is tired"
+     ],
+     "a": 2,
+     "e": "In the video: \"rekla i da sam se prolepšala\" — said I had become prettier."
+    },
+    {
+     "q": "Who greets her every time?",
+     "o": [
+      "dogs",
+      "neighbours",
+      "cows",
+      "hens"
+     ],
+     "a": 2,
+     "e": "In the video: \"ove krave koje me svaki put dočekaju\" — cows that greet me every time."
+    },
+    {
+     "q": "What was taken down from the wall?",
+     "o": [
+      "a painting",
+      "a stuffed wild boar",
+      "a clock",
+      "a rug"
+     ],
+     "a": 1,
+     "e": "In the video: \"prepariranu divlju svinju su skinuli sa zida\" — they took the stuffed boar off the wall."
+    }
+   ]
+  },
+  {
+   "title": "Vocabulary",
+   "icon": "translate",
+   "about": "Words from the video and their translations",
+   "questions": [
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "toliko mi je drago da je sada *sunčano*",
+     "o": [
+      "sunny",
+      "cold",
+      "dark",
+      "windy"
+     ],
+     "a": 0,
+     "e": "Sunčano — sunny."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "čisto malo da se prošetam i uhvatim *zalazak* sunca",
+     "o": [
+      "sunset",
+      "sunrise",
+      "ray",
+      "shadow"
+     ],
+     "a": 0,
+     "e": "Zalazak sunca — sunset."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "našla sam neku staru izduvanu *loptu*",
+     "o": [
+      "doll",
+      "book",
+      "jacket",
+      "ball"
+     ],
+     "a": 3,
+     "e": "Lopta — ball."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "moja baba ne deli *komplimente* tek tako",
+     "o": [
+      "money",
+      "advice",
+      "compliments",
+      "sweets"
+     ],
+     "a": 2,
+     "e": "Kompliment — compliment."
+    }
+   ]
+  },
+  {
+   "title": "Grammar",
+   "icon": "puzzle",
+   "about": "Cases and prepositions",
+   "questions": [
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "I danas idemo na moje ___",
+     "o": [
+      "sela",
+      "selu",
+      "selo",
+      "selom"
+     ],
+     "a": 2,
+     "e": "Where to? — accusative neuter: na selo."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "I prvo sam naravno otišla kod ___",
+     "o": [
+      "baba",
+      "babe",
+      "babu",
+      "babi"
+     ],
+     "a": 1,
+     "e": "Kod + genitive: kod babe."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Prošli put kada sam bila na selu ___ je kiša",
+     "o": [
+      "padala",
+      "padao",
+      "padalo",
+      "padati"
+     ],
+     "a": 0,
+     "e": "Agrees with kiša (fem.): padala."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "jer se sljedeći put vidimo tek za ___.",
+     "o": [
+      "Božić",
+      "Božića",
+      "Božiću",
+      "Božićem"
+     ],
+     "a": 0,
+     "e": "Za + accusative: za Božić."
+    }
+   ]
+  }
+ ]
+}

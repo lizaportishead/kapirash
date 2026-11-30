@@ -1,0 +1,165 @@
+{
+ "sections": [
+  {
+   "title": "Meaning",
+   "icon": "idea",
+   "about": "What happens in the video",
+   "questions": [
+    {
+     "q": "Where is Thanksgiving celebrated?",
+     "o": [
+      "in America",
+      "in Belgrade",
+      "in Boston",
+      "in Novi Sad"
+     ],
+     "a": 3,
+     "e": "In the video: \"nego u Novom Sadu\" — but in Novi Sad."
+    },
+    {
+     "q": "What had to be guessed?",
+     "o": [
+      "the turkey's weight",
+      "a guest's name",
+      "how much money was in the jar",
+      "the year"
+     ],
+     "a": 2,
+     "e": "In the video: \"koliko para se nalazi u tegli\" — how much money is in the jar."
+    },
+    {
+     "q": "What did the winning team get?",
+     "o": [
+      "100 dollars",
+      "a cake",
+      "a bottle of whisky",
+      "tickets"
+     ],
+     "a": 2,
+     "e": "In the video: \"osvojila flašu viskija\" — won a bottle of whisky."
+    },
+    {
+     "q": "What sum was in the jar?",
+     "o": [
+      "5000 dollars",
+      "3342 dollars",
+      "100 dollars",
+      "2000 dollars"
+     ],
+     "a": 1,
+     "e": "In the video: \"tačna suma je 3342 dolara\" — the exact sum is 3342 dollars."
+    }
+   ]
+  },
+  {
+   "title": "Vocabulary",
+   "icon": "translate",
+   "about": "Words from the video and their translations",
+   "questions": [
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "A *nered* u mom stanu zanemarite",
+     "o": [
+      "mess",
+      "renovation",
+      "smell",
+      "noise"
+     ],
+     "a": 0,
+     "e": "Nered — mess."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "na ulazu se nalazila *tegla* sa parama",
+     "o": [
+      "jar",
+      "box",
+      "vase",
+      "bag"
+     ],
+     "a": 0,
+     "e": "Tegla — jar."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "nisam mislila da će stvarno ispeći *ćurku*",
+     "o": [
+      "chicken",
+      "duck",
+      "fish",
+      "turkey"
+     ],
+     "a": 3,
+     "e": "Ćurka — turkey."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "da sam *zahvalna* na zdravlju",
+     "o": [
+      "sure",
+      "glad",
+      "grateful",
+      "surprised"
+     ],
+     "a": 2,
+     "e": "Zahvalan — grateful."
+    }
+   ]
+  },
+  {
+   "title": "Grammar",
+   "icon": "puzzle",
+   "about": "Cases and prepositions",
+   "questions": [
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "A nered u mom ___ zanemarite",
+     "o": [
+      "stan",
+      "stana",
+      "stanu",
+      "stanom"
+     ],
+     "a": 2,
+     "e": "Where? — locative: u mom stanu."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "jer sam sve ispomerala za ovu slatkicu koju smo juče spasili sa ___.",
+     "o": [
+      "ulica",
+      "ulice",
+      "ulicu",
+      "ulici"
+     ],
+     "a": 1,
+     "e": "Sa + genitive (from): sa ulice."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "a pobednička grupa je ___ flašu viskija",
+     "o": [
+      "osvojila",
+      "osvojio",
+      "osvojilo",
+      "osvojiti"
+     ],
+     "a": 0,
+     "e": "Agrees with grupa (fem.): osvojila."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "na svim prilikama koje su mi se ___",
+     "o": [
+      "pružile",
+      "pružili",
+      "pružila",
+      "pružio"
+     ],
+     "a": 0,
+     "e": "Agrees with prilike (fem. pl.): pružile."
+    }
+   ]
+  }
+ ]
+}

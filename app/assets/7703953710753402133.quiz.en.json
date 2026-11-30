@@ -1,0 +1,165 @@
+{
+ "sections": [
+  {
+   "title": "Meaning",
+   "icon": "idea",
+   "about": "What happens in the video",
+   "questions": [
+    {
+     "q": "Capital of Egypt?",
+     "o": [
+      "Alexandria",
+      "Luxor",
+      "Aswan",
+      "Cairo"
+     ],
+     "a": 3,
+     "e": "In the video: \"Glavni grad Egipta? Kairo\" — capital of Egypt? Cairo."
+    },
+    {
+     "q": "Which insect drinks blood?",
+     "o": [
+      "a fly",
+      "a bee",
+      "a mosquito",
+      "an ant"
+     ],
+     "a": 2,
+     "e": "In the video: \"Komarac\" — a mosquito."
+    },
+    {
+     "q": "Where are the participants from?",
+     "o": [
+      "from Croatia",
+      "from Montenegro",
+      "from Bosnia",
+      "from Slovenia"
+     ],
+     "a": 2,
+     "e": "In the video: \"Iz Bosne\" — from Bosnia."
+    },
+    {
+     "q": "What plant is popcorn made from?",
+     "o": [
+      "wheat",
+      "corn",
+      "rice",
+      "peas"
+     ],
+     "a": 1,
+     "e": "In the video: \"Kukuruz\" — corn."
+    }
+   ]
+  },
+  {
+   "title": "Vocabulary",
+   "icon": "translate",
+   "about": "Words from the video and their translations",
+   "questions": [
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Naša najpoznatija *planina*?",
+     "o": [
+      "mountain",
+      "river",
+      "country",
+      "song"
+     ],
+     "a": 0,
+     "e": "Planina — mountain."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Insekt koji pije *krv*?",
+     "o": [
+      "blood",
+      "water",
+      "nectar",
+      "milk"
+     ],
+     "a": 0,
+     "e": "Krv — blood."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Najveća *životinja* na planeti?",
+     "o": [
+      "plant",
+      "city",
+      "lake",
+      "animal"
+     ],
+     "a": 3,
+     "e": "Životinja — animal."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Voće sa dlakavom *korom*?",
+     "o": [
+      "stone",
+      "pulp",
+      "skin",
+      "leaves"
+     ],
+     "a": 2,
+     "e": "Kora — peel."
+    }
+   ]
+  },
+  {
+   "title": "Grammar",
+   "icon": "puzzle",
+   "about": "Cases and prepositions",
+   "questions": [
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Glavni grad ___?",
+     "o": [
+      "Egipat",
+      "Egiptu",
+      "Egipta",
+      "Egiptom"
+     ],
+     "a": 2,
+     "e": "Genitive: Egipta."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Nismo iz Srbije. A odakle ste? Iz ___.",
+     "o": [
+      "Bosna",
+      "Bosne",
+      "Bosnu",
+      "Bosni"
+     ],
+     "a": 1,
+     "e": "Iz + genitive: iz Bosne."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Da li znaš biljku od koje se prave ___?",
+     "o": [
+      "kokice",
+      "kokica",
+      "kokicama",
+      "kokicu"
+     ],
+     "a": 0,
+     "e": "Nominative plural: kokice."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Najviša planina i vrh u ___?",
+     "o": [
+      "Africi",
+      "Afrika",
+      "Afriku",
+      "Afrikom"
+     ],
+     "a": 0,
+     "e": "Where? — locative: u Africi."
+    }
+   ]
+  }
+ ]
+}
