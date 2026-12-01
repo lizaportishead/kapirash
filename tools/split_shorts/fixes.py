@@ -1,0 +1,26 @@
+# (id, номер реплики): начала 2-го, 3-го… куска в sr, ru, en
+F = lambda sr, ru, en: (sr.split('/'), ru.split('/'), en.split('/'))
+FIX = {
+ ('7688788596018498823', 3): F('jer sam', 'потому что здесь', 'because there'),
+ ('7688788596018498823', 8): F('tako da sam', 'так что я', 'so I found'),
+ ('7688788596018498823', 9): F('i samo sam', 'мне только', 'and I only'),
+ ('7688788596018498823', 13): F('i jedva/da vidim', 'и еле/увижу', 'and could/because I am'),
+ ('7688788596018498823', 14): F('jer sam mislila', 'ведь я', 'because I thought'),
+ ('7696534609059679509', 1): F('sa kompleksom/Expo 2 sa/Expo 4', 'с комплексом/Expo 2 —/Expo 4', 'with the Expo/Expo 2 from/Expo 4'),
+ ('7696534609059679509', 2): F('dok je od/uključujući', 'а с апреля/включая', 'and from April/including'),
+ ('7697327345908075797', 2): F('dok pri', 'а при', 'while at'),
+ ('7697533215891803444', 0): F('prvobitno/ali su/pa su', 'первоначально/но во время/и вместо', 'were originally/but during/and the famous'),
+ ('7698687294261284117', 2): F('a pored/protiv', 'и помимо/нарушителям', 'and besides/considerably'),
+ ('7700649271883762964', 5): F('on je meni', 'он мне писал', 'he was writing'),
+ ('7700948073463401749', 10): F('da ne ispadnem', 'чтобы я не', 'so I do not'),
+ ('7700962796871208193', 5): F('na Svetu', 'в день святой', 'on Saint'),
+ ('7702511884808867080', 1): F('i toliko/a još', 'и я так/а ещё', 'and I am so/and even'),
+ ('7702511884808867080', 9): F('i ono što/i moju', 'и мне не/и сняли', 'and what/and took'),
+ ('7703990028006870293', 14): F('da se vrati', 'как можно', 'so she can'),
+ ('7706225763875441941', 1): F('A, nemojte/nemojte gurati/otvorite pa', 'А, не волнуйтесь/не пихайте/откройте, и', 'Oh, do not worry/do not push/open it and'),
+ ('7707684273792240904', 0): F('i jedino', 'и единственное', 'and the only'),
+ ('7707684273792240904', 1): F('i nadam/i jedva', 'и надеюсь/а я жду', 'and I hope/and I cannot'),
+ ('7711782743381773589', 4): F('4, 5,', '4, 5,', '4, 5,'),
+ ('7713290955125706002', 3): F('a na ulazu/i mi smo/i ko bude', 'а у входа/и мы должны/а кто', 'and at the/and we had/and whoever'),
+ ('7713290955125706002', 8): F('za kraj želim/na svojoj/i, za kraj', 'в конце/за чудесную/и, наконец', 'I want to say/for my wonderful/and finally'),
+}
