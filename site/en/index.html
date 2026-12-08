@@ -226,6 +226,17 @@ h1 span { display:block; color:var(--violet); }
 </script>
 <noscript><div><img src="https://mc.yandex.ru/watch/114961951" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 <!-- /Yandex.Metrika counter -->
+<script>
+/* Yandex.Metrika goals: start_click (hero/bottom), video_click, lang_switch */
+document.addEventListener('click',function(e){
+  var a=e.target.closest&&e.target.closest('a');if(!a||typeof ym!=='function')return;
+  var g=null,p={};
+  if(a.classList.contains('btn')){g='start_click';p.place=a.closest('.cols')?'hero':'bottom';}
+  else if(a.classList.contains('pv')){g='video_click';p.video=(a.getAttribute('href')||'').split('/').pop();}
+  else if(a.dataset&&a.dataset.lang){g='lang_switch';p.to=a.dataset.lang;}
+  if(g)ym(114961951,'reachGoal',g,p);
+});
+</script>
 </head>
 <body>
 <header class="hero">
