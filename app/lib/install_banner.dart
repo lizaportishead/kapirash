@@ -109,6 +109,11 @@ Future<void> maybeShowLandscapeInstallDialog(BuildContext context) async {
       child: AlertDialog(
         backgroundColor: Colors.white,
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
+        // Окно показывается в ландшафте, где высоты мало: отступы минимальные, чтобы всё влезло без прокрутки.
+        insetPadding: EdgeInsets.symmetric(horizontal: 24, vertical: 8),
+        titlePadding: EdgeInsets.fromLTRB(24, 8, 8, 0),
+        contentPadding: EdgeInsets.fromLTRB(24, 0, 24, 0),
+        actionsPadding: EdgeInsets.fromLTRB(16, 6, 16, 10),
         title: Row(
           children: [
             Expanded(
@@ -117,6 +122,7 @@ Future<void> maybeShowLandscapeInstallDialog(BuildContext context) async {
             IconButton(
               tooltip: ui('Закрыть'),
               onPressed: () => Navigator.pop(ctx, false),
+              visualDensity: VisualDensity.compact,
               icon: Icon(Icons.close, size: 22, color: cMuted),
             ),
           ],
@@ -130,9 +136,9 @@ Future<void> maybeShowLandscapeInstallDialog(BuildContext context) async {
               children: [
                 Text(
                   ui('Чтобы смотреть видео без панелей браузера, добавьте приложение на экран «Домой»'),
-                  style: TextStyle(fontSize: 14, height: 1.35),
+                  style: TextStyle(fontSize: 13, height: 1.3),
                 ),
-                SizedBox(height: 12),
+                SizedBox(height: 8),
                 _InstallSteps(platform),
               ],
             ),
@@ -188,7 +194,7 @@ class _InstallSteps extends StatelessWidget {
   Widget build(BuildContext context) {
     final ios = platform == 'ios';
     return Container(
-      padding: EdgeInsets.symmetric(vertical: 10, horizontal: 10),
+      padding: EdgeInsets.symmetric(vertical: 8, horizontal: 10),
       decoration: BoxDecoration(color: Color(0xFFF4F2FF), borderRadius: BorderRadius.circular(14)),
       child: Row(
         children: [

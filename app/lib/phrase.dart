@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:ui' as dui;
 
 import 'package:flutter/material.dart';
+import 'package:pointer_interceptor/pointer_interceptor.dart';
 import 'package:flutter/rendering.dart';
 import 'package:http/http.dart' as http;
 import 'package:url_launcher/url_launcher.dart';
@@ -194,6 +195,45 @@ void showWord(
   GlobalKey? flyTo,
 }) {
   if (cleanWord(raw).isEmpty) return;
+  // Телефон в горизонтальном положении: снизу места нет, шторка выезжает справа и не закрывает всю ширину.
+  final size = MediaQuery.sizeOf(context);
+  if (size.width > size.height && size.height < 600) {
+    showGeneralDialog<void>(
+      context: context,
+      barrierDismissible: true,
+      barrierLabel: ui('Закрыть'),
+      barrierColor: Color(0x66000000),
+      transitionDuration: Duration(milliseconds: 220),
+      pageBuilder: (ctx, _, _) => Align(
+        alignment: Alignment.centerRight,
+        child: SizedBox(
+          width: (size.width * 0.45).clamp(300.0, 420.0),
+          height: double.infinity,
+          child: PointerInterceptor(
+            child: Material(
+              color: cCard,
+              clipBehavior: Clip.antiAlias,
+              borderRadius: BorderRadius.horizontal(left: Radius.circular(16)),
+              child: WordCard(
+                raw: raw,
+                cue: cue,
+                dict: dict,
+                videoId: videoId,
+                place: place,
+                flyTo: flyTo,
+                onClose: () => Navigator.pop(ctx),
+              ),
+            ),
+          ),
+        ),
+      ),
+      transitionBuilder: (_, anim, _, child) => SlideTransition(
+        position: Tween(begin: Offset(1, 0), end: Offset.zero).animate(CurvedAnimation(parent: anim, curve: Curves.easeOutCubic)),
+        child: child,
+      ),
+    );
+    return;
+  }
   showModalBottomSheet<void>(
     context: context,
     backgroundColor: Colors.transparent,
