@@ -783,6 +783,14 @@ const _builtInVideos = <Video>[
     level: 'B2',
     duration: '24:22',
   ),
+  Video(
+    id: 'D2mmhGeobAg',
+    title: 'Face Reveal',
+    channel: 'Ozbiljne teme',
+    topic: 'Культура',
+    level: 'B2',
+    duration: '7:51',
+  ),
 ];
 
 const _naPosla = 'https://d3ctxlq1ktw2nl.cloudfront.net/staging';

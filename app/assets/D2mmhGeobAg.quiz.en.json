@@ -1,0 +1,305 @@
+{
+ "sections": [
+  {
+   "title": "Meaning",
+   "icon": "idea",
+   "about": "What happens in the video",
+   "questions": [
+    {
+     "q": "What is the creator really announcing?",
+     "o": [
+      "That he's closing the channel",
+      "That from now on he'll appear without the hat",
+      "That he's becoming a singer",
+      "That he's moving to Korea"
+     ],
+     "a": 1,
+     "e": "In the video: \"Samo, jedina promena je što se kapa skida.\" — the only change is that the hat comes off."
+    },
+    {
+     "q": "Why is he fed up with the hat?",
+     "o": [
+      "It's hot, it stinks and might fall apart if washed",
+      "It's too small",
+      "People keep stealing it",
+      "Viewers demand that he take it off"
+     ],
+     "a": 0,
+     "e": "In the video: \"Prevruće mi je u njoj, smrdi i plašim se da je operem da se ne bi raspala.\" — it's hot, it stinks, and he's afraid to wash it."
+    },
+    {
+     "q": "What holds back his more ambitious videos?",
+     "o": [
+      "History bores him",
+      "He has no camera",
+      "He was banned from filming",
+      "He does everything alone"
+     ],
+     "a": 3,
+     "e": "In the video: \"Problem je što i dalje sve radim sam.\" — the problem is that he still does everything himself."
+    },
+    {
+     "q": "What is the next video, out in two weeks, about?",
+     "o": [
+      "The geography of Turkey",
+      "The Korean War",
+      "The Serbian army on Corfu",
+      "The final against the Germans"
+     ],
+     "a": 2,
+     "e": "In the video: \"Da, konačno video o oporavku srpske vojske na Krfu.\" — finally a video about the Serbian army's recovery on Corfu."
+    },
+    {
+     "q": "How does he feel about fame?",
+     "o": [
+      "He dreamed of it since childhood",
+      "He thinks it's the best motivator",
+      "He doesn't want to be famous",
+      "He wants a million followers"
+     ],
+     "a": 2,
+     "e": "In the video: \"Ne želim da budem poznat, ali nažalost, to ide u sklopu pravljenja videa koje gledaju stotine hiljada ljudi.\" — he doesn't want it, but it comes with the job."
+    },
+    {
+     "q": "How did he originally plan to earn a living?",
+     "o": [
+      "Singing",
+      "Programming",
+      "Teaching geography",
+      "Video editing"
+     ],
+     "a": 1,
+     "e": "In the video: \"Da zarađujem od programiranja, kao što je prvobitni plan bio\" — the original plan was programming."
+    },
+    {
+     "q": "What does he say about a private Instagram?",
+     "o": [
+      "He has never had one",
+      "He deleted it recently",
+      "It's all photos of the hat",
+      "It's only open to sponsors"
+     ],
+     "a": 0,
+     "e": "In the video: \"Tako da, nikad nisam imao privatni Instagram, nemam ga ni sad.\" — he never had one and doesn't now."
+    },
+    {
+     "q": "According to him, are viewers his friends?",
+     "o": [
+      "Yes, every one of them",
+      "Only Patreon subscribers",
+      "Only those who took a photo with him",
+      "No, even if they feel they know him"
+     ],
+     "a": 3,
+     "e": "In the video: \"Ja ti nisam prijatelj.\" — I'm not your friend."
+    }
+   ]
+  },
+  {
+   "title": "Vocabulary",
+   "icon": "translate",
+   "about": "Words from the video and their translations",
+   "questions": [
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Iskreno, *smorila* me kapa.",
+     "o": [
+      "warmed",
+      "fed up, bored",
+      "saved",
+      "surprised"
+     ],
+     "a": 1,
+     "e": "smoriti — to bore, to get on one's nerves (colloquial)"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "*Šalu* na stranu",
+     "o": [
+      "joke",
+      "hat",
+      "grudge",
+      "work"
+     ],
+     "a": 0,
+     "e": "šalu na stranu — joking aside"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Previše je ovo posla za jednu *osobu*.",
+     "o": [
+      "week",
+      "room",
+      "salary",
+      "person"
+     ],
+     "a": 3,
+     "e": "osoba — person"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "*Pretplati se.*",
+     "o": [
+      "Pay up",
+      "Unsubscribe",
+      "Subscribe",
+      "Share"
+     ],
+     "a": 2,
+     "e": "pretplatiti se — to subscribe"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Vidite kako je *izvodljivo*.",
+     "o": [
+      "unbearable",
+      "profitable",
+      "doable",
+      "funny"
+     ],
+     "a": 2,
+     "e": "izvodljivo — feasible"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Ne *bulji*, ne budi nekulturan.",
+     "o": [
+      "shout",
+      "stare",
+      "push",
+      "sulk"
+     ],
+     "a": 1,
+     "e": "buljiti — to stare"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "*Otkud* da je baš sada",
+     "o": [
+      "how come",
+      "for how long",
+      "where to",
+      "how much"
+     ],
+     "a": 0,
+     "e": "otkud — where from; how come"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "*Doduše*, upravo treniram jednog editora",
+     "o": [
+      "finally",
+      "never",
+      "together",
+      "admittedly, though"
+     ],
+     "a": 3,
+     "e": "doduše — admittedly, though"
+    }
+   ]
+  },
+  {
+   "title": "Grammar",
+   "icon": "puzzle",
+   "about": "Cases and prepositions",
+   "questions": [
+    {
+     "t": "Выбери предлог",
+     "q": "ja moram da vam se otvorim ___ jedne stvari",
+     "o": [
+      "umesto",
+      "povodom",
+      "protiv",
+      "posle"
+     ],
+     "a": 1,
+     "e": "povodom + genitive — regarding"
+    },
+    {
+     "t": "Выбери предлог",
+     "q": "Prevruće mi je ___ njoj",
+     "o": [
+      "u",
+      "na",
+      "o",
+      "po"
+     ],
+     "a": 0,
+     "e": "u + locative: in it"
+    },
+    {
+     "t": "Выбери форму глагола",
+     "q": "Mene je već ___, a smoriće i vas.",
+     "o": [
+      "smorio",
+      "smorila",
+      "smorili",
+      "smorilo"
+     ],
+     "a": 3,
+     "e": "Impersonal construction takes neuter: mene je smorilo"
+    },
+    {
+     "t": "Выбери вид глагола",
+     "q": "Želim da ___ više ozbiljnih i dužih dokumentaraca.",
+     "o": [
+      "napravim",
+      "pravio",
+      "pravim",
+      "praviti"
+     ],
+     "a": 2,
+     "e": "Repeated action needs the imperfective: pravim"
+    },
+    {
+     "t": "Выбери форму прилагательного",
+     "q": "s ovom ___ glavom i bradom",
+     "o": [
+      "proćelava",
+      "proćelavu",
+      "proćelavom",
+      "proćelave"
+     ],
+     "a": 2,
+     "e": "Instrumental feminine: s proćelavom glavom"
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Želim da pravim više ___ i dužih dokumentaraca.",
+     "o": [
+      "ozbiljni",
+      "ozbiljnih",
+      "ozbiljne",
+      "ozbiljnim"
+     ],
+     "a": 1,
+     "e": "više + genitive plural: ozbiljnih"
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Ne mogu više da se nosim sa ovom ___",
+     "o": [
+      "laži",
+      "laž",
+      "lažima",
+      "lažju"
+     ],
+     "a": 0,
+     "e": "sa ovom laži — instrumental of a consonant-stem feminine noun"
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Hvala na ___, dobri ljudi.",
+     "o": [
+      "pažnju",
+      "pažnja",
+      "pažnje",
+      "pažnji"
+     ],
+     "a": 3,
+     "e": "hvala na + locative"
+    }
+   ]
+  }
+ ]
+}
