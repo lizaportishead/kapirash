@@ -1,0 +1,165 @@
+{
+ "sections": [
+  {
+   "title": "Meaning",
+   "icon": "idea",
+   "about": "What happens in the video",
+   "questions": [
+    {
+     "q": "How many years have the girls been friends?",
+     "o": [
+      "1",
+      "2",
+      "5",
+      "10"
+     ],
+     "a": 1,
+     "e": "In the video: \"Koliko dugo se družite? Dve godine\" — how long have you been friends? Two years."
+    },
+    {
+     "q": "What secret did the first girl tell?",
+     "o": [
+      "she lied that she was asleep and went out with another friend",
+      "she broke a phone",
+      "she cheated on an exam",
+      "she lost money"
+     ],
+     "a": 0,
+     "e": "In the video: \"ja sam slagala da spavam\" — I lied that I was asleep."
+    },
+    {
+     "q": "What had the second girl not told?",
+     "o": [
+      "that Marko cheated on her friend",
+      "that she is moving",
+      "that she got a bad grade",
+      "that she fell in love"
+     ],
+     "a": 0,
+     "e": "In the video: \"tebe je Marko prevario pre možda deset dana\" — Marko cheated on you maybe ten days ago."
+    },
+    {
+     "q": "Who did Marko cheat with?",
+     "o": [
+      "with Lena",
+      "with Marija",
+      "with Anika",
+      "with Milica"
+     ],
+     "a": 0,
+     "e": "In the video: \"Sa Lenom\" — with Lena."
+    }
+   ]
+  },
+  {
+   "title": "Vocabulary",
+   "icon": "translate",
+   "about": "Words from the video and their translations",
+   "questions": [
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Reci mi *tajnu* koju nikad nisi rekla svojoj drugarici.",
+     "o": [
+      "secret",
+      "truth",
+      "song",
+      "joke"
+     ],
+     "a": 0,
+     "e": "Tajna — a secret."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "A kada ste *raskinuli*?",
+     "o": [
+      "broke up",
+      "got married",
+      "quarrelled",
+      "met"
+     ],
+     "a": 0,
+     "e": "Raskinuti — to break up."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Pa rekao mi je da nikome ne *govorim*.",
+     "o": [
+      "I tell",
+      "I write",
+      "I call",
+      "I show"
+     ],
+     "a": 0,
+     "e": "Govoriti — to speak, tell."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Ali ti si moja drugarica, ne treba da mi *kriješ*.",
+     "o": [
+      "you hide",
+      "you give",
+      "you hand",
+      "you ask"
+     ],
+     "a": 0,
+     "e": "Kriti — to hide."
+    }
+   ]
+  },
+  {
+   "title": "Grammar",
+   "icon": "puzzle",
+   "about": "Cases and prepositions",
+   "questions": [
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Koliko dugo se ___?",
+     "o": [
+      "družite",
+      "družim",
+      "druži",
+      "družili"
+     ],
+     "a": 0,
+     "e": "2nd person plural: vi se družite."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Pre pet ___.",
+     "o": [
+      "dana",
+      "dan",
+      "danu",
+      "dani"
+     ],
+     "a": 0,
+     "e": "After pet — genitive plural: pet dana."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "A s kim me je prevario? Sa ___.",
+     "o": [
+      "Lenom",
+      "Lena",
+      "Lenu",
+      "Lene"
+     ],
+     "a": 0,
+     "e": "Sa + instrumental: sa Lenom."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Jesi dalje sa ___?",
+     "o": [
+      "Markom",
+      "Marko",
+      "Marka",
+      "Marku"
+     ],
+     "a": 0,
+     "e": "Sa + instrumental: sa Markom."
+    }
+   ]
+  }
+ ]
+}

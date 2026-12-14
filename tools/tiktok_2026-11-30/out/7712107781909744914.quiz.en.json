@@ -1,0 +1,165 @@
+{
+ "sections": [
+  {
+   "title": "Meaning",
+   "icon": "idea",
+   "about": "What happens in the video",
+   "questions": [
+    {
+     "q": "Why will the friend not go for coffee?",
+     "o": [
+      "he is ill",
+      "he is busy",
+      "he dislikes coffee",
+      "he does not want to spend money"
+     ],
+     "a": 3,
+     "e": "In the video: \"Ne mogu da bacam pare\" — I cannot throw money away."
+    },
+    {
+     "q": "What did he buy, according to the friend?",
+     "o": [
+      "a yacht",
+      "a mountain house",
+      "a flat in Belgrade Waterfront",
+      "a phone"
+     ],
+     "a": 2,
+     "e": "In the video: \"si kupio stan u Beogradu na vodi\" — you bought a flat in Belgrade Waterfront."
+    },
+    {
+     "q": "How much does he spend on a trip to Japan?",
+     "o": [
+      "500 euros",
+      "2000 dinars",
+      "5000 euros",
+      "1000 euros"
+     ],
+     "a": 2,
+     "e": "In the video: \"da daš 5000 eura za putovanje u Japan\" — give 5000 euros for a trip to Japan."
+    },
+    {
+     "q": "What does he say about going to Belgrade?",
+     "o": [
+      "he is afraid",
+      "he will not waste fuel",
+      "he will walk",
+      "he agrees"
+     ],
+     "a": 1,
+     "e": "In the video: \"da trošim gorivo\" — waste fuel?"
+    }
+   ]
+  },
+  {
+   "title": "Vocabulary",
+   "icon": "translate",
+   "about": "Words from the video and their translations",
+   "questions": [
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Ne mogu da bacam *pare*, nemam.",
+     "o": [
+      "money",
+      "stones",
+      "words",
+      "things"
+     ],
+     "a": 0,
+     "e": "Pare — money."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Ma kakav bre BG, da trošim *gorivo*?",
+     "o": [
+      "fuel",
+      "time",
+      "bread",
+      "water"
+     ],
+     "a": 0,
+     "e": "Gorivo — fuel."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Pa moram da *uštedim* malo?",
+     "o": [
+      "spend",
+      "earn",
+      "steal",
+      "save"
+     ],
+     "a": 3,
+     "e": "Uštedeti — to save."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Reče lik koji je kupio novo auto iz *fabrike*.",
+     "o": [
+      "shop",
+      "garage",
+      "factory",
+      "bank"
+     ],
+     "a": 2,
+     "e": "Fabrika — factory."
+    }
+   ]
+  },
+  {
+   "title": "Grammar",
+   "icon": "puzzle",
+   "about": "Cases and prepositions",
+   "questions": [
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "A idemo na ___?",
+     "o": [
+      "kafa",
+      "kafe",
+      "kafu",
+      "kafi"
+     ],
+     "a": 2,
+     "e": "Where to? — accusative: na kafu."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Kako nemaš? Pa sad si mi rekao da si kupio stan u Beogradu na ___.",
+     "o": [
+      "voda",
+      "vodi",
+      "vodu",
+      "vode"
+     ],
+     "a": 1,
+     "e": "Na + locative: na vodi."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "E, ajde da skoknemo do ___.",
+     "o": [
+      "BG-a",
+      "BG-u",
+      "BG",
+      "BG-om"
+     ],
+     "a": 0,
+     "e": "Do + genitive: do BG-a."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Pa ja imam pare za ___ da odem do Beograda",
+     "o": [
+      "gorivo",
+      "goriva",
+      "gorivu",
+      "gorivom"
+     ],
+     "a": 0,
+     "e": "Za + accusative: za gorivo."
+    }
+   ]
+  }
+ ]
+}

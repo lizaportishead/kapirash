@@ -1,0 +1,165 @@
+{
+ "sections": [
+  {
+   "title": "Meaning",
+   "icon": "idea",
+   "about": "What happens in the video",
+   "questions": [
+    {
+     "q": "How does the first proverb in the video start?",
+     "o": [
+      "better a sparrow in the hand than...",
+      "do not dig a pit for another",
+      "measure seven times",
+      "as you sow..."
+     ],
+     "a": 0,
+     "e": "In the video: \"Bolje vrabac u ruci nego\" — better a sparrow in the hand than..."
+    },
+    {
+     "q": "How does the proverb \"Dva puta meri\" end?",
+     "o": [
+      "cut once",
+      "cut three times",
+      "do not cut",
+      "cut twice"
+     ],
+     "a": 0,
+     "e": "In the video: \"Dva puta meri? Jednom seci\" — measure twice? Cut once."
+    },
+    {
+     "q": "What is better than curing, according to the proverb?",
+     "o": [
+      "preventing",
+      "waiting",
+      "forgetting",
+      "hiding"
+     ],
+     "a": 0,
+     "e": "In the video: \"Bolje sprečiti nego? Lečiti\" — better to prevent than? To cure."
+    },
+    {
+     "q": "Who taught the guy proverbs?",
+     "o": [
+      "grandma and grandpa",
+      "a teacher",
+      "mum",
+      "friends"
+     ],
+     "a": 0,
+     "e": "In the video: \"Pa, baba i deda\" — well, grandma and grandpa."
+    }
+   ]
+  },
+  {
+   "title": "Vocabulary",
+   "icon": "translate",
+   "about": "Words from the video and their translations",
+   "questions": [
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "*Dobar* glas se daleko čuje.",
+     "o": [
+      "good",
+      "loud",
+      "quiet",
+      "old"
+     ],
+     "a": 0,
+     "e": "Dobar — good; dobar glas — a good name."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "A ko te *uči* sada?",
+     "o": [
+      "teaches",
+      "looks for",
+      "calls",
+      "loves"
+     ],
+     "a": 0,
+     "e": "Učiti — to teach."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Dobro, nisi bio *loš*.",
+     "o": [
+      "bad",
+      "old",
+      "stupid",
+      "quiet"
+     ],
+     "a": 0,
+     "e": "Loš — bad."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Znači nastavljaš mi ove *poslovice*, da vidimo da li ih sve znaš.",
+     "o": [
+      "proverbs",
+      "songs",
+      "poems",
+      "jokes"
+     ],
+     "a": 0,
+     "e": "Poslovica — a proverb."
+    }
+   ]
+  },
+  {
+   "title": "Grammar",
+   "icon": "puzzle",
+   "about": "Cases and prepositions",
+   "questions": [
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Dobar glas se ___ čuje.",
+     "o": [
+      "daleko",
+      "dalek",
+      "daleka",
+      "daleke"
+     ],
+     "a": 0,
+     "e": "Adverb: daleko — far."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Dva puta ___? Jednom seci.",
+     "o": [
+      "meri",
+      "merim",
+      "mera",
+      "merenje"
+     ],
+     "a": 0,
+     "e": "Imperative: meri — measure."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Pa, baba i ___.",
+     "o": [
+      "deda",
+      "dede",
+      "dedi",
+      "dedu"
+     ],
+     "a": 0,
+     "e": "Nominative: baba i deda."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Nisi pogodio sve da ___ nagradu, ali nisi bio loš.",
+     "o": [
+      "osvojiš",
+      "osvojio",
+      "osvojiti",
+      "osvojim"
+     ],
+     "a": 0,
+     "e": "Da + present, 2nd person: da osvojiš."
+    }
+   ]
+  }
+ ]
+}

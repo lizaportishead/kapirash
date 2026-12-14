@@ -1,0 +1,165 @@
+{
+ "sections": [
+  {
+   "title": "Meaning",
+   "icon": "idea",
+   "about": "What happens in the video",
+   "questions": [
+    {
+     "q": "What goods does the seller have?",
+     "o": [
+      "gold chains",
+      "watches",
+      "wooden earrings",
+      "alpaca and stainless steel rings"
+     ],
+     "a": 3,
+     "e": "In the video: \"veliki izbor prstenja od alpake i nerđajućeg čelika\" — a big choice of alpaca and stainless steel rings."
+    },
+    {
+     "q": "What is wrong with the ring, according to the customer?",
+     "o": [
+      "it is too big",
+      "it is rusty",
+      "it is too small",
+      "it is expensive"
+     ],
+     "a": 2,
+     "e": "In the video: \"previše mi je mala\" — it is too small for me."
+    },
+    {
+     "q": "What does the seller advise?",
+     "o": [
+      "buy another",
+      "use soap",
+      "not to push the hand through but open the clasp",
+      "come back tomorrow"
+     ],
+     "a": 2,
+     "e": "In the video: \"nemojte gurati ruku kroz ovaj zatvor\" — do not push your hand through the clasp."
+    },
+    {
+     "q": "What does the customer ask about the steel?",
+     "o": [
+      "how much it costs",
+      "whether it rusts",
+      "whether it is heavy",
+      "whether it shines"
+     ],
+     "a": 1,
+     "e": "In the video: \"da li ovi od nerđajućeg čelika rđaju\" — do the stainless steel ones rust?"
+    }
+   ]
+  },
+  {
+   "title": "Vocabulary",
+   "icon": "translate",
+   "about": "Words from the video and their translations",
+   "questions": [
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "imate ispred sebe veliki *izbor* prstenja",
+     "o": [
+      "choice",
+      "size",
+      "box",
+      "bill"
+     ],
+     "a": 0,
+     "e": "Izbor — choice."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "nemojte *gurati* ruku kroz ovaj zatvor",
+     "o": [
+      "push",
+      "wash",
+      "lift",
+      "hide"
+     ],
+     "a": 0,
+     "e": "Gurati — to push."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Kada biste uključili *mozak*",
+     "o": [
+      "light",
+      "phone",
+      "voice",
+      "brain"
+     ],
+     "a": 3,
+     "e": "Mozak — brain."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Izvinite, ali imate veću ovakvu, previše mi je *mala*",
+     "o": [
+      "expensive",
+      "heavy",
+      "small",
+      "pretty"
+     ],
+     "a": 2,
+     "e": "Mala — small."
+    }
+   ]
+  },
+  {
+   "title": "Grammar",
+   "icon": "puzzle",
+   "about": "Cases and prepositions",
+   "questions": [
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "da imate ispred sebe veliki izbor prstenja od ___ i nerđajućeg čelika.",
+     "o": [
+      "alpaka",
+      "alpaku",
+      "alpake",
+      "alpaki"
+     ],
+     "a": 2,
+     "e": "Od + genitive: od alpake."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "da imate ispred sebe veliki izbor prstenja od alpake i nerđajućeg ___.",
+     "o": [
+      "čelik",
+      "čelika",
+      "čeliku",
+      "čelikom"
+     ],
+     "a": 1,
+     "e": "Genitive masculine: čelika."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "nemojte gurati ___ kroz ovaj zatvor",
+     "o": [
+      "ruku",
+      "ruka",
+      "ruci",
+      "rukom"
+     ],
+     "a": 0,
+     "e": "Accusative: gurati ruku."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "shvatili bi da u ___ nerđajući postoji",
+     "o": [
+      "reči",
+      "reč",
+      "reču",
+      "rečju"
+     ],
+     "a": 0,
+     "e": "Where? — locative: u reči."
+    }
+   ]
+  }
+ ]
+}

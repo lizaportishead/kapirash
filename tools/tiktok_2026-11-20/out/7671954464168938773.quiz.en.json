@@ -1,0 +1,165 @@
+{
+ "sections": [
+  {
+   "title": "Meaning",
+   "icon": "idea",
+   "about": "What happens in the video",
+   "questions": [
+    {
+     "q": "What does the first person who stops and helps get?",
+     "o": [
+      "200 euros",
+      "100 euros",
+      "a car",
+      "a phone"
+     ],
+     "a": 0,
+     "e": "In the video: \"osvaja 200 evra\" — wins 200 euros."
+    },
+    {
+     "q": "What does the man have with him?",
+     "o": [
+      "a canister",
+      "an umbrella",
+      "a suitcase",
+      "flowers"
+     ],
+     "a": 0,
+     "e": "In the video: \"a ja sam sa kanisterom čekao\" — and I waited with a canister."
+    },
+    {
+     "q": "What does he need?",
+     "o": [
+      "a little diesel",
+      "tyres",
+      "water",
+      "petrol"
+     ],
+     "a": 0,
+     "e": "In the video: \"treba mi malo dizela\" — I need a little diesel."
+    },
+    {
+     "q": "What does he say about people at the end?",
+     "o": [
+      "we should be decent people",
+      "it was not necessary",
+      "everything is a lie",
+      "he is in a hurry"
+     ],
+     "a": 0,
+     "e": "In the video: \"Treba da budemo ljudi\" — we should be decent people."
+    }
+   ]
+  },
+  {
+   "title": "Vocabulary",
+   "icon": "translate",
+   "about": "Words from the video and their translations",
+   "questions": [
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Prolazilo je dosta *automobila*",
+     "o": [
+      "cars",
+      "people",
+      "boats",
+      "birds"
+     ],
+     "a": 0,
+     "e": "Automobil — a car; dosta automobila — many cars."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Uglavnom, niko nije ni *obraćao* pažnju na mene.",
+     "o": [
+      "paid",
+      "lost",
+      "took",
+      "looked for"
+     ],
+     "a": 0,
+     "e": "Obraćati pažnju — to pay attention."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Mnogo vam hvala što ste *stali*.",
+     "o": [
+      "stopped",
+      "left",
+      "fell",
+      "drove off"
+     ],
+     "a": 0,
+     "e": "Stati — to stop."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Mogu da vas *počastim* što ste stali?",
+     "o": [
+      "treat",
+      "ask",
+      "deceive",
+      "drive"
+     ],
+     "a": 0,
+     "e": "Počastiti — to treat."
+    }
+   ]
+  },
+  {
+   "title": "Grammar",
+   "icon": "puzzle",
+   "about": "Cases and prepositions",
+   "questions": [
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Prva osoba koja stane i pomogne ___, sipa gorivo",
+     "o": [
+      "mi",
+      "me",
+      "ja",
+      "meni"
+     ],
+     "a": 0,
+     "e": "Pomoći + dative (clitic): mi."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Prolazilo je dosta automobila, a ja sam sa ___ čekao",
+     "o": [
+      "kanisterom",
+      "kanister",
+      "kanistera",
+      "kanisteru"
+     ],
+     "a": 0,
+     "e": "Sa + instrumental: sa kanisterom."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "200 evra za ___.",
+     "o": [
+      "vas",
+      "vi",
+      "vama",
+      "vaš"
+     ],
+     "a": 0,
+     "e": "Za + accusative: za vas."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Niko nije ___ da stane.",
+     "o": [
+      "hteo",
+      "hteti",
+      "hoće",
+      "hotela"
+     ],
+     "a": 0,
+     "e": "Past masc.: nije hteo."
+    }
+   ]
+  }
+ ]
+}

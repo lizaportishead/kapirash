@@ -1,0 +1,165 @@
+{
+ "sections": [
+  {
+   "title": "Meaning",
+   "icon": "idea",
+   "about": "What happens in the video",
+   "questions": [
+    {
+     "q": "What does the customer ask for?",
+     "o": [
+      "sell a ring",
+      "return goods",
+      "give a discount",
+      "change a thousand into bigger notes"
+     ],
+     "a": 3,
+     "e": "In the video: \"mi ukrupnite ovih hiljadu\" — change this thousand into bigger notes for me."
+    },
+    {
+     "q": "Why does the seller agree?",
+     "o": [
+      "she is bored",
+      "it is her friend",
+      "they always need small change",
+      "the manager told her to"
+     ],
+     "a": 2,
+     "e": "In the video: \"nama uvek treba sitno svakako\" — we always need small change anyway."
+    },
+    {
+     "q": "What is missing when counting?",
+     "o": [
+      "a thousand",
+      "a coin",
+      "another hundred",
+      "a receipt"
+     ],
+     "a": 2,
+     "e": "In the video: \"fali još sto\" — another hundred is missing."
+    },
+    {
+     "q": "What does the customer ask next?",
+     "o": [
+      "give it all back",
+      "two thousand after adding another thousand",
+      "write a receipt",
+      "call the manager"
+     ],
+     "a": 1,
+     "e": "In the video: \"je l' biste mogli možda da mi date dve\" — could you give me two."
+    }
+   ]
+  },
+  {
+   "title": "Vocabulary",
+   "icon": "translate",
+   "about": "Words from the video and their translations",
+   "questions": [
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Aha, 1, 2, 3, 4, 5, 6, 7, 8, 9, *fali* još sto.",
+     "o": [
+      "is missing",
+      "remains",
+      "lies",
+      "was added"
+     ],
+     "a": 0,
+     "e": "Faliti — to be missing."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "nama uvek treba *sitno* svakako",
+     "o": [
+      "small change",
+      "big notes",
+      "receipts",
+      "bags"
+     ],
+     "a": 0,
+     "e": "Sitno — small change."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Je l' možete da *proverite* samo da li sam vam dala tačno?",
+     "o": [
+      "spend",
+      "hide",
+      "change",
+      "check"
+     ],
+     "a": 3,
+     "e": "Proveriti — to check."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Jao, *izvinite*, evo još to, eto, super.",
+     "o": [
+      "thank you",
+      "hi",
+      "excuse me",
+      "bye"
+     ],
+     "a": 2,
+     "e": "Izvinite — sorry."
+    }
+   ]
+  },
+  {
+   "title": "Grammar",
+   "icon": "puzzle",
+   "about": "Cases and prepositions",
+   "questions": [
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Zdravo, je l' možete molim vas da mi ukrupnite ovih ___?",
+     "o": [
+      "hiljada",
+      "hiljadi",
+      "hiljadu",
+      "hiljadom"
+     ],
+     "a": 2,
+     "e": "Accusative: ovih hiljadu."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "E, mogu naravno, nama uvek ___ sitno svakako.",
+     "o": [
+      "trebaju",
+      "treba",
+      "trebam",
+      "trebao"
+     ],
+     "a": 1,
+     "e": "Treba — impersonal \"is needed\"."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Je l' možete da proverite samo da li sam vam ___ tačno?",
+     "o": [
+      "dala",
+      "dao",
+      "dalo",
+      "dati"
+     ],
+     "a": 0,
+     "e": "A woman speaks: sam dala."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "dala sam vam ___ i onda još ovaj hiljadu",
+     "o": [
+      "hiljadu",
+      "hiljada",
+      "hiljade",
+      "hiljadi"
+     ],
+     "a": 0,
+     "e": "Accusative: dala sam hiljadu."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "sections": [
+  {
+   "title": "Meaning",
+   "icon": "idea",
+   "about": "What happens in the video",
+   "questions": [
+    {
+     "q": "What does MUP stand for?",
+     "o": [
+      "Ministry of Defence",
+      "Serbian Post",
+      "Tax office",
+      "Ministry of Internal Affairs"
+     ],
+     "a": 3,
+     "e": "In the video: \"Ministarstvo unutrašnjih poslova\" — Ministry of Internal Affairs."
+    },
+    {
+     "q": "What does PDV stand for?",
+     "o": [
+      "pension fund",
+      "road toll",
+      "value added tax",
+      "insurance"
+     ],
+     "a": 2,
+     "e": "In the video: \"Porez na dodatu vrednost\" — value added tax."
+    },
+    {
+     "q": "Which abbreviation was the hardest?",
+     "o": [
+      "RTS",
+      "EPS",
+      "REM",
+      "BIA"
+     ],
+     "a": 2,
+     "e": "In the video: \"REM je mnogo težak\" — REM is very hard."
+    },
+    {
+     "q": "How many euros are given for the near answer?",
+     "o": [
+      "100",
+      "50",
+      "20",
+      "10"
+     ],
+     "a": 1,
+     "e": "In the video: \"možemo da damo 50 evra za ovo\" — we can give 50 euros for this."
+    }
+   ]
+  },
+  {
+   "title": "Vocabulary",
+   "icon": "translate",
+   "about": "Words from the video and their translations",
+   "questions": [
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Ovo je malo *teže* sad.",
+     "o": [
+      "harder",
+      "easier",
+      "longer",
+      "faster"
+     ],
+     "a": 0,
+     "e": "Teže — harder."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "*Porez* na dodatu vrednost.",
+     "o": [
+      "tax",
+      "fund",
+      "bill",
+      "bank"
+     ],
+     "a": 0,
+     "e": "Porez — tax."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Penzijsko i invalidsko *osiguranje*.",
+     "o": [
+      "benefit",
+      "institution",
+      "certificate",
+      "insurance"
+     ],
+     "a": 3,
+     "e": "Osiguranje — insurance."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Nije za emitovanje, ali si negde *blizu*.",
+     "o": [
+      "far",
+      "below",
+      "close",
+      "ahead"
+     ],
+     "a": 2,
+     "e": "Blizu — close."
+    }
+   ]
+  },
+  {
+   "title": "Grammar",
+   "icon": "puzzle",
+   "about": "Cases and prepositions",
+   "questions": [
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Ministarstvo unutrašnjih ___.",
+     "o": [
+      "posao",
+      "poslovi",
+      "poslova",
+      "poslu"
+     ],
+     "a": 2,
+     "e": "Genitive plural: poslova."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Porez na ___ vrednost.",
+     "o": [
+      "dodata",
+      "dodatu",
+      "dodate",
+      "dodatoj"
+     ],
+     "a": 1,
+     "e": "Na + accusative feminine."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Republički fond za zdravstveno ___.",
+     "o": [
+      "osiguranje",
+      "osiguranja",
+      "osiguranju",
+      "osiguranjem"
+     ],
+     "a": 0,
+     "e": "Za + accusative neuter."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Za elektronske ___.",
+     "o": [
+      "medije",
+      "mediji",
+      "medija",
+      "medijima"
+     ],
+     "a": 0,
+     "e": "Za + accusative plural."
+    }
+   ]
+  }
+ ]
+}

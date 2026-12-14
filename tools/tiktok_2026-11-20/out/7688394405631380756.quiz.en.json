@@ -1,0 +1,165 @@
+{
+ "sections": [
+  {
+   "title": "Meaning",
+   "icon": "idea",
+   "about": "What happens in the video",
+   "questions": [
+    {
+     "q": "Who guesses Serbian words?",
+     "o": [
+      "a Korean",
+      "a Japanese",
+      "a Turk",
+      "a German"
+     ],
+     "a": 0,
+     "e": "In the video: \"Korejac pogađa srpske reči\" — a Korean guesses Serbian words."
+    },
+    {
+     "q": "What does \"džabalebaroš\" mean?",
+     "o": [
+      "an idler sitting in cafés",
+      "a teacher",
+      "a cook",
+      "a driver"
+     ],
+     "a": 0,
+     "e": "In the video: \"neko ko tipa po ceo dan sedi po kafićima i ne radi ništa\" — someone who sits in cafés all day and does nothing."
+    },
+    {
+     "q": "Why did the man close the windows?",
+     "o": [
+      "he was told there was a draught",
+      "it was raining",
+      "it was noisy",
+      "it was hot"
+     ],
+     "a": 0,
+     "e": "In the video: \"i onda kaže, jao, promaja\" — and then she says, oh, a draught."
+    },
+    {
+     "q": "What does the word \"šalabajzer\" mean?",
+     "o": [
+      "an unreliable person",
+      "a good friend",
+      "a teacher",
+      "a neighbour"
+     ],
+     "a": 0,
+     "e": "In the video: \"To je kao neka nepouzdana osoba\" — it is like an unreliable person."
+    }
+   ]
+  },
+  {
+   "title": "Vocabulary",
+   "icon": "translate",
+   "about": "Words from the video and their translations",
+   "questions": [
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Džabalebaroš znači neko ko tipa po ceo dan sedi po *kafićima* i ne radi ništa.",
+     "o": [
+      "cafés",
+      "schools",
+      "streets",
+      "houses"
+     ],
+     "a": 0,
+     "e": "Kafić — a café."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "To je kao neka *nepouzdana* osoba, ne možeš da mu veruješ.",
+     "o": [
+      "unreliable",
+      "clever",
+      "beautiful",
+      "old"
+     ],
+     "a": 0,
+     "e": "Nepouzdan — unreliable."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Neki bi mi rekli da sam *korenski* udbaš.",
+     "o": [
+      "through and through",
+      "former",
+      "young",
+      "lonely"
+     ],
+     "a": 0,
+     "e": "Korenski — to the core."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Znaš, hteo sam da otvorim *prozore* i onda kaže, jao, promaja.",
+     "o": [
+      "windows",
+      "doors",
+      "wardrobes",
+      "boxes"
+     ],
+     "a": 0,
+     "e": "Prozor — window."
+    }
+   ]
+  },
+  {
+   "title": "Grammar",
+   "icon": "puzzle",
+   "about": "Cases and prepositions",
+   "questions": [
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Džabalebaroš znači neko ko tipa po ceo ___ sedi po kafićima i ne radi ništa.",
+     "o": [
+      "dan",
+      "dana",
+      "danu",
+      "danom"
+     ],
+     "a": 0,
+     "e": "Po ceo dan — all day (accusative)."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Znaš, hteo sam da otvorim ___ i onda kaže, jao, promaja.",
+     "o": [
+      "prozore",
+      "prozora",
+      "prozorom",
+      "prozoru"
+     ],
+     "a": 0,
+     "e": "Accusative plural: otvoriti prozore."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "I onda sam morao da ___ prozore.",
+     "o": [
+      "zatvorim",
+      "zatvorio",
+      "zatvaranje",
+      "zatvori"
+     ],
+     "a": 0,
+     "e": "Morati da + present: da zatvorim."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Neki bi mi rekli da ___ korenski udbaš.",
+     "o": [
+      "sam",
+      "je",
+      "si",
+      "smo"
+     ],
+     "a": 0,
+     "e": "Da sam — \"that I am\"."
+    }
+   ]
+  }
+ ]
+}

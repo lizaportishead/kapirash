@@ -1,0 +1,165 @@
+{
+ "sections": [
+  {
+   "title": "Meaning",
+   "icon": "idea",
+   "about": "What happens in the video",
+   "questions": [
+    {
+     "q": "How much are the two rings at first?",
+     "o": [
+      "1120",
+      "1280",
+      "2000",
+      "1400"
+     ],
+     "a": 3,
+     "e": "In the video: \"to će biti 1400\" — that will be 1400."
+    },
+    {
+     "q": "What Black Friday discount was promised?",
+     "o": [
+      "10%",
+      "30%",
+      "20%",
+      "50%"
+     ],
+     "a": 2,
+     "e": "In the video: \"imate Black Friday popust, 20%\" — you have a 20% discount."
+    },
+    {
+     "q": "What total did the seller come up with?",
+     "o": [
+      "1120",
+      "1400",
+      "1280",
+      "1000"
+     ],
+     "a": 2,
+     "e": "In the video: \"to izađe 1280\" — which makes 1280."
+    },
+    {
+     "q": "What did the customer's phone show?",
+     "o": [
+      "1280",
+      "1120",
+      "1400",
+      "1200"
+     ],
+     "a": 1,
+     "e": "In the video: \"na telefonu piše 1120\" — the phone says 1120."
+    }
+   ]
+  },
+  {
+   "title": "Vocabulary",
+   "icon": "translate",
+   "about": "Words from the video and their translations",
+   "questions": [
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Evo, ja ću ova dva *prstena*.",
+     "o": [
+      "rings",
+      "bracelets",
+      "pendants",
+      "watches"
+     ],
+     "a": 0,
+     "e": "Prsten — a ring."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Da, da, da, *prekinuli* ste me.",
+     "o": [
+      "interrupted",
+      "called",
+      "forgot",
+      "asked"
+     ],
+     "a": 0,
+     "e": "Prekinuti — to interrupt."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Keš ili *kartica*?",
+     "o": [
+      "receipt",
+      "coins",
+      "transfer",
+      "card"
+     ],
+     "a": 3,
+     "e": "Kartica — a card."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Ali rekli ste da imate Black Friday *popust*, 20%.",
+     "o": [
+      "gift",
+      "item",
+      "discount",
+      "debt"
+     ],
+     "a": 2,
+     "e": "Popust — a discount."
+    }
+   ]
+  },
+  {
+   "title": "Grammar",
+   "icon": "puzzle",
+   "about": "Cases and prepositions",
+   "questions": [
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "To je sa ___?",
+     "o": [
+      "popust",
+      "popusta",
+      "popustom",
+      "popustu"
+     ],
+     "a": 2,
+     "e": "Sa + instrumental: sa popustom."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Ali zašto na ___ piše 1120?",
+     "o": [
+      "telefon",
+      "telefonu",
+      "telefona",
+      "telefonom"
+     ],
+     "a": 1,
+     "e": "Where? — locative: na telefonu."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Pa, je l' možete da mi ___ koliko je 20% od 1400?",
+     "o": [
+      "kažete",
+      "kažem",
+      "kaže",
+      "kazati"
+     ],
+     "a": 0,
+     "e": "Da + present, 2nd pl.: da mi kažete."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Kao što rekoh, to će ___ 1400 minus 20%",
+     "o": [
+      "biti",
+      "bude",
+      "bio",
+      "budu"
+     ],
+     "a": 0,
+     "e": "Future: će biti."
+    }
+   ]
+  }
+ ]
+}

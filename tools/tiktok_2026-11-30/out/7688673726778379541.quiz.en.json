@@ -1,0 +1,165 @@
+{
+ "sections": [
+  {
+   "title": "Meaning",
+   "icon": "idea",
+   "about": "What happens in the video",
+   "questions": [
+    {
+     "q": "What awaits whoever presses the red button?",
+     "o": [
+      "a fine",
+      "a gift at once",
+      "nothing",
+      "a special challenge"
+     ],
+     "a": 3,
+     "e": "In the video: \"čeka poseban izazov\" — a special challenge awaits."
+    },
+    {
+     "q": "What has to be brought?",
+     "o": [
+      "coffee",
+      "juice",
+      "a full glass of water",
+      "bread"
+     ],
+     "a": 2,
+     "e": "In the video: \"Ako mi doneseš punu čašu vode\" — if you bring me a full glass of water."
+    },
+    {
+     "q": "How many minutes are given?",
+     "o": [
+      "5",
+      "10",
+      "2",
+      "1"
+     ],
+     "a": 2,
+     "e": "In the video: \"za 2 minuta\" — in 2 minutes."
+    },
+    {
+     "q": "What can be won?",
+     "o": [
+      "200 euros",
+      "100 euros",
+      "50 euros",
+      "a phone"
+     ],
+     "a": 1,
+     "e": "In the video: \"osvajaš 100 evra\" — you win 100 euros."
+    }
+   ]
+  },
+  {
+   "title": "Vocabulary",
+   "icon": "translate",
+   "about": "Words from the video and their translations",
+   "questions": [
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Prvu osobu koja stisne crveno *dugme*",
+     "o": [
+      "button",
+      "door",
+      "lamp",
+      "pen"
+     ],
+     "a": 0,
+     "e": "Dugme — a button."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Ja sam malo *žedan*.",
+     "o": [
+      "thirsty",
+      "hungry",
+      "tired",
+      "cold"
+     ],
+     "a": 0,
+     "e": "Žedan — thirsty."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "da li će neko skupiti dovoljno *hrabrosti*",
+     "o": [
+      "money",
+      "time",
+      "strength",
+      "courage"
+     ],
+     "a": 3,
+     "e": "Hrabrost — courage."
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "imali smo *sreće* da je bila blizu kafića",
+     "o": [
+      "heat",
+      "boredom",
+      "luck",
+      "lateness"
+     ],
+     "a": 2,
+     "e": "Imati sreće — to be lucky."
+    }
+   ]
+  },
+  {
+   "title": "Grammar",
+   "icon": "puzzle",
+   "about": "Cases and prepositions",
+   "questions": [
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Prvu osobu koja stisne crveno dugme čeka poseban ___.",
+     "o": [
+      "izazova",
+      "izazovu",
+      "izazov",
+      "izazovom"
+     ],
+     "a": 2,
+     "e": "Nominative: poseban izazov."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Ako mi doneseš punu čašu ___",
+     "o": [
+      "voda",
+      "vode",
+      "vodu",
+      "vodi"
+     ],
+     "a": 1,
+     "e": "Genitive: a glass of water."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "Izvinite, može puna čaša ___?",
+     "o": [
+      "vode",
+      "voda",
+      "vodu",
+      "vodom"
+     ],
+     "a": 0,
+     "e": "Genitive: čaša vode."
+    },
+    {
+     "t": "Выбери правильную форму слова",
+     "q": "da je bila blizu ___.",
+     "o": [
+      "kafića",
+      "kafić",
+      "kafiću",
+      "kafićem"
+     ],
+     "a": 0,
+     "e": "Blizu + genitive."
+    }
+   ]
+  }
+ ]
+}
