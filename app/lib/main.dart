@@ -514,6 +514,7 @@ class _HomeShellState extends State<HomeShell> {
   }
 
   Widget _wideShell(Widget Function() buildPages) {
+    final collapsed = store.navCollapsed;
     final items = <(int, IconData, IconData, String)>[
       (_home, KIcons.home, KIcons.homeOn, ui('Главная')),
       (_feed, KIcons.catalog, KIcons.catalogOn, ui('Видео')),
@@ -525,7 +526,10 @@ class _HomeShellState extends State<HomeShell> {
     final profile = (_profile, KIcons.profile, KIcons.profileOn, ui('Профиль'));
     Widget item((int, IconData, IconData, String) it, {VoidCallback? onTap, Widget? avatar}) {
       final (page, icon, on, label) = it;
-      return Padding(
+      final glyph = avatar != null
+          ? SizedBox(width: 24, height: 24, child: avatar)
+          : Icon(_tab == page ? on : icon, size: 24, color: _tab == page ? cInk : cMuted);
+      final button = Padding(
         padding: EdgeInsets.symmetric(horizontal: 12, vertical: 2),
         child: Material(
           color: _tab == page ? cAccent : Colors.transparent,
@@ -535,11 +539,9 @@ class _HomeShellState extends State<HomeShell> {
             onTap: onTap ?? () => _select(page),
             child: Padding(
               padding: EdgeInsets.symmetric(horizontal: 16, vertical: 14),
-              child: Row(
+              child: collapsed ? Center(child: glyph) : Row(
                 children: [
-                  avatar != null
-                      ? SizedBox(width: 24, height: 24, child: avatar)
-                      : Icon(_tab == page ? on : icon, size: 24, color: _tab == page ? cInk : cMuted),
+                  glyph,
                   SizedBox(width: 16),
                   Text(
                     label,
@@ -571,13 +573,21 @@ class _HomeShellState extends State<HomeShell> {
           ),
         ),
       );
+      // Свёрнутый пункт без подписи — название всплывает при наведении.
+      return collapsed ? Tooltip(message: label, child: button) : button;
     }
+
+    final toggle = IconButton(
+      tooltip: ui(collapsed ? 'Развернуть меню' : 'Свернуть меню'),
+      icon: Icon(collapsed ? KIcons.caretRight : KIcons.caretLeft, size: 18, color: cMuted),
+      onPressed: () => setState(() => store.setNavCollapsed(!collapsed)),
+    );
 
     return Scaffold(
       body: Row(
         children: [
           Container(
-            width: 260,
+            width: collapsed ? 76 : 260,
             decoration: BoxDecoration(
               border: Border(right: BorderSide(color: cLine)),
             ),
@@ -588,12 +598,11 @@ class _HomeShellState extends State<HomeShell> {
                   // Высота совпадает с PageTitle и шапками страниц справа.
                   SizedBox(
                     height: kTopBarHeight,
-                    child: Padding(
-                      padding: EdgeInsets.only(left: 28),
+                    child: collapsed ? Center(child: toggle) : Padding(
+                      padding: EdgeInsets.only(left: 28, right: 12),
                       child: Align(
                         alignment: Alignment.centerLeft,
                         child: Row(
-                          mainAxisSize: MainAxisSize.min,
                           children: [
                             Text.rich(
                               TextSpan(
@@ -612,6 +621,8 @@ class _HomeShellState extends State<HomeShell> {
                                 color: cViolet,
                               ),
                             ),
+                            Spacer(),
+                            toggle,
                           ],
                         ),
                       ),
@@ -620,7 +631,19 @@ class _HomeShellState extends State<HomeShell> {
                   Divider(height: 1, color: cLine),
                   SizedBox(height: 12),
                   for (final it in items) item(it),
-                  if (kAddVideoEnabled)
+                  if (kAddVideoEnabled && collapsed)
+                    Padding(
+                      padding: EdgeInsets.only(top: 16),
+                      child: Center(
+                        child: IconButton.filled(
+                          tooltip: ui('Добавить ролик'),
+                          onPressed: _addVideo,
+                          style: IconButton.styleFrom(backgroundColor: cViolet, foregroundColor: cOnViolet),
+                          icon: Icon(KIcons.plus),
+                        ),
+                      ),
+                    )
+                  else if (kAddVideoEnabled)
                     Padding(
                       padding: EdgeInsets.fromLTRB(12, 16, 12, 0),
                       child: FilledButton.icon(

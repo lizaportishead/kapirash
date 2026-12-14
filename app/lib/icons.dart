@@ -35,6 +35,7 @@ abstract final class KIcons {
   static const translate = IconData(0xe4a2, fontFamily: 'Phosphor');
   static const puzzle = IconData(0xe596, fontFamily: 'Phosphor');
   static const done = IconData(0xe184, fontFamily: 'Phosphor');
+  static const caretLeft = IconData(0xe138, fontFamily: 'Phosphor');
   static const caretRight = IconData(0xe13a, fontFamily: 'Phosphor');
   static const youtube = IconData(0xe4fc, fontFamily: 'Phosphor');
   static const tiktok = IconData(0xeaf2, fontFamily: 'Phosphor');

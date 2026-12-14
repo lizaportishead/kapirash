@@ -133,6 +133,8 @@ const _en = <String, String>{
   'Не похоже на ссылку YouTube. Вставь ссылку на ролик целиком.': "That doesn't look like a YouTube link. Paste the full video link.",
   'Не нашли такой ролик на YouTube. Проверь ссылку.': "Couldn't find that video on YouTube. Check the link.",
   'Добавить ролик': 'Add a video',
+  'Свернуть меню': 'Collapse menu',
+  'Развернуть меню': 'Expand menu',
   'Вставить из буфера': 'Paste from clipboard',
   'Добавляем…': 'Adding…',
   'Добавить': 'Add',

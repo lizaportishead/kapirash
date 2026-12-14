@@ -625,7 +625,52 @@ class _PlayerPageState extends State<PlayerPage> {
   }
 
   // Кнопки листают фразы, поэтому живут на карточке фразы — сверху, чтобы не прыгать вместе с её высотой.
-  Widget _controls() => StepButtons(onStep: _step);
+  // На десктопе справа от стрелок переключатель скорости; на телефоне она остаётся в настройках ролика.
+  Widget _controls() {
+    final steps = StepButtons(onStep: _step);
+    if (MediaQuery.sizeOf(context).width < 960) return steps;
+    return Row(
+      children: [
+        Expanded(child: steps),
+        SizedBox(width: 16),
+        ValueListenableBuilder(valueListenable: _rate, builder: (context, rate, _) => _speedMenu(rate)),
+      ],
+    );
+  }
+
+  Widget _speedMenu(double rate) {
+    String label(double r) => r == 1 ? '1×' : '$r×';
+    final style = TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: cInk);
+    return PopupMenuButton<double>(
+      tooltip: ui('Скорость'),
+      initialValue: rate,
+      position: PopupMenuPosition.under,
+      color: cCard,
+      onSelected: (r) => _rate.value = r,
+      itemBuilder: (_) => [
+        for (final r in [0.5, 0.8, 1.0])
+          PopupMenuItem(
+            value: r,
+            child: Text(label(r), style: style.copyWith(color: cText, fontSize: 15)),
+          ),
+      ],
+      child: Container(
+        height: 38,
+        padding: EdgeInsets.only(left: 16, right: 10),
+        decoration: ShapeDecoration(
+          shape: StadiumBorder(side: BorderSide(color: cInk.withValues(alpha: 0.16), width: 1.5)),
+        ),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Text(label(rate), style: style),
+            SizedBox(width: 4),
+            Icon(Icons.expand_more, size: 18, color: cInk),
+          ],
+        ),
+      ),
+    );
+  }
 
   Widget _current(Cue? cue) {
     final ru = cue != null && _showRu ? _ruFor(cue) : '';

@@ -534,6 +534,10 @@ class AppStore extends ChangeNotifier {
     _saveLiked();
   }
 
+  // Сайдбар на десктопе, свёрнутый до значков.
+  bool get navCollapsed => _prefs?.getBool('kap.navCollapsed') ?? false;
+  void setNavCollapsed(bool v) => _prefs?.setBool('kap.navCollapsed', v);
+
   void setCyr(bool v) {
     cyr = v;
     _prefs?.setString('kap.script', v ? 'cyr' : 'lat');
