@@ -762,7 +762,7 @@ class _PodcastPlayerPageState extends State<PodcastPlayerPage> {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   if (_subsLoading) Center(child: KapLoader(size: 32)),
-                  if (cue != null) PhraseWords(cue, onWord: (w, at) => _openWord(w, cue, at)),
+                  if (cue != null) PhraseWords(cue, onSelectStart: _audio.pause, onWord: (w, at) => _openWord(w, cue, at)),
                   if (ru.isNotEmpty) ...[
                     SizedBox(height: 6),
                     Text(

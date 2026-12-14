@@ -723,7 +723,7 @@ class _ClipPageState extends State<_ClipPage> {
       mainAxisSize: MainAxisSize.min,
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        if (cue != null) PhraseWords(cue, onWord: (w, at) => _openWord(w, cue, at), size: size, pad: 2),
+        if (cue != null) PhraseWords(cue, onSelectStart: _tt.pause, onWord: (w, at) => _openWord(w, cue, at), size: size, pad: 2),
         if (ru.isNotEmpty) ...[
           SizedBox(height: 2),
           Text(

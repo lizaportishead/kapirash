@@ -21,6 +21,7 @@ class PhraseWords extends StatefulWidget {
     this.cue, {
     super.key,
     required this.onWord,
+    this.onSelectStart,
     this.size = 22,
     this.spacing = 7,
     this.pad = 4,
@@ -30,6 +31,9 @@ class PhraseWords extends StatefulWidget {
   final Cue cue;
   final Color color;
   final void Function(String word, Rect at) onWord;
+
+  /// Началось выделение фразы: плеер встаёт на паузу, иначе фраза сменится под пальцем и выделение пропадёт.
+  final VoidCallback? onSelectStart;
   final double size, spacing, pad;
   final bool center;
 
@@ -64,6 +68,11 @@ class _PhraseWordsState extends State<PhraseWords> {
     return best;
   }
 
+  void _start(int i) {
+    widget.onSelectStart?.call();
+    setState(() => _from = _to = i);
+  }
+
   void _finish(List<String> words) {
     final a = _from, b = _to;
     setState(() => _from = _to = null);
@@ -95,14 +104,14 @@ class _PhraseWordsState extends State<PhraseWords> {
           GestureDetector(
             key: _keys[i],
             onTap: () => widget.onWord(words[i], _rectOf(i)),
-            onLongPressStart: (d) => setState(() => _from = _to = i),
+            onLongPressStart: (_) => _start(i),
             onLongPressMoveUpdate: (d) {
               final j = _wordAt(d.globalPosition);
               if (j != null && j != _to) setState(() => _to = j);
             },
             onLongPressEnd: (_) => _finish(words),
             onLongPressCancel: () => setState(() => _from = _to = null),
-            onPanStart: drag ? (_) => setState(() => _from = _to = i) : null,
+            onPanStart: drag ? (_) => _start(i) : null,
             onPanUpdate: drag
                 ? (d) {
                     final j = _wordAt(d.globalPosition);

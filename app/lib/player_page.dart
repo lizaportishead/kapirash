@@ -551,7 +551,7 @@ class _PlayerPageState extends State<PlayerPage> {
         mainAxisSize: MainAxisSize.min,
         children: [
           if (_showSr)
-            PhraseWords(cue, onWord: (w, at) => _openWord(w, cue, at), size: 16, spacing: 5, pad: 0, center: true, color: cOnInk),
+            PhraseWords(cue, onSelectStart: _yt.pauseVideo, onWord: (w, at) => _openWord(w, cue, at), size: 16, spacing: 5, pad: 0, center: true, color: cOnInk),
           if (ru.isNotEmpty)
             Text(
               ru,
@@ -653,7 +653,7 @@ class _PlayerPageState extends State<PlayerPage> {
                       style: TextStyle(fontSize: 14, height: 1.45, color: cInk.withValues(alpha: 0.72)),
                     ),
                   if (_subsLoading) Center(child: KapLoader(size: 32)),
-                  if (cue != null && _showSr) PhraseWords(cue, onWord: (w, at) => _openWord(w, cue, at)),
+                  if (cue != null && _showSr) PhraseWords(cue, onSelectStart: _yt.pauseVideo, onWord: (w, at) => _openWord(w, cue, at)),
                   if (ru.isNotEmpty) ...[
                     SizedBox(height: 6),
                     Text(
