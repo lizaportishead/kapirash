@@ -419,6 +419,13 @@ Story? storyById(String wordKey) {
   return null;
 }
 
+/// Номер страницы читалки, на которой встречается [sentence]; 0 — не нашлось.
+int storyPageOf(String text, String sentence) {
+  String norm(String s) => s.split(RegExp(r'\s+')).map(cleanWord).where((w) => w.isNotEmpty).join(' ').toLowerCase();
+  final pages = _StoryReaderState._paginate(text), target = norm(sentence);
+  return 1 + pages.indexWhere((p) => norm(p.expand((para) => para).map((t) => t.word).join(' ')).contains(target));
+}
+
 /// Открывает читалку поверх таббара; [page] — страница, на которой слово было сохранено.
 void openStory(BuildContext context, Story s, {int? page}) {
   if (!s.ready) return;

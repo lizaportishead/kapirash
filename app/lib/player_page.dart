@@ -11,6 +11,7 @@ import 'creator_page.dart';
 import 'icons.dart';
 import 'kap_loader.dart';
 import 'phrase.dart';
+import 'recommend.dart';
 import 'quiz_page.dart';
 import 'store.dart';
 import 'subs.dart';
@@ -25,18 +26,18 @@ import 'install_io.dart' if (dart.library.js_interop) 'install_web.dart' show is
 import 'l10n.dart';
 
 /// Открывает плеер поверх таббара; у клипов из TikTok он свой, вертикальный.
-void openVideo(BuildContext context, Video v, {double? startAt}) {
+/// [replace] — новый плеер встаёт на место текущего, а не поверх него.
+void openVideo(BuildContext context, Video v, {double? startAt, bool replace = false}) {
   if (v.tiktok) return openClip(context, v, startAt: startAt);
   // Свой ролик, пока субтитры не готовы, смотреть нельзя: показываем, как идёт подготовка.
   if (v.mine && store.myVideo(v.id)?.status != SubsStatus.ready) return openProcessing(context, v);
   store.markWatched(v.id);
   trackEvent('video_opened', {'video_id': v.id});
-  Navigator.of(context).push(
-    MaterialPageRoute<void>(
-      settings: urlSettings('PlayerPage', '/video/${v.id}'),
-      builder: (_) => PlayerPage(video: v, startAt: startAt),
-    ),
+  final route = MaterialPageRoute<void>(
+    settings: urlSettings('PlayerPage', '/video/${v.id}'),
+    builder: (_) => PlayerPage(video: v, startAt: startAt),
   );
+  replace ? Navigator.of(context).pushReplacement(route) : Navigator.of(context).push(route);
 }
 
 class PlayerPage extends StatefulWidget {
@@ -295,6 +296,7 @@ class _PlayerPageState extends State<PlayerPage> {
                           framed,
                           SizedBox(height: 10),
                           _current(cue),
+                          _next(),
                         ],
                       ),
                     ),
@@ -403,7 +405,12 @@ class _PlayerPageState extends State<PlayerPage> {
                                   child: Column(
                                     mainAxisSize: MainAxisSize.min,
                                     crossAxisAlignment: CrossAxisAlignment.stretch,
-                                    children: [player, SizedBox(height: 16), KeyedSubtree(key: _subsKey, child: _current(cue))],
+                                    children: [
+                                      player,
+                                      SizedBox(height: 16),
+                                      KeyedSubtree(key: _subsKey, child: _current(cue)),
+                                      _next(),
+                                    ],
                                   ),
                                 ),
                               ),
@@ -714,6 +721,50 @@ class _PlayerPageState extends State<PlayerPage> {
                 ],
               ),
             ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  // Рекомендации под фразой: только ещё не открытые ролики.
+  Widget _next() {
+    final list = nextVideos(videos, widget.video);
+    if (list.isEmpty) return SizedBox.shrink();
+    return Padding(
+      padding: EdgeInsets.only(top: 24),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Text(
+            ui('Что посмотреть дальше'),
+            style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800, color: cText),
+          ),
+          SizedBox(height: 12),
+          LayoutBuilder(
+            builder: (context, c) {
+              final columns = c.maxWidth >= 660 ? 3 : (c.maxWidth >= 480 ? 2 : 1);
+              final width = (c.maxWidth - 12 * (columns - 1)) / columns;
+              return Wrap(
+                spacing: 12,
+                runSpacing: 12,
+                children: [
+                  for (final v in list)
+                    SizedBox(
+                      key: ValueKey(v.id),
+                      width: width,
+                      child: VideoCard(
+                        v,
+                        onTap: () => openVideo(context, v, replace: true),
+                        onChannel: () {
+                          _yt.pauseVideo();
+                          openCreator(context, v.channel);
+                        },
+                      ),
+                    ),
+                ],
+              );
+            },
           ),
         ],
       ),

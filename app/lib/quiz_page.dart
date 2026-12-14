@@ -7,8 +7,11 @@ import 'package:flutter/services.dart';
 import 'icons.dart';
 import 'player_page.dart' show SubPage;
 import 'auth_page.dart';
+import 'stories_page.dart';
 import 'store.dart';
+import 'subs.dart';
 import 'theme.dart';
+import 'videos.dart';
 import 'l10n.dart';
 
 class QuizQuestion {
@@ -269,6 +272,8 @@ class _QuizPageState extends State<QuizPage> {
                 _question(q.text),
                 SizedBox(height: 20),
                 for (var k = 0; k < q.options.length; k++) ...[_option(q, k), SizedBox(height: 8)],
+                // Только после ответа: до него перевод в словаре подсказывал бы.
+                if (_picked != null && _hasWord(q)) Center(child: _SaveWord(q, videoId: widget.videoId, key: ValueKey(_i))),
               ],
             ),
           ),
@@ -283,6 +288,9 @@ class _QuizPageState extends State<QuizPage> {
       ],
     );
   }
+
+  // Слово можно сохранить только из лексики: там оно выделено звёздочками.
+  bool _hasWord(QuizQuestion q) => widget.section.icon == KIcons.translate && q.text.split('*').length > 2;
 
   Widget _question(String text, {double size = 20}) {
     final parts = text.split('*');
@@ -433,6 +441,10 @@ class _QuizPageState extends State<QuizPage> {
                       SizedBox(height: 12),
                       Text(q.why, style: TextStyle(fontSize: 14, height: 1.45, color: cMuted)),
                     ],
+                    if (_hasWord(q)) ...[
+                      SizedBox(height: 8),
+                      Align(alignment: Alignment.centerLeft, child: _SaveWord(q, videoId: widget.videoId, key: ValueKey(wrong[n]))),
+                    ],
                   ],
                 ),
               );
@@ -468,6 +480,83 @@ class _QuizPageState extends State<QuizPage> {
       ),
     );
   }
+}
+
+/// Кнопка «добавить слово из вопроса в словарь»; повторное нажатие убирает.
+class _SaveWord extends StatelessWidget {
+  const _SaveWord(this.q, {super.key, required this.videoId});
+  final QuizQuestion q;
+  final String videoId;
+
+  String get _word => q.text.split('*')[1];
+  String get _key => _word.split(RegExp(r'\s+')).map((w) => toLat(cleanWord(w))).where((w) => w.isNotEmpty).join(' ').toLowerCase();
+
+  Future<void> _toggle() async {
+    final key = _key;
+    if (store.isSaved(key)) return store.remove(key);
+    final sentence = q.text.replaceAll('*', '');
+    var video = videoId;
+    var t = 0.0;
+    Map<String, dynamic> dict = {};
+    try {
+      final v = videoById(videoId);
+      if (v != null) {
+        final subs = await store.loadSubs(v);
+        if (subs != null) {
+          dict = subs.dict;
+          t = _cueStart(parseSubs(subs.sr), sentence);
+        }
+      } else {
+        // Задания рассказа лежат под именем его файла, а слова помнят рассказ по wordKey.
+        final story = stories.firstWhere((s) => s.asset == videoId);
+        video = story.wordKey;
+        dict = await storyDict(story);
+        t = storyPageOf(await storyText(story), sentence).toDouble();
+      }
+    } catch (_) {
+      // Без субтитров и словарика слово всё равно сохраняется — с переводом из задания.
+    }
+    store.add(
+      SavedWord(
+        key: key,
+        tr: (dict[key] as List?)?[0] as String? ?? q.options[q.answer],
+        ctx: sentence,
+        t: t,
+        video: video,
+      )..setLemmaFrom(dict),
+    );
+  }
+
+  // Реплика с выделенным словом, у которой с предложением из задания больше всего общих слов.
+  double _cueStart(List<Cue> cues, String sentence) {
+    Set<String> words(String s) => {for (final w in s.split(RegExp(r'\s+'))) toLat(cleanWord(w)).toLowerCase()};
+    final target = words(sentence), key = _key.split(' ').first;
+    var best = 0.0, score = 0;
+    for (final c in cues) {
+      final w = words(c.text);
+      if (!w.contains(key)) continue;
+      final n = w.intersection(target).length;
+      if (n > score) (best, score) = (c.start, n);
+    }
+    return best;
+  }
+
+  @override
+  Widget build(BuildContext context) => ListenableBuilder(
+    listenable: store,
+    builder: (context, _) {
+      final saved = store.isSaved(_key);
+      return TextButton.icon(
+        onPressed: _toggle,
+        style: TextButton.styleFrom(foregroundColor: cViolet),
+        icon: Icon(saved ? Icons.check_rounded : Icons.add_rounded, size: 20),
+        label: Text(
+          ui(saved ? 'В словаре' : 'Сохранить в словарь'),
+          style: TextStyle(fontFamily: kFont, fontSize: 14, fontWeight: FontWeight.w700),
+        ),
+      );
+    },
+  );
 }
 
 /// Салют на экране «всё верно»: несколько залпов подряд, без внешних пакетов.

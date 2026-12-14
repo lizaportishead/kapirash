@@ -598,32 +598,26 @@ class _HomeShellState extends State<HomeShell> {
                   // Высота совпадает с PageTitle и шапками страниц справа.
                   SizedBox(
                     height: kTopBarHeight,
-                    child: collapsed ? Center(child: toggle) : Padding(
+                    child: collapsed ? null : Padding(
                       padding: EdgeInsets.only(left: 28, right: 12),
                       child: Align(
                         alignment: Alignment.centerLeft,
-                        child: Row(
-                          children: [
-                            Text.rich(
+                        child: Text.rich(
+                          TextSpan(
+                            text: brandName,
+                            children: [
                               TextSpan(
-                                text: brandName,
-                                children: [
-                                  TextSpan(
-                                    text: '?',
-                                    style: TextStyle(color: cAccent),
-                                  ),
-                                ],
+                                text: '?',
+                                style: TextStyle(color: cAccent),
                               ),
-                              style: TextStyle(
-                                fontSize: 22.5,
-                                fontWeight: FontWeight.w900,
-                                letterSpacing: -0.75,
-                                color: cViolet,
-                              ),
-                            ),
-                            Spacer(),
-                            toggle,
-                          ],
+                            ],
+                          ),
+                          style: TextStyle(
+                            fontSize: 22.5,
+                            fontWeight: FontWeight.w900,
+                            letterSpacing: -0.75,
+                            color: cViolet,
+                          ),
                         ),
                       ),
                     ),
@@ -654,7 +648,18 @@ class _HomeShellState extends State<HomeShell> {
                       ),
                     ),
                   Spacer(),
-                  item(profile, avatar: store.user == null ? null : ProfileAvatar(radius: 12)),
+                  // Стрелка сворачивания внизу: наверху она стояла вплотную к «Назад» открытой страницы.
+                  if (collapsed) ...[
+                    Center(child: toggle),
+                    SizedBox(height: 4),
+                    item(profile, avatar: store.user == null ? null : ProfileAvatar(radius: 12)),
+                  ] else
+                    Row(
+                      children: [
+                        Expanded(child: item(profile, avatar: store.user == null ? null : ProfileAvatar(radius: 12))),
+                        Padding(padding: EdgeInsets.only(right: 12), child: toggle),
+                      ],
+                    ),
                   SizedBox(height: 12),
                 ],
               ),

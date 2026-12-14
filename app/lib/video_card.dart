@@ -14,9 +14,12 @@ import 'l10n.dart';
 /// Карточка ролика в списке. Имя канала ведёт на страницу креатора, если [showChannel] включён.
 /// Внизу превью — шкала просмотра, как на YouTube.
 class VideoCard extends StatelessWidget {
-  const VideoCard(this.v, {super.key, this.showChannel = true});
+  const VideoCard(this.v, {super.key, this.showChannel = true, this.onTap, this.onChannel});
   final Video v;
   final bool showChannel;
+
+  /// Замена обычным переходам по карточке и по имени канала — для списка под плеером.
+  final VoidCallback? onTap, onChannel;
 
   @override
   Widget build(BuildContext context) {
@@ -30,7 +33,7 @@ class VideoCard extends StatelessWidget {
         borderRadius: BorderRadius.circular(8),
         clipBehavior: Clip.antiAlias,
         child: InkWell(
-          onTap: () => openVideo(context, v),
+          onTap: onTap ?? () => openVideo(context, v),
           child: Padding(
             padding: EdgeInsets.all(8),
             // Метки и шкала меняются, пока карточка на экране: ролик посмотрели, сохранили из него слово.
@@ -128,7 +131,7 @@ class VideoCard extends StatelessWidget {
               Flexible(
                 child: InkWell(
                   borderRadius: BorderRadius.circular(6),
-                  onTap: () => openCreator(context, v.channel),
+                  onTap: onChannel ?? () => openCreator(context, v.channel),
                   child: Padding(
                     padding: EdgeInsets.symmetric(vertical: 4),
                     child: Row(

@@ -49,6 +49,22 @@ List<Video> recommendVideos(List<Video> list, {String? level, List<String> inter
   return sorted.take(limit).toList();
 }
 
+/// Что предложить под плеером, только из неоткрытых роликов: два того же автора, два на ту же тему от других,
+/// остальные — самые популярные. Если своих или тематических меньше, их места занимают популярные.
+List<Video> nextVideos(List<Video> list, Video current, {int limit = 6}) {
+  final fresh = [
+    for (final v in list)
+      if (v.id != current.id && !store.isWatched(v.id)) v,
+  ]..sort((a, b) => b.views.compareTo(a.views));
+  final picked = <Video>[];
+  void take(bool Function(Video) match, int n) =>
+      picked.addAll(fresh.where((v) => !picked.contains(v) && match(v)).take(n).toList());
+  take((v) => v.channel == current.channel, 2);
+  if (current.topic.isNotEmpty) take((v) => v.topic == current.topic && v.channel != current.channel, 2);
+  take((_) => true, limit - picked.length);
+  return picked;
+}
+
 /// Шортсы для главной: подходящие уровню и темам первыми, просмотренные в конец, при равных баллах — новые (clips уже от новых к старым).
 List<Video> recommendClips(List<Video> list, {String? level, List<String> interests = const [], int limit = 6}) {
   double score(Video v) =>
