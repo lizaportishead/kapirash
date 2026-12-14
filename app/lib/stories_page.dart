@@ -15,6 +15,7 @@ import 'phrase.dart';
 import 'player_page.dart' show SubPage;
 import 'quiz_page.dart';
 import 'store.dart';
+import 'story_import.dart';
 import 'subs.dart';
 import 'theme.dart';
 import 'player_page.dart' show SettingsButton;
@@ -377,14 +378,18 @@ Future<void> loadMyStories() async {
           dictRu: Map<String, dynamic>.from(r['dict'] as Map),
           dictEn: r['dict_en'] == null ? null : Map<String, dynamic>.from(r['dict_en'] as Map),
           status: r['status'] as String,
-          blurb: ((r['body'] as String).split('\n\n').first).length > 160
-              ? '${((r['body'] as String).split('\n\n').first).substring(0, 160)}…'
-              : (r['body'] as String).split('\n\n').first,
+          blurb: _blurb(r['body'] as String),
         ),
     ];
     stories = [...mine, ..._builtInStories];
     storiesRev.value++;
   } catch (_) {}
+}
+
+// Начало текста без названий глав.
+String _blurb(String body) {
+  final p = body.split('\n\n').firstWhere((p) => !p.startsWith(kHeading), orElse: () => '');
+  return p.length > 160 ? '${p.substring(0, 160)}…' : p;
 }
 
 Future<void> deleteMyStory(Story s) async {
@@ -397,7 +402,11 @@ Future<String> storyText(Story s) async => s.body ?? await rootBundle.loadString
 
 /// Словарь рассказа; у своего может быть пустым, пока Claude не обработал заявку.
 Future<Map<String, dynamic>> storyDict(Story s) async {
-  if (s.mine) return (store.lang == 'en' ? s.dictEn : null) ?? s.dictRu ?? {};
+  // Свой рассказ переведён на один язык; если сейчас выбран другой, показываем что есть.
+  if (s.mine) {
+    final ru = s.dictRu ?? {}, en = s.dictEn ?? {};
+    return store.lang == 'en' ? (en.isEmpty ? ru : en) : (ru.isEmpty ? en : ru);
+  }
   return jsonDecode(await store.assetText('${s.asset}.dict.json', en: '${s.asset}.dict.en.json'))
       as Map<String, dynamic>;
 }
@@ -861,8 +870,9 @@ class _StoryCard extends StatelessWidget {
 
 /// Одно слово текста и предложение, в котором оно стоит, — его покажем в карточке слова.
 class _Token {
-  const _Token(this.word, this.sentence);
+  const _Token(this.word, this.sentence, {this.heading = false});
   final String word, sentence;
+  final bool heading;
 }
 
 class StoryReader extends StatefulWidget {
@@ -936,8 +946,16 @@ class _StoryReaderState extends State<StoryReader> {
     var page = <List<_Token>>[];
     var size = 0;
     for (final p in text.split(RegExp(r'\n\s*\n'))) {
-      final para = p.trim();
+      var para = p.trim();
+      final heading = para.startsWith(kHeading);
+      if (heading) para = para.substring(kHeading.length).trim();
       if (para.isEmpty) continue;
+      // Глава начинается с новой страницы; подряд идущие названия (часть и глава) остаются вместе.
+      if (heading && page.any((x) => !x.first.heading)) {
+        pages.add(page);
+        page = [];
+        size = 0;
+      }
       var tokens = <_Token>[];
       for (final s in para.split(RegExp(r'(?<=[.!?])\s+'))) {
         if (size > 0 && size + s.length > 560) {
@@ -948,7 +966,7 @@ class _StoryReaderState extends State<StoryReader> {
           size = 0;
         }
         for (final w in s.split(' ')) {
-          tokens.add(_Token(w, s));
+          tokens.add(_Token(w, s, heading: heading));
         }
         size += s.length + 1;
       }
@@ -991,6 +1009,44 @@ class _StoryReaderState extends State<StoryReader> {
     } else if (_ctl.hasClients) {
       _ctl.jumpToPage(to);
     }
+  }
+
+  // Названия глав и страницы, с которых они начинаются.
+  List<(String, int)> get _toc => [
+    for (var i = 0; i < _pages.length; i++)
+      for (final para in _pages[i])
+        if (para.first.heading) (para.map((t) => t.word).join(' '), i + 1),
+  ];
+
+  void _showToc() {
+    showModalBottomSheet<void>(
+      context: context,
+      backgroundColor: cCard,
+      isScrollControlled: true,
+      builder: (ctx) => SafeArea(
+        child: ConstrainedBox(
+          constraints: BoxConstraints(maxHeight: MediaQuery.of(ctx).size.height * 0.7),
+          child: ListView(
+            shrinkWrap: true,
+            padding: EdgeInsets.symmetric(vertical: 8),
+            children: [
+              for (final (title, page) in _toc)
+                ListTile(
+                  title: Text(
+                    store.conv(title),
+                    style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: cText),
+                  ),
+                  trailing: Text(ui('стр. {0}', [page]), style: TextStyle(fontSize: 12, color: cFaint)),
+                  onTap: () {
+                    Navigator.pop(ctx);
+                    _jump(page);
+                  },
+                ),
+            ],
+          ),
+        ),
+      ),
+    );
   }
 
   // Слова из этого рассказа; нажатие переносит на страницу, где слово было сохранено.
@@ -1260,6 +1316,12 @@ class _StoryReaderState extends State<StoryReader> {
             style: TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: cText),
           ),
         ),
+        if (_toc.isNotEmpty)
+          IconButton(
+            tooltip: ui('Оглавление'),
+            icon: Icon(Icons.toc_rounded, size: 24, color: cText),
+            onPressed: _showToc,
+          ),
         ListenableBuilder(
           listenable: store,
           builder: (context, _) {
@@ -1503,7 +1565,8 @@ class _StoryReaderState extends State<StoryReader> {
     return Text(
       store.conv(t.word),
       style: TextStyle(
-        fontSize: _wide ? 18 : 19,
+        fontSize: (_wide ? 18 : 19) + (t.heading ? 3 : 0),
+        fontWeight: t.heading ? FontWeight.w800 : null,
         height: 1.5,
         color: cText,
         // Сохранённые слова подчёркнуты фиолетовым, как в субтитрах.

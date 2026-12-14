@@ -89,6 +89,8 @@ class _AddStorySheetState extends State<_AddStorySheet> {
         'level': _level,
         'body': t.text,
         'pages': pageCount(t.text),
+        // Пустой dict_en — метка «переводить на английский», без него перевод русский (tools/my_stories).
+        if (store.lang == 'en') 'dict_en': <String, dynamic>{},
       });
       await loadMyStories();
       // Уведомление в Telegram; если не дошло, рассказ всё равно в очереди.

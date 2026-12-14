@@ -29,6 +29,14 @@ void main() {
     expect(t.text, 'Prva rečenica.\n\nDruga.');
   });
 
+  test('fb2: названия разделов помечены как главы', () {
+    const x = '<?xml version="1.0" encoding="utf-8"?><FictionBook><body>'
+        '<section><title><p>Део први</p></title><section><title><p>I</p><p>Мост</p></title><p>Река тече.</p></section></section>'
+        '</body></FictionBook>';
+    final t = importFile('a.fb2', Uint8List.fromList(utf8.encode(x)));
+    expect(t.text, '# Deo prvi\n\n# I. Most\n\nReka teče.');
+  });
+
   test('docx', () {
     const doc = '<w:document xmlns:w="w"><w:body><w:p><w:r><w:t>Zdravo</w:t></w:r></w:p>'
         '<w:p><w:r><w:t>svete</w:t></w:r></w:p></w:body></w:document>';

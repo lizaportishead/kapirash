@@ -4,8 +4,8 @@
     process.py pull [--dir work]   — берёт заявки queued, пишет <dir>/<id>.txt и <dir>/<id>.todo.json:
                                      слова, которых нет ни в одном словаре приложения (их переводит Claude)
     process.py push <id> <fill.json> [--dir work]
-                                   — fill.json = {"слово": ["перевод", "пометка", "translation", "note"]};
-                                     собирает словарь (старые записи + новые), кладёт в строку, status=ready
+                                   — fill.json = {"слово": ["перевод", "пометка"]} на языке заявки
+                                     (pull пишет его в консоль: ru или en); собирает словарь (старые записи + новые), кладёт в строку, status=ready
     process.py fail <id> "причина"
 
 Словарь — как у встроенных рассказов: ключ — слово в нижнем регистре без знаков, значение — [перевод, пометка].
@@ -52,40 +52,43 @@ def words(text):
     return sorted({cw(w).lower() for w in text.split() if cw(w)})
 
 
+def lang_of(row):
+    # Переводим только на язык пользователя: приложение помечает английскую заявку пустым dict_en.
+    return 'ru' if row.get('dict_en') is None else 'en'
+
+
 def main():
     a = sys.argv[1:]
     out = a[a.index('--dir') + 1] if '--dir' in a else 'work'
     os.makedirs(out, exist_ok=True)
     if a[0] == 'pull':
-        ru = known(False)
-        rows = call('GET', 'my_stories?status=eq.queued&select=id,title,body&order=created_at')
+        rows = call('GET', 'my_stories?status=eq.queued&select=id,title,body,dict_en&order=created_at')
         for r in rows or []:
             call('PATCH', f'my_stories?id=eq.{r["id"]}', {'status': 'processing'})
             open(f'{out}/{r["id"]}.txt', 'w', encoding='utf-8').write(r['body'])
-            todo = [w for w in words(r['body']) if w not in ru]
+            have = known(lang_of(r) == 'en')
+            todo = [w for w in words(r['body']) if w not in have]
             json.dump(todo, open(f'{out}/{r["id"]}.todo.json', 'w', encoding='utf-8'), ensure_ascii=False)
-            print(r['id'], r['title'], f'слов всего {len(words(r["body"]))}, нужен перевод {len(todo)}')
+            print(r['id'], r['title'], f'слов всего {len(words(r["body"]))}, нужен перевод {len(todo)}, язык {lang_of(r)}')
         if not rows:
             print('очередь пуста')
     elif a[0] == 'push':
         sid, fill = a[1], json.load(open(a[2], encoding='utf-8'))
-        body = call('GET', f'my_stories?id=eq.{sid}&select=body')[0]['body']
-        ru, en = known(False), known(True)
-        dru, den = {}, {}
+        row = call('GET', f'my_stories?id=eq.{sid}&select=body,dict_en')[0]
+        body, lang = row['body'], lang_of(row)
+        have = known(lang == 'en')
+        d = {}
         for w in words(body):
             if w in fill:
-                f = fill[w]
-                dru[w] = [f[0], f[1]]
-                den[w] = [f[2], f[3]] if len(f) >= 4 else [f[0], f[1]]
-            elif w in ru:
-                dru[w] = ru[w]
-                if w in en:
-                    den[w] = en[w]
-        missing = [w for w in words(body) if w not in dru]
+                d[w] = fill[w][:2]
+            elif w in have:
+                d[w] = have[w]
+        missing = [w for w in words(body) if w not in d]
         call('PATCH', f'my_stories?id=eq.{sid}', {
-            'dict': dru, 'dict_en': den, 'status': 'ready', 'error': None,
+            'dict': d if lang == 'ru' else {}, 'dict_en': d if lang == 'en' else None,
+            'status': 'ready', 'error': None,
             'finished_at': __import__('datetime').datetime.utcnow().isoformat() + 'Z'})
-        print('готово', sid, f'слов в словаре {len(dru)}, без перевода {len(missing)}')
+        print('готово', sid, f'язык {lang}, слов в словаре {len(d)}, без перевода {len(missing)}')
     elif a[0] == 'fail':
         call('PATCH', f'my_stories?id=eq.{a[1]}', {'status': 'failed', 'error': a[2]})
     else:

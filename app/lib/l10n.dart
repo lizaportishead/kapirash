@@ -187,6 +187,7 @@ const _en = <String, String>{
   'Настройки ролика': 'Video settings',
   'Скорость': 'Speed',
   'Настройки книги': 'Book settings',
+  'Оглавление': 'Contents',
   'Настройки подкаста': 'Podcast settings',
   'Сербские субтитры': 'Serbian subtitles',
   'Русские субтитры': 'Russian subtitles',

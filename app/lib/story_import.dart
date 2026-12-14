@@ -17,6 +17,9 @@ class ImportedText {
   final bool cut;
 }
 
+/// Так в тексте помечено название главы: читалка начинает её с новой страницы и добавляет в оглавление.
+const kHeading = '# ';
+
 const formats = ['txt', 'fb2', 'epub', 'docx'];
 
 /// Достаёт из файла чистый текст (абзацы через пустую строку), название и автора, если они есть.
@@ -82,9 +85,16 @@ ImportedText _fb2(String s) {
   for (final body in doc.findAllElements('body')) {
     // Примечания (<body name="notes">) в текст не берём.
     if (body.getAttribute('name') == 'notes') continue;
-    for (final p in body.findAllElements('p')) {
-      final t = p.innerText.trim();
-      if (t.isNotEmpty) paras.add(t);
+    for (final e in body.descendantElements) {
+      final name = e.name.local;
+      // Название главы — это <title> раздела; в нём бывает несколько строк, склеиваем их в одну.
+      if (name == 'title' && e.parentElement?.name.local == 'section') {
+        final t = e.findAllElements('p').map((p) => p.innerText.trim()).where((x) => x.isNotEmpty).join('. ');
+        if (t.isNotEmpty) paras.add('$kHeading$t');
+      } else if (name == 'p' && !e.ancestorElements.any((a) => a.name.local == 'title' && a.parentElement?.name.local == 'section')) {
+        final t = e.innerText.trim();
+        if (t.isNotEmpty) paras.add(t);
+      }
     }
   }
   return prepareText(paras.join('\n\n'), title: title, author: author);
