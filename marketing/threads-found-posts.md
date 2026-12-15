@@ -79,3 +79,15 @@
 | @groomer.valeria | 01.12 | Переехала в Белград, задача №1 — выучить сербский (грумер, ищет клиентов) | https://www.threads.com/@groomer.valeria/post/DgZyYjSF3EY | черновик готов |
 | @yulii_s13_ | 29.11 | Учит самостоятельно, ищет мультфильмы с субтитрами | https://www.threads.com/@yulii_s13_/post/DgVWQuDEpL5 | черновик готов |
 | @krlvaa | 30.11 | Знает слова только в инфинитиве (комментарий в той же ветке) | https://www.threads.com/@krlvaa/post/DgX5X1jkRpD | черновик готов |
+
+## Находки 14.12.2026
+
+| Автор | О чём | Пост | Статус |
+|---|---|---|---|
+| @stepankovalevv | Белград, оформляет ВНЖ, ищет, кто поможет на сербском в банке и медцентре | https://www.threads.com/@stepankovalevv/post/Dg7wdJkAPnB | черновик готов |
+| @taisijaak | Зовёт собираться в кафе в Белграде и учить сербский (9 225 просмотров, 72 ответа) | https://www.threads.com/@taisijaak/post/Dg0G-ONk5we | черновик готов |
+| @elinaflame | Ищет репетитора или онлайн-школу до A2–B1 (5 695 просмотров, 31 ответ) | https://www.threads.com/@elinaflame/post/DgsjdB0iLvI | черновик готов |
+| @ksyu_0999 | Выучила сербский, хочет в театр, боится не понять (08–09.12) | https://www.threads.com/@ksyu_0999/post/DguZHl8jS0- | черновик готов |
+| @ilenkovdima | «Учите сербский или хватает русского и английского?» (06.12, 39 ответов) | ссылка на ветку: https://www.threads.com/@yulii_s13_/post/Dg8Js5NEqg6 (свежий комментарий в ней) | не готовили |
+
+Новый конкурент: Dialekt (dialekt.rs), приложение для чтения книг и новостей на сербском; автор @romandeniskin рекламирует его в ветке @taisijaak.

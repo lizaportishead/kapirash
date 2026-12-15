@@ -11,6 +11,7 @@ import 'store.dart';
 import 'stories_page.dart';
 import 'subs.dart';
 import 'theme.dart';
+import 'verb_forms.dart';
 import 'videos.dart';
 import 'l10n.dart';
 
@@ -605,6 +606,7 @@ class _WordSheet extends StatelessWidget {
                 style: TextStyle(fontSize: 14, height: 1.45, color: cMuted),
               ),
             ],
+            VerbFormsBlock(lemma: w.lemma ?? w.key),
             if (links != null) ...[SizedBox(height: 18), links],
             SizedBox(height: 22),
             Material(

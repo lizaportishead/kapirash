@@ -214,6 +214,8 @@ class HomeShell extends StatefulWidget {
 }
 
 class _HomeShellState extends State<HomeShell> {
+  // Свёрнутое меню при наведении раскрывается поверх страницы.
+  bool _navHover = false;
   final _tabN = ValueNotifier<int>(0);
   final _navKey = GlobalKey<NavigatorState>();
   int get _tab => _tabN.value;
@@ -514,7 +516,7 @@ class _HomeShellState extends State<HomeShell> {
   }
 
   Widget _wideShell(Widget Function() buildPages) {
-    final collapsed = store.navCollapsed;
+    final stored = store.navCollapsed;
     final items = <(int, IconData, IconData, String)>[
       (_home, KIcons.home, KIcons.homeOn, ui('Главная')),
       (_feed, KIcons.catalog, KIcons.catalogOn, ui('Видео')),
@@ -524,7 +526,7 @@ class _HomeShellState extends State<HomeShell> {
       (_words, KIcons.words, KIcons.wordsOn, ui('Словарь')),
     ];
     final profile = (_profile, KIcons.profile, KIcons.profileOn, ui('Профиль'));
-    Widget item((int, IconData, IconData, String) it, {VoidCallback? onTap, Widget? avatar}) {
+    Widget item(bool collapsed, (int, IconData, IconData, String) it, {VoidCallback? onTap, Widget? avatar}) {
       final (page, icon, on, label) = it;
       final glyph = avatar != null
           ? SizedBox(width: 24, height: 24, child: avatar)
@@ -536,7 +538,10 @@ class _HomeShellState extends State<HomeShell> {
           borderRadius: BorderRadius.circular(16),
           clipBehavior: Clip.antiAlias,
           child: InkWell(
-            onTap: onTap ?? () => _select(page),
+            onTap: onTap ?? () {
+              if (_navHover) setState(() => _navHover = false);
+              _select(page);
+            },
             child: Padding(
               padding: EdgeInsets.symmetric(horizontal: 16, vertical: 14),
               child: collapsed ? Center(child: glyph) : Row(
@@ -577,18 +582,19 @@ class _HomeShellState extends State<HomeShell> {
       return collapsed ? Tooltip(message: label, child: button) : button;
     }
 
-    final toggle = IconButton(
+    Widget toggle(bool collapsed) => IconButton(
       tooltip: ui(collapsed ? 'Развернуть меню' : 'Свернуть меню'),
-      icon: Icon(collapsed ? KIcons.caretRight : KIcons.caretLeft, size: 18, color: cMuted),
-      onPressed: () => setState(() => store.setNavCollapsed(!collapsed)),
+      icon: CustomPaint(size: Size(22, 22), painter: _SidebarIconPainter(cMuted, pointRight: collapsed)),
+      onPressed: () => setState(() {
+        _navHover = false;
+        store.setNavCollapsed(!stored);
+      }),
     );
 
-    return Scaffold(
-      body: Row(
-        children: [
-          Container(
+    Widget sidebar(bool collapsed) => Container(
             width: collapsed ? 76 : 260,
             decoration: BoxDecoration(
+              color: Theme.of(context).scaffoldBackgroundColor,
               border: Border(right: BorderSide(color: cLine)),
             ),
             child: SafeArea(
@@ -624,7 +630,7 @@ class _HomeShellState extends State<HomeShell> {
                   ),
                   Divider(height: 1, color: cLine),
                   SizedBox(height: 12),
-                  for (final it in items) item(it),
+                  for (final it in items) item(collapsed, it),
                   if (kAddVideoEnabled && collapsed)
                     Padding(
                       padding: EdgeInsets.only(top: 16),
@@ -650,22 +656,23 @@ class _HomeShellState extends State<HomeShell> {
                   Spacer(),
                   // Стрелка сворачивания внизу: наверху она стояла вплотную к «Назад» открытой страницы.
                   if (collapsed) ...[
-                    Center(child: toggle),
+                    Center(child: toggle(true)),
                     SizedBox(height: 4),
-                    item(profile, avatar: store.user == null ? null : ProfileAvatar(radius: 12)),
+                    item(collapsed, profile, avatar: store.user == null ? null : ProfileAvatar(radius: 12)),
                   ] else
                     Row(
                       children: [
-                        Expanded(child: item(profile, avatar: store.user == null ? null : ProfileAvatar(radius: 12))),
-                        Padding(padding: EdgeInsets.only(right: 12), child: toggle),
+                        Expanded(child: item(collapsed, profile, avatar: store.user == null ? null : ProfileAvatar(radius: 12))),
+                        Padding(padding: EdgeInsets.only(right: 12), child: toggle(false)),
                       ],
                     ),
                   SizedBox(height: 12),
                 ],
               ),
             ),
-          ),
-          Expanded(
+          );
+
+    final content = Expanded(
             child: SafeArea(
               // Свой навигатор: страницы второго уровня открываются здесь, а сайдбар остаётся на месте.
               // Поля и ширину держат только вкладки; открытые поверх страницы занимают всю область, и их шапка идёт на всю ширину.
@@ -685,9 +692,65 @@ class _HomeShellState extends State<HomeShell> {
                 ),
               ),
             ),
+          );
+
+    return Scaffold(
+      body: Stack(
+        children: [
+          Row(
+            children: [
+              stored ? MouseRegion(onEnter: (_) => setState(() => _navHover = true), child: sidebar(true)) : sidebar(false),
+              content,
+            ],
           ),
+          if (stored && _navHover)
+            Positioned(
+              left: 0,
+              top: 0,
+              bottom: 0,
+              child: MouseRegion(
+                onExit: (_) => setState(() => _navHover = false),
+                child: Material(
+                  elevation: 12,
+                  shadowColor: Colors.black38,
+                  child: sidebar(false),
+                ),
+              ),
+            ),
         ],
       ),
     );
   }
+}
+
+/// Иконка панели: скруглённый квадрат, вертикальная перегородка и шеврон в левой части.
+class _SidebarIconPainter extends CustomPainter {
+  _SidebarIconPainter(this.color, {required this.pointRight});
+  final Color color;
+  final bool pointRight;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final p = Paint()
+      ..color = color
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = 1.8
+      ..strokeCap = StrokeCap.round
+      ..strokeJoin = StrokeJoin.round;
+    final w = size.width, h = size.height;
+    canvas.drawRRect(RRect.fromRectAndRadius(Rect.fromLTWH(1, 1, w - 2, h - 2), Radius.circular(w * 0.22)), p);
+    final dx = w * 0.4;
+    canvas.drawLine(Offset(dx, 1), Offset(dx, h - 1), p);
+    final cx = dx / 2, cy = h / 2, a = w * 0.11;
+    final path = Path();
+    if (pointRight) {
+      path..moveTo(cx - a / 2, cy - a * 1.2)..lineTo(cx + a / 2, cy)..lineTo(cx - a / 2, cy + a * 1.2);
+    } else {
+      path..moveTo(cx + a / 2, cy - a * 1.2)..lineTo(cx - a / 2, cy)..lineTo(cx + a / 2, cy + a * 1.2);
+    }
+    canvas.drawPath(path, p);
+  }
+
+  @override
+  bool shouldRepaint(_SidebarIconPainter o) => o.color != color || o.pointRight != pointRight;
 }
