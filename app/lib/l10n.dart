@@ -510,6 +510,7 @@ const _en = <String, String>{
   'Прослушать {0}': 'Listen to {0}',
   'В процессе': 'In progress',
   'Выучено': 'Learned',
+  'Выучил': 'Learned it',
   'Выученных слов пока нет.': 'No learned words yet.',
   'Все слова выучены.': 'All words are learned.',
   'Вернуть в изучение': 'Back to learning',

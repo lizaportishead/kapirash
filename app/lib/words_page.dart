@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 import 'fav_button.dart';
 import 'icons.dart';
 import 'learn_page.dart';
 import 'liked_page.dart';
-import 'phrase.dart';
 import 'player_page.dart';
 import 'podcasts_page.dart';
 import 'store.dart';
@@ -514,30 +514,30 @@ class _WordSheet extends StatelessWidget {
         ? () => open(() => _openSource(context, w.video, t: w.t))
         : null;
     final links = w.key.contains(' ')
-        ? <Widget>[]
-        : <Widget>[
-              LinkButton(
-                icon: Image.asset('assets/glosbe.png', width: 18, height: 18),
-                label: 'Glosbe',
-                url: Uri.https('glosbe.com', '/sr/${store.lang == 'en' ? 'en' : 'ru'}/${toCyr(toLat(w.key))}'),
-              ),
-              LinkButton(
-                icon: Text(
-                  'W',
-                  style: TextStyle(
-                    fontFamily: 'serif',
-                    fontSize: 17,
-                    fontWeight: FontWeight.w700,
-                    height: 1,
-                    color: cMuted,
-                  ),
+        ? <(Widget, String, Uri)>[]
+        : <(Widget, String, Uri)>[
+            (
+              Image.asset('assets/glosbe.png', width: 18, height: 18),
+              'Glosbe',
+              Uri.https('glosbe.com', '/sr/${store.lang == 'en' ? 'en' : 'ru'}/${toCyr(toLat(w.key))}'),
+            ),
+            (
+              Text(
+                'W',
+                style: TextStyle(
+                  fontFamily: 'serif',
+                  fontSize: 17,
+                  fontWeight: FontWeight.w700,
+                  height: 1,
+                  color: cMuted,
                 ),
-                label: 'Wiktionary',
-                url: Uri.https(
-                  'en.wiktionary.org',
-                  '/wiki/${toLat(w.lemma ?? w.key)}',
-                ).replace(fragment: 'Serbo-Croatian'),
               ),
+              'Wiktionary',
+              Uri.https(
+                'en.wiktionary.org',
+                '/wiki/${toLat(w.lemma ?? w.key)}',
+              ).replace(fragment: 'Serbo-Croatian'),
+            ),
           ];
     return SafeArea(
       child: SingleChildScrollView(
@@ -576,6 +576,32 @@ class _WordSheet extends StatelessWidget {
                   },
                   ),
                 ),
+                if (links.isNotEmpty)
+                  PopupMenuButton<Uri>(
+                    tooltip: ui('Ещё'),
+                    icon: Icon(Icons.more_horiz_rounded, size: 22, color: cMuted),
+                    style: IconButton.styleFrom(visualDensity: VisualDensity.compact),
+                    position: PopupMenuPosition.under,
+                    color: cCard,
+                    shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+                    onSelected: (url) => launchUrl(url, mode: LaunchMode.externalApplication),
+                    itemBuilder: (_) => [
+                      for (final (icon, label, url) in links)
+                        PopupMenuItem(
+                          value: url,
+                          child: Row(
+                            children: [
+                              SizedBox(width: 18, height: 18, child: Center(child: icon)),
+                              SizedBox(width: 10),
+                              Text(
+                                label,
+                                style: TextStyle(fontSize: 13, fontWeight: FontWeight.w600, color: cText),
+                              ),
+                            ],
+                          ),
+                        ),
+                    ],
+                  ),
                 IconButton(
                   visualDensity: VisualDensity.compact,
                   icon: Icon(Icons.close, size: 22, color: cMuted),
@@ -588,6 +614,19 @@ class _WordSheet extends StatelessWidget {
               Text(
                 w.tr,
                 style: TextStyle(fontSize: 22, fontWeight: FontWeight.w800, height: 1.25, color: cAccentText),
+              ),
+            ],
+            if (w.learned) ...[
+              SizedBox(height: 8),
+              Row(
+                children: [
+                  Icon(Icons.check_rounded, size: 14, color: cMuted),
+                  SizedBox(width: 4),
+                  Text(
+                    ui('Выучено'),
+                    style: TextStyle(fontSize: 12, fontWeight: FontWeight.w700, color: cMuted),
+                  ),
+                ],
               ),
             ],
             SizedBox(height: 18),
@@ -604,7 +643,7 @@ class _WordSheet extends StatelessWidget {
                     children: [
                       Text.rich(
                         TextSpan(children: _WordsPageState._ctxSpans(store.conv(w.ctx), {w.key, w.heard, ...w.forms})),
-                        style: TextStyle(fontSize: 14, height: 1.45, color: cMuted),
+                        style: TextStyle(fontSize: 14, height: 1.45, color: cText),
                       ),
                       if (w.isForm) ...[
                         SizedBox(height: 6),
@@ -614,7 +653,7 @@ class _WordSheet extends StatelessWidget {
                               ? _heardLine(w)
                               : ui('{0} от {1}', [_formName(w), store.conv(w.lemma!)]) +
                                     (w.lemmaTr.isEmpty ? '' : ' — ${w.lemmaTr}'),
-                          style: TextStyle(fontSize: 12, height: 1.35, color: cMuted),
+                          style: TextStyle(fontSize: 12, height: 1.35, color: cText),
                         ),
                       ],
                       if (story != null || video != null) ...[
@@ -630,7 +669,7 @@ class _WordSheet extends StatelessWidget {
                                   ? Icons.mic_rounded
                                   : Icons.play_circle_outline_rounded,
                               size: 16,
-                              color: cFaint,
+                              color: cViolet,
                             ),
                             SizedBox(width: 6),
                             Expanded(
@@ -638,7 +677,7 @@ class _WordSheet extends StatelessWidget {
                                 story != null
                                     ? ui('{0} · стр. {1}', [story.title, w.t.toInt()])
                                     : (video?.title ?? ''),
-                                style: TextStyle(fontSize: 12, fontWeight: FontWeight.w700, color: cFaint),
+                                style: TextStyle(fontSize: 12, fontWeight: FontWeight.w700, color: cViolet),
                               ),
                             ),
                             if (onOpen != null) Icon(Icons.arrow_forward_rounded, size: 16, color: cViolet),
@@ -653,38 +692,33 @@ class _WordSheet extends StatelessWidget {
             SizedBox(height: 8),
             VerbFormsSection(lemma: w.lemma ?? w.key),
             if (!w.key.contains(' ')) SynonymsSection(word: w.lemma ?? w.key, sentence: w.ctx, row: true),
-            SizedBox(height: 16),
-            Divider(height: 1, color: cFaint.withValues(alpha: 0.25)),
-            SizedBox(height: 10),
-            Wrap(
-              alignment: WrapAlignment.spaceBetween,
-              crossAxisAlignment: WrapCrossAlignment.center,
-              spacing: 8,
+            SizedBox(height: 22),
+            Row(
               children: [
-                Wrap(spacing: 8, children: links),
-                Wrap(
-                  children: [
-                    if (w.learned)
-                      TextButton.icon(
-                        icon: Icon(Icons.undo_rounded, size: 18, color: cMuted),
-                        label: Text(ui('Вернуть в изучение'), style: TextStyle(color: cMuted)),
-                        onPressed: () {
-                          store.setLearned(w.key, false);
-                          Navigator.of(context).pop();
-                        },
-                      ),
-                    TextButton.icon(
-                      icon: Icon(Icons.delete_outline_rounded, size: 18, color: Color(0xFFD32F2F)),
-                      label: Text(
-                        ui('Удалить слово'),
-                        style: TextStyle(color: Color(0xFFD32F2F), fontWeight: FontWeight.w700),
-                      ),
-                      onPressed: () {
-                        store.remove(w.key);
-                        Navigator.of(context).pop();
-                      },
-                    ),
-                  ],
+                Expanded(
+                  child: _sheetButton(
+                    icon: Icons.delete_outline_rounded,
+                    label: ui('Удалить'),
+                    color: Color(0xFFD32F2F),
+                    background: Color(0xFFFDE8E8),
+                    onPressed: () {
+                      store.remove(w.key);
+                      Navigator.of(context).pop();
+                    },
+                  ),
+                ),
+                SizedBox(width: 8),
+                Expanded(
+                  child: _sheetButton(
+                    icon: w.learned ? Icons.undo_rounded : Icons.check_rounded,
+                    label: ui(w.learned ? 'Вернуть в изучение' : 'Выучил'),
+                    color: w.learned ? cViolet : Colors.white,
+                    background: w.learned ? cBg : cViolet,
+                    onPressed: () {
+                      store.setLearned(w.key, !w.learned);
+                      Navigator.of(context).pop();
+                    },
+                  ),
                 ),
               ],
             ),
@@ -693,6 +727,28 @@ class _WordSheet extends StatelessWidget {
       ),
     );
   }
+
+  Widget _sheetButton({
+    required IconData icon,
+    required String label,
+    required Color color,
+    required Color background,
+    required VoidCallback onPressed,
+  }) => TextButton.icon(
+    style: TextButton.styleFrom(
+      backgroundColor: background,
+      minimumSize: Size.fromHeight(52),
+      padding: EdgeInsets.symmetric(horizontal: 8),
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+    ),
+    icon: Icon(icon, size: 18, color: color),
+    label: Text(
+      label,
+      textAlign: TextAlign.center,
+      style: TextStyle(color: color, fontWeight: FontWeight.w700),
+    ),
+    onPressed: onPressed,
+  );
 }
 
 String _formName(SavedWord w) => formUi(w.form == null || w.form!.isEmpty ? 'Форма' : w.form!);

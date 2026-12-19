@@ -115,7 +115,7 @@ class _SynonymsSectionState extends State<SynonymsSection> {
             children: [
               Text(
                 ui('Синонимы'),
-                style: TextStyle(fontSize: 12, fontWeight: FontWeight.w700, color: cFaint),
+                style: TextStyle(fontSize: 12, fontWeight: FontWeight.w700, color: cText),
               ),
               for (final s in list)
                 Padding(

@@ -212,7 +212,7 @@ class _VerbCard extends StatelessWidget {
       children: [
         SizedBox(
           width: 48,
-          child: Text(label, style: TextStyle(fontSize: 12, color: cMuted)),
+          child: Text(label, style: TextStyle(fontSize: 12, color: cText)),
         ),
         Expanded(
           child: Text(
@@ -244,7 +244,7 @@ class _VerbCard extends StatelessWidget {
     padding: const EdgeInsets.only(bottom: 8),
     child: Text(
       t,
-      style: TextStyle(fontSize: 12, fontWeight: FontWeight.w700, color: cFaint),
+      style: TextStyle(fontSize: 12, fontWeight: FontWeight.w700, color: cText),
     ),
   );
 
