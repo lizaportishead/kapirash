@@ -392,7 +392,7 @@ class _PlayerPageState extends State<PlayerPage> {
                   spacing: 24,
                   children: [
                     Expanded(
-                      flex: 3,
+                      flex: 2,
                       child: Container(
                         child: LayoutBuilder(
                           builder: (context, c) => SingleChildScrollView(
@@ -419,7 +419,7 @@ class _PlayerPageState extends State<PlayerPage> {
                         ),
                       ),
                     ),
-                    Expanded(flex: 2, child: _sidePanel()),
+                    Expanded(flex: 3, child: _sidePanel()),
                   ],
                 ),
               ),
