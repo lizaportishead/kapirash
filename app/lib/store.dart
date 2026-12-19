@@ -165,7 +165,7 @@ class SavedWord {
   /// а заметка без неё («сущ. м. р.», «инфинитив», «наречие») значит, что слово уже в начальной форме.
   /// Начальная форма слова по заметке словарика («biti — быть» → biti); без указания — само слово.
   static String lemmaOf(String key, String note) {
-    final m = RegExp(r"^([\p{L}'-]+)(?:\s*\(se\))?\s*(?:$|[;—–,:(])", unicode: true).firstMatch(note);
+    final m = RegExp(r"^([\p{L}'-]+)(?:\s*\(se\)|\s+se(?![\p{L}]))?\s*(?:$|[;—–,:(])", unicode: true).firstMatch(note);
     final head = m?.group(1)?.toLowerCase();
     // В английских заметках часть речи тоже латиницей («noun, masc.»), поэтому её отличаем по списку.
     final isLatin = head != null && RegExp(r'^[a-zčćžšđ]', unicode: true).hasMatch(head) && !_enPos.contains(head);
@@ -200,7 +200,7 @@ class SavedWord {
   static String lemmaTrOf(String lemma, String note, Map<String, dynamic> dict) {
     final own = dict[lemma] as List?;
     if (own != null) return own[0] as String;
-    final inline = RegExp(r'^[^;—–,:(]+[—–]\s*([^;(]+)').firstMatch(note)?.group(1)?.trim();
+    final inline = RegExp(r'^[^;—–,:(]+[—–]\s*(?:\([^)]*\)\s*)?([^;(]+)').firstMatch(note)?.group(1)?.trim();
     // После тире бывает не перевод, а пояснение («biti, 3 л.: sela su — сёла — это…»): берём только «lemma — перевод».
     if (inline != null && inline.isNotEmpty) return inline;
     return glossary[store.lang == 'en' ? 'en' : 'ru']?[lemma] ?? '';
@@ -296,8 +296,8 @@ class SavedWord {
       unicode: true,
     ).firstMatch(n);
     final person = RegExp(r'([123])\s*л\.').firstMatch(n);
-    final plural = RegExp(r'мн\.\s*ч\.').hasMatch(n);
-    final singular = RegExp(r'ед\.\s*ч\.').hasMatch(n);
+    final plural = RegExp(r'мн\.\s*ч\.|\d\s*л\.\s*мн\.').hasMatch(n);
+    final singular = RegExp(r'ед\.\s*ч\.|\d\s*л\.\s*ед\.').hasMatch(n);
     if (cm != null) {
       final names = RegExp(
         r'[а-я]+',
@@ -553,11 +553,16 @@ class AppStore extends ChangeNotifier {
     _saveWords();
   }
 
+  /// Слова, про которые уже проверено по словарику, что они и есть начальная форма.
+  final _checked = <String>{};
+
   /// Дописывает начальную форму у слов, сохранённых до того, как она появилась,
   /// и переводит записи, сохранённые по форме («gomilu»), на начальную («gomila»).
   Future<void> fillLemmas() async {
     bool byForm(SavedWord w) => w.seen == null && w.lemma != null && w.lemma != w.key;
-    final todo = words.where((w) => w.lemma == null || w.form == null || byForm(w)).toList();
+    // Раньше разбор заметок пропускал часть записей («cimati se — …»): такие слова сочтены начальными, перепроверяем.
+    bool recheck(SavedWord w) => w.seen == null && w.lemma == w.key && !w.key.contains(' ') && !_checked.contains(w.key);
+    final todo = words.where((w) => w.lemma == null || w.form == null || byForm(w) || recheck(w)).toList();
     if (todo.isEmpty) return;
     final byVideo = <String, List<SavedWord>>{};
     for (final w in todo) {
@@ -580,6 +585,14 @@ class AppStore extends ChangeNotifier {
       for (final w in e.value) {
         // У записи по форме начальная уже известна: заново не определяем, чтобы не потерять её без словарика.
         if (byForm(w)) continue;
+        if (recheck(w)) {
+          final entry = dict?[w.key] as List?;
+          if (dict == null) continue;
+          if (entry == null || entry.length < 2 || SavedWord.lemmaOf(w.key, entry[1] as String) == w.key) {
+            _checked.add(w.key);
+            continue;
+          }
+        }
         if (dict != null) {
           w.setLemmaFrom(dict);
         } else {

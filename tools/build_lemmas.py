@@ -7,7 +7,7 @@
 import collections, glob, json, os, re
 
 assets = os.path.join(os.path.dirname(__file__), '..', 'app', 'assets')
-NOTE = re.compile(r"^([^\W\d_][\w'-]*)(?:\s*\(se\))?\s*($|[;—–,:(].*)")
+NOTE = re.compile(r"^([^\W\d_][\w'-]*)(?:\s*\(se\)|\s+se(?!\w))?\s*($|[;—–,:(].*)")
 EN_POS = {'noun', 'verb', 'adj', 'adjective', 'adv', 'adverb', 'prep', 'preposition', 'conj', 'conjunction',
           'pron', 'pronoun', 'num', 'numeral', 'particle', 'interj', 'interjection', 'infinitive',
           'participle', 'phrase', 'idiom'}
@@ -23,7 +23,7 @@ for suffix, out in (('dict.json', 'lemmas.json'), ('dict.en.json', 'lemmas.en.js
                 if tr:
                     bare[key][tr] += 1
             elif m[2].startswith(('—', '–')):
-                gloss = re.split('[;(]', m[2][1:])[0].strip()
+                gloss = re.split('[;(]', re.sub(r'^\s*\([^)]*\)', '', m[2][1:]))[0].strip()
                 if gloss:
                     inline[head][gloss] += 1
     result = {k: c.most_common(1)[0][0] for k, c in {**inline, **bare}.items()}

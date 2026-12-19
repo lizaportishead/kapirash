@@ -50,4 +50,23 @@ void main() {
     expect((w.key, w.tr, w.heard, w.learned, w.starred), ('gomila', 'куча', 'gomilu', true, true));
     expect(s.isSaved('gomile'), isTrue);
   });
+
+  test('«cimati se — …» даёт начальную форму, число и перевод из заметки', () {
+    const d = {
+      'cimaš': ['паришься', 'cimati se — (разг.) напрягаться; 2 л. ед.'],
+    };
+    final w = SavedWord.fromHeard('cimaš', tr: 'паришься', ctx: '', t: 0, video: 'v', dict: d);
+    expect((w.key, w.tr, w.heard, w.form), ('cimati', 'напрягаться', 'cimaš', '2 лицо ед. числа, настоящее время'));
+  });
+
+  test('слово, ошибочно сочтённое начальным, переходит на начальную форму', () async {
+    TestWidgetsFlutterBinding.ensureInitialized();
+    SharedPreferences.setMockInitialValues({});
+    final s = AppStore()
+      ..words = [
+        SavedWord(key: 'cimaš', tr: 'паришься', ctx: '', t: 0, video: 'Qy6FQOPZdTU', lemma: 'cimaš', lemmaTr: 'паришься', form: ''),
+      ];
+    await s.fillLemmas();
+    expect((s.words.single.key, s.words.single.heard), ('cimati', 'cimaš'));
+  });
 }
