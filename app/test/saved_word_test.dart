@@ -1,5 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:kapiras/store.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
   const dict = {
@@ -25,5 +26,28 @@ void main() {
     expect((a.key, a.isForm), ('gomila', false));
     final p = SavedWord.fromHeard('na gomilu', tr: 'на кучу', ctx: '', t: 0, video: 'v', dict: dict);
     expect((p.key, p.tr, p.isForm), ('na gomilu', 'на кучу', false));
+  });
+
+  test('старые записи по форме переходят на начальную и объединяются', () async {
+    TestWidgetsFlutterBinding.ensureInitialized();
+    SharedPreferences.setMockInitialValues({});
+    SavedWord old(String key, {bool learned = false, bool starred = false}) => SavedWord(
+      key: key,
+      tr: 'кучу',
+      ctx: key,
+      t: 0,
+      video: 'нет такого',
+      lemma: 'gomila',
+      lemmaTr: 'куча',
+      form: 'Винительный падеж',
+      learned: learned,
+      starred: starred,
+    );
+    final s = AppStore()..words = [old('gomilu', learned: true), old('gomile', starred: true)];
+    await s.fillLemmas();
+    await s.fillLemmas();
+    final w = s.words.single;
+    expect((w.key, w.tr, w.heard, w.learned, w.starred), ('gomila', 'куча', 'gomilu', true, true));
+    expect(s.isSaved('gomile'), isTrue);
   });
 }

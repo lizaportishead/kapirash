@@ -85,13 +85,52 @@ class SavedWord {
       lemmaTr: lemmaTr,
       form: isForm ? describeForm(note, key: heard) : '',
       seen: isForm ? heard : null,
-      forms: [
-        for (final e in dict.entries)
-          if (e.key != lemma && e.value is List && (e.value as List).length > 1 && lemmaOf(e.key, e.value[1] as String) == lemma) e.key,
-        if (isForm && entry == null) heard,
-      ],
+      forms: [..._formsOf(lemma, dict), if (isForm && entry == null) heard],
     );
   }
+
+  /// Та же запись, но под начальной формой; [key] старой записи становится прозвучавшей формой.
+  SavedWord toBaseForm(Map<String, dynamic> dict) {
+    final head = lemma!;
+    final entry = dict[key] as List?;
+    final note = entry != null && entry.length > 1 ? entry[1] as String : '';
+    final headTr = lemmaTr.isNotEmpty ? lemmaTr : lemmaTrOf(head, note, dict);
+    return SavedWord(
+      key: head,
+      tr: headTr.isEmpty ? tr : headTr,
+      ctx: ctx,
+      t: t,
+      video: video,
+      lemma: head,
+      lemmaTr: headTr,
+      form: form,
+      seen: key,
+      forms: {..._formsOf(head, dict), key}.toList(),
+      learned: learned,
+      starred: starred,
+    );
+  }
+
+  /// Две записи одного слова: остаётся эта, а отметки «выучено», «избранное» и формы складываются.
+  SavedWord mergedWith(SavedWord other) => SavedWord(
+    key: key,
+    tr: tr,
+    ctx: ctx,
+    t: t,
+    video: video,
+    lemma: lemma,
+    lemmaTr: lemmaTr,
+    form: form,
+    seen: seen,
+    forms: {...forms, ...other.forms}.toList(),
+    learned: learned || other.learned,
+    starred: starred || other.starred,
+  );
+
+  static List<String> _formsOf(String lemma, Map<String, dynamic> dict) => [
+    for (final e in dict.entries)
+      if (e.key != lemma && e.value is List && (e.value as List).length > 1 && lemmaOf(e.key, e.value[1] as String) == lemma) e.key,
+  ];
 
   Map<String, dynamic> toJson() => {
     'key': key,
@@ -514,14 +553,18 @@ class AppStore extends ChangeNotifier {
     _saveWords();
   }
 
-  /// Дописывает начальную форму у слов, сохранённых до того, как она появилась.
+  /// Дописывает начальную форму у слов, сохранённых до того, как она появилась,
+  /// и переводит записи, сохранённые по форме («gomilu»), на начальную («gomila»).
   Future<void> fillLemmas() async {
-    final todo = words.where((w) => w.lemma == null || w.form == null).toList();
+    bool byForm(SavedWord w) => w.seen == null && w.lemma != null && w.lemma != w.key;
+    final todo = words.where((w) => w.lemma == null || w.form == null || byForm(w)).toList();
     if (todo.isEmpty) return;
     final byVideo = <String, List<SavedWord>>{};
     for (final w in todo) {
       (byVideo[w.video] ??= []).add(w);
     }
+    await SavedWord.loadGlossary();
+    final dicts = <String, Map<String, dynamic>>{};
     for (final e in byVideo.entries) {
       Map<String, dynamic>? dict;
       try {
@@ -533,7 +576,10 @@ class AppStore extends ChangeNotifier {
           dict = (await loadSubs(video))?.dict;
         }
       } catch (_) {}
+      if (dict != null) dicts[e.key] = dict;
       for (final w in e.value) {
+        // У записи по форме начальная уже известна: заново не определяем, чтобы не потерять её без словарика.
+        if (byForm(w)) continue;
         if (dict != null) {
           w.setLemmaFrom(dict);
         } else {
@@ -543,6 +589,18 @@ class AppStore extends ChangeNotifier {
         }
       }
     }
+    // Без await: список не должен поменяться, пока его пересобираем.
+    final merged = <SavedWord>[];
+    for (var w in words) {
+      if (byForm(w)) w = w.toBaseForm(dicts[w.video] ?? const {});
+      final i = merged.indexWhere((x) => x.key == w.key);
+      if (i < 0) {
+        merged.add(w);
+      } else {
+        merged[i] = merged[i].mergedWith(w);
+      }
+    }
+    words = merged;
     _saveWords();
   }
 
