@@ -11,6 +11,7 @@ import 'auth_page.dart';
 import 'store.dart';
 import 'supabase_config.dart';
 import 'subs.dart';
+import 'synonyms.dart';
 import 'theme.dart';
 import 'l10n.dart';
 
@@ -500,6 +501,9 @@ class _WordCardState extends State<WordCard> {
                         ),
                       ],
                     ),
+                  if (!isPhrase)
+                    // Ключ: в правой колонке карточка переиспользуется, чужие синонимы не должны остаться.
+                    SynonymsSection(key: ValueKey('$lemma|${cue.text}'), word: lemma, sentence: cue.text),
                   if (widget.fill) Spacer() else SizedBox(height: 12),
                   if (widget.fill) SizedBox(height: 12),
                   BigButton(

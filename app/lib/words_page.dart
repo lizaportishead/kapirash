@@ -10,6 +10,7 @@ import 'podcasts_page.dart';
 import 'store.dart';
 import 'stories_page.dart';
 import 'subs.dart';
+import 'synonyms.dart';
 import 'theme.dart';
 import 'verb_forms.dart';
 import 'videos.dart';
@@ -600,6 +601,7 @@ class _WordSheet extends StatelessWidget {
               ),
             ],
             VerbFormsSection(lemma: w.lemma ?? w.key, links: links),
+            if (!w.key.contains(' ')) SynonymsSection(word: w.lemma ?? w.key, sentence: w.ctx),
             SizedBox(height: 22),
             Material(
               color: cBg,
