@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:math' as math;
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
@@ -387,12 +388,12 @@ class _PlayerPageState extends State<PlayerPage> {
             Expanded(
               child: Padding(
                 padding: EdgeInsets.fromLTRB(24, 4, 24, 24),
-                child: Row(
+                // Справа — 4/15 ширины, но не уже 360: иначе вкладки и подписи заданий обрезаются.
+                child: LayoutBuilder(builder: (context, row) => Row(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   spacing: 24,
                   children: [
                     Expanded(
-                      flex: 2,
                       child: Container(
                         child: LayoutBuilder(
                           builder: (context, c) => SingleChildScrollView(
@@ -419,9 +420,9 @@ class _PlayerPageState extends State<PlayerPage> {
                         ),
                       ),
                     ),
-                    Expanded(flex: 3, child: _sidePanel()),
+                    SizedBox(width: math.max(360, (row.maxWidth - 24) * 4 / 15), child: _sidePanel()),
                   ],
-                ),
+                )),
               ),
             ),
           ],
