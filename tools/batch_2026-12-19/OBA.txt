@@ -1,0 +1,72 @@
+0|Pre 70 godina jedan britanski matematičar, nebitno koji, nećeš mu zapamtiti ime, postavio je hipotezu: ¦ što dve države dele dužu granicu, to je veća šansa da će ući u rat.|70 лет назад один британский математик, неважно какой, имя ты всё равно не запомнишь, выдвинул гипотезу: ¦ чем длиннее общая граница у двух государств, тем выше шанс, что они начнут воевать.|70 years ago a British mathematician, never mind which, you won't remember the name, put forward a hypothesis: ¦ the longer the border two countries share, the greater the chance they'll go to war.
+1|Ima smisla. Pogledaj Nemačku i Francusku, Srbiju i Bugarsku, Srbiju i Tursku, Srbiju i Austriju.|Логично. Посмотри на Германию и Францию, Сербию и Болгарию, Сербию и Турцию, Сербию и Австрию.|Makes sense. Look at Germany and France, Serbia and Bulgaria, Serbia and Turkey, Serbia and Austria.
+2|E, ali treba to i dokazati. Ne možeš samo to reći jer ti zvuči da ima smisla. ¦ Trebaju ti konkretne brojke, konkretne dužine granica.|Да, но это надо ещё доказать. Нельзя просто так это заявить, потому что тебе кажется, что это логично. ¦ Нужны конкретные цифры, конкретные длины границ.|Yeah, but you have to prove it. You can't just say it because it sounds logical to you. ¦ You need concrete figures, concrete border lengths.
+3|Jasno. Odeš na granicu, izvadiš lepo metar i put pod noge.|Ясно. Едешь на границу, достаёшь рулетку — и в путь.|Got it. You go to the border, take out a tape measure and off you walk.
+4|Ili samo pitaš države da ti daju zvanične dužine granica i ne cimaš se.|Или просто просишь у государств официальные длины границ и не паришься.|Or you just ask the countries for the official border lengths and don't bother.
+5|Aj prvo recimo da pitamo Portugalce i Špance za njihovu granicu.|Давай сначала, скажем, спросим португальцев и испанцев про их границу.|Let's first, say, ask the Portuguese and the Spaniards about their border.
+6|Portugalci kažu: 981 kilometar.|Португальцы говорят: 981 километр.|The Portuguese say: 981 kilometres.
+7|Aj pitamo i Špance, čisto da budemo temeljni, ali ne može da se razlikuje.|Давай спросим и испанцев, чисто для основательности, хотя разницы быть не может.|Let's ask the Spaniards too, just to be thorough, though it can't be different.
+8|1214.|1214.|1214.
+9|Možda je bilo previše sangrije kad su merili.|Может, когда они измеряли, было многовато сангрии.|Maybe there was too much sangria when they measured.
+10|Aj pitamo Holanđane i Belgijance, recimo.|Давай спросим, скажем, голландцев и бельгийцев.|Let's ask, say, the Dutch and the Belgians.
+11|380.|380.|380.
+12|Ok.|Ок.|Okay.
+13|I 449.|И 449.|And 449.
+14|Šta se dešava?|Что происходит?|What is going on?
+15|To se, dragi moji, zove paradoks obale.|Это, дорогие мои, называется парадокс береговой линии.|This, my dear friends, is called the coastline paradox.
+16|Nešto što kartografe i matematičare odvek muči i verovatno će ih zauvek mučiti.|То, что испокон веков мучает картографов и математиков и, вероятно, будет мучить вечно.|Something that has always tormented cartographers and mathematicians and probably always will.
+17-18|I ne samo granice. Gle, uzmi da meriš obalu Velike Britanije. ¦ Eh, jel' moram?|И не только границы. Смотри, возьмись измерить побережье Великобритании. ¦ Эх, а надо?|And not just borders. Look, try measuring the coast of Great Britain. ¦ Ugh, do I have to?
+19|Ne moraš bukvalno, brate, primer dajem.|Да не буквально, брат, я пример привожу.|Not literally, bro, I'm giving an example.
+20|Znači, imaš ostrvo Velika Britanija.|Значит, есть остров Великобритания.|So, you have the island of Great Britain.
+21-22|Ako si lenj, onda ćeš uzeti ovako jedan štap dužine 200 km i meriti.|Если ты ленивый, возьмёшь вот такую палку длиной 200 км и будешь мерить.|If you're lazy, you'll take a stick like this, 200 km long, and measure.
+23-24|Tako ćeš moći da poređaš njih 12 i kažeš da je ukupna dužina 2400 km.|Так ты сможешь выложить 12 таких и сказать, что общая длина — 2400 км.|That way you can lay down 12 of them and say the total length is 2400 km.
+25-26|Mene je, na primer, toliko mrzelo da sam ovaj primer uzeo sa Vikipedije.|Мне, например, было настолько лень, что этот пример я взял из Википедии.|I, for instance, was so lazy that I took this example from Wikipedia.
+27|Sad, očigledno je da to ne liči ni na šta.|Сейчас очевидно, что это ни на что не похоже.|Now, it's obvious that this looks like nothing at all.
+28-29|Imaš mnogo ispupčenja i udubljenja koje si propustio. ¦ Znači, moraš da uzmeš kraći štap da bi izmerio i te detalje.|Есть много выступов и впадин, которые ты пропустил. ¦ Значит, нужно взять палку покороче, чтобы измерить и эти детали.|There are lots of bulges and hollows you missed. ¦ So you need a shorter stick to measure those details too.
+30|Ako uzmeš štap dužine 100 km, odmah malo bolje hvataš detalje,|Если возьмёшь палку длиной 100 км, сразу чуть лучше улавливаешь детали,|If you take a 100 km stick, you immediately catch the details a bit better,
+31|što znači da je obala sada duža, 2800 km, ali i dalje to tako ne izgleda.|а значит, побережье теперь длиннее, 2800 км, но всё ещё выглядит не так.|which means the coast is now longer, 2800 km, but it still doesn't look like that.
+32|Idemo detaljnije. Ako poređamo štapove od 50 km,|Давай подробнее. Если выложить палки по 50 км,|Let's go into more detail. If we lay down 50 km sticks,
+33|sad već polako počinje da liči na nešto, i dalje nije ni blizu precizno,|уже потихоньку становится на что-то похоже, всё ещё и близко не точно,|now it's slowly starting to look like something, still nowhere near precise,
+34|ali se dužina povećava na 3400 km.|но длина увеличивается до 3400 км.|but the length increases to 3400 km.
+35-37|Kapiraš? Što više smanjujemo dužinu štapa, to se povećava detaljnost našeg merenja, ¦ jer smo sada obuhvatili ono što prethodno nismo mogli. ¦ Što znači da će obala ispasti sve duža.|Понимаешь? Чем короче мы делаем палку, тем подробнее наше измерение, ¦ потому что теперь мы захватили то, что раньше не могли. ¦ А значит, побережье будет получаться всё длиннее.|Get it? The shorter we make the stick, the more detailed our measurement becomes, ¦ because now we've captured what we couldn't before. ¦ Which means the coast will keep turning out longer.
+38|Gledaj na to kao da imaš krivu liniju koju meriš pravim lenjirom.|Представь, что у тебя есть кривая линия, которую ты меряешь прямой линейкой.|Think of it as having a curved line that you measure with a straight ruler.
+39|Što je lenjir kraći, to ćeš preciznije moći da izmeriš krivu.|Чем короче линейка, тем точнее ты сможешь измерить кривую.|The shorter the ruler, the more precisely you can measure the curve.
+40-41|Osim toga, ako gledaš Veliku Britaniju odavde, ¦ ni ne možeš da vidiš lepo kako obala krivuda.|К тому же если смотреть на Великобританию отсюда, ¦ то даже не разглядишь как следует, как извивается берег.|Besides, if you look at Great Britain from here, ¦ you can't even see properly how the coast winds.
+42|Ali što više zumiraš, to dobiješ više detalja.|Но чем сильнее приближаешь, тем больше получаешь деталей.|But the more you zoom in, the more details you get.
+43|Međutim, koliko detaljno treba ići?|Однако насколько подробно нужно идти?|However, how detailed should you go?
+44-45|Jer realno bismo mogli da zumiramo do atoma ¦ i onda bi se dužina povećala bukvalno do beskonačnosti.|Ведь реально мы могли бы приблизить до атомов, ¦ и тогда длина выросла бы буквально до бесконечности.|Because realistically we could zoom in down to atoms ¦ and then the length would grow literally to infinity.
+46|Bravo, upravo je to i suština paradoksa.|Браво, именно в этом и суть парадокса.|Bravo, that is exactly the essence of the paradox.
+47|Kako nešto što je očigledno ograničeno može da ima beskonačnu dužinu?|Как нечто явно ограниченное может иметь бесконечную длину?|How can something that is obviously bounded have an infinite length?
+48|Ali ni to nije sve.|Но и это не всё.|But that's not all.
+49|Obale se menjaju.|Берега меняются.|Coasts change.
+50|Imaš plime i oseke koje stalno pomeraju pesak.|Есть приливы и отливы, которые постоянно перемещают песок.|You have high and low tides that constantly shift the sand.
+51|Imaš erozije koje menjaju oblik obale.|Есть эрозия, которая меняет форму берега.|You have erosion that changes the shape of the coast.
+52|Šta ćemo sa rekama koje se ulivaju u more?|Что делать с реками, которые впадают в море?|What do we do with rivers that flow into the sea?
+53|Gde se tačno završava reka, a gde počinje more?|Где именно кончается река и начинается море?|Where exactly does the river end and the sea begin?
+54|Uzmi za primer Norvešku.|Возьми для примера Норвегию.|Take Norway, for example.
+55|Najgora zemlja za merenje obale.|Худшая страна для измерения побережья.|The worst country for measuring a coastline.
+56|1200 fjordova.|1200 фьордов.|1200 fjords.
+57|Kako to da merim?|Как это измерять?|How am I supposed to measure that?
+58|Kad bi nekako merio bez fjordova, ispalo bi ti oko 2650 kilometara.|Если как-то измерить без фьордов, получится около 2650 километров.|If you somehow measured without the fjords, you'd get about 2650 kilometres.
+59|Ali ako ih računaš, dobiješ 29.000.|Но если их считать, получаешь 29 000.|But if you count them, you get 29,000.
+60|I to je sve, zar ne?|И это всё, да?|And that's all, right?
+61|Nikako.|Ничего подобного.|Not at all.
+62|Imaš još i ostrva.|Есть ещё и острова.|There are the islands too.
+63|I mislim, pogledaj na šta ovo liči.|И вообще, посмотри, на что это похоже.|And I mean, look at what this looks like.
+64|Kako ovo da merim?|Как это измерять?|How am I supposed to measure this?
+65|Sve ukupno dobiješ 83.000 kilometara.|В общей сложности получаешь 83 000 километров.|All in all you get 83,000 kilometres.
+66|Ili 53.000.|Или 53 000.|Or 53,000.
+67|Ili 100.000.|Или 100 000.|Or 100,000.
+68|Zavisi ko je koliko detaljno merio.|Зависит от того, кто насколько подробно мерил.|It depends on who measured in how much detail.
+69|Da, tako je loše.|Да, вот так всё плохо.|Yes, it's that bad.
+70|Nema odgovora, razumeš?|Ответа нет, понимаешь?|There's no answer, you see?
+71|Zbog toga Norveška, dakle država koja je tek 61. po veličini,|Из-за этого у Норвегии, то есть страны, лишь 61-й по размеру,|Because of this Norway, a country that is only 61st in size,
+72|ima drugu najdužu obalu na svetu.|второе по длине побережье в мире.|has the second longest coastline in the world.
+73|I sad znaš šta ćeš reći.|И теперь ты знаешь, что скажешь.|And now you know what you'll say.
+74|„Paradoks obale je filozofsko proseravanje koje nema primenu u stvarnom životu.“|«Парадокс береговой линии — это философский трёп, не имеющий применения в реальной жизни».|"The coastline paradox is philosophical bull with no use in real life."
+75|A nisi ni svestan koliko grešiš: to proseravanje je doprinelo otkriću fraktala,|А ты даже не подозреваешь, как ошибаешься: этот трёп помог открыть фракталы,|And you have no idea how wrong you are: that bull contributed to the discovery of fractals,
+76|pomoću kojih možemo da predvidimo uragane, poplave, pa čak i zemljotrese i vulkanske erupcije.|с помощью которых мы можем предсказывать ураганы, наводнения и даже землетрясения и извержения вулканов.|with which we can predict hurricanes, floods and even earthquakes and volcanic eruptions.
+77|I ovaj video neće zahtevati mnogo montaže, tako da se nadam da ste sada srećni.|И это видео не потребует долгого монтажа, так что надеюсь, вы теперь довольны.|And this video won't need much editing, so I hope you're happy now.
+78|Jer i meni je dosadno da dugo čekam da izbacim jedan video.|Потому что мне и самому скучно долго ждать, чтобы выпустить одно видео.|Because I also find it boring to wait long to put out one video.
+79|Vidimo se uskoro, dobri ljudi. Pozdrav!|Скоро увидимся, добрые люди. Пока!|See you soon, good people. Bye!
+80|Subscribe!|Подписывайтесь!|Subscribe!

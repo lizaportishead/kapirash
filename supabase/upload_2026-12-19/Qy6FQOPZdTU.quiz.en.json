@@ -1,0 +1,305 @@
+{
+ "sections": [
+  {
+   "title": "Meaning",
+   "icon": "idea",
+   "about": "What happens in the video",
+   "questions": [
+    {
+     "q": "What did the British mathematician suggest?",
+     "o": [
+      "Longer borders mean richer countries",
+      "The longer the shared border, the likelier a war",
+      "Borders disappear over time",
+      "Short borders are more dangerous"
+     ],
+     "a": 1,
+     "e": "In the video: \"što dve države dele dužu granicu, to je veća šansa da će ući u rat\" — the longer the border, the likelier a war."
+    },
+    {
+     "q": "What is the phenomenon in the video called?",
+     "o": [
+      "The coastline paradox",
+      "The twin paradox",
+      "The butterfly effect",
+      "The paradox of choice"
+     ],
+     "a": 0,
+     "e": "In the video: \"To se, dragi moji, zove paradoks obale.\" — it's the coastline paradox."
+    },
+    {
+     "q": "What happens when the stick gets shorter?",
+     "o": [
+      "The coast comes out shorter",
+      "The length stays the same",
+      "It can't be measured",
+      "The coast comes out longer"
+     ],
+     "a": 3,
+     "e": "In the video: \"Što znači da će obala ispasti sve duža.\" — the coast keeps turning out longer."
+    },
+    {
+     "q": "What happens to the length if you zoom to atoms?",
+     "o": [
+      "It becomes exact",
+      "It drops to zero",
+      "It grows to infinity",
+      "It stops at 3400 km"
+     ],
+     "a": 2,
+     "e": "In the video: \"i onda bi se dužina povećala bukvalno do beskonačnosti\" — the length would grow to infinity."
+    },
+    {
+     "q": "What constantly shifts the sand?",
+     "o": [
+      "The wind",
+      "Tourists",
+      "High and low tides",
+      "Ships"
+     ],
+     "a": 2,
+     "e": "In the video: \"Imaš plime i oseke koje stalno pomeraju pesak.\" — high and low tides."
+    },
+    {
+     "q": "Which country is the worst for measuring a coast?",
+     "o": [
+      "Portugal",
+      "Norway",
+      "Belgium",
+      "Great Britain"
+     ],
+     "a": 1,
+     "e": "In the video: \"Uzmi za primer Norvešku.\" — Norway, because of the fjords."
+    },
+    {
+     "q": "Where does Norway's coastline rank?",
+     "o": [
+      "Second in the world",
+      "First",
+      "61st",
+      "Tenth"
+     ],
+     "a": 0,
+     "e": "In the video: \"ima drugu najdužu obalu na svetu\" — second in the world."
+    },
+    {
+     "q": "What did the paradox help discover?",
+     "o": [
+      "Atoms",
+      "America",
+      "Gravity",
+      "Fractals"
+     ],
+     "a": 3,
+     "e": "In the video: \"to proseravanje je doprinelo otkriću fraktala\" — it contributed to discovering fractals."
+    }
+   ]
+  },
+  {
+   "title": "Vocabulary",
+   "icon": "translate",
+   "about": "Words from the video and their translations",
+   "questions": [
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Trebaju ti konkretne brojke, konkretne dužine *granica*.",
+     "o": [
+      "mountains",
+      "borders",
+      "rivers",
+      "roads"
+     ],
+     "a": 1,
+     "e": "granica — border"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Znači, imaš *ostrvo* Velika Britanija.",
+     "o": [
+      "island",
+      "lake",
+      "city",
+      "bridge"
+     ],
+     "a": 0,
+     "e": "ostrvo — island"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Ako si *lenj*, onda ćeš uzeti ovako jedan štap",
+     "o": [
+      "quick",
+      "clever",
+      "tall",
+      "lazy"
+     ],
+     "a": 3,
+     "e": "lenj — lazy"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Što je *lenjir* kraći",
+     "o": [
+      "ribbon",
+      "ladder",
+      "ruler",
+      "boat"
+     ],
+     "a": 2,
+     "e": "lenjir — ruler"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Obale se *menjaju*.",
+     "o": [
+      "vanish",
+      "grow",
+      "change",
+      "freeze"
+     ],
+     "a": 2,
+     "e": "menjati se — to change"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "koje stalno pomeraju *pesak*",
+     "o": [
+      "stone",
+      "sand",
+      "ice",
+      "bridge"
+     ],
+     "a": 1,
+     "e": "pesak — sand"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Gde se tačno završava *reka*, a gde počinje more?",
+     "o": [
+      "river",
+      "road",
+      "mountain",
+      "country"
+     ],
+     "a": 0,
+     "e": "reka — river"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "pa čak i *zemljotrese* i vulkanske erupcije",
+     "o": [
+      "eclipses",
+      "fires",
+      "frosts",
+      "earthquakes"
+     ],
+     "a": 3,
+     "e": "zemljotres — earthquake"
+    }
+   ]
+  },
+  {
+   "title": "Grammar",
+   "icon": "puzzle",
+   "about": "Cases and prepositions",
+   "questions": [
+    {
+     "t": "Выбери форму слова",
+     "q": "Aj prvo recimo da pitamo Portugalce i Špance za njihovu ___.",
+     "o": [
+      "granica",
+      "granicu",
+      "granice",
+      "granici"
+     ],
+     "a": 1,
+     "e": "za + accusative: za granicu"
+    },
+    {
+     "t": "Выбери форму слова",
+     "q": "Možda je bilo previše ___ kad su merili.",
+     "o": [
+      "sangrije",
+      "sangrija",
+      "sangriju",
+      "sangrijom"
+     ],
+     "a": 0,
+     "e": "previše + genitive"
+    },
+    {
+     "t": "Выбери предлог",
+     "q": "Šta ćemo sa rekama koje se ulivaju ___ more?",
+     "o": [
+      "na",
+      "iz",
+      "kod",
+      "u"
+     ],
+     "a": 3,
+     "e": "ulivati se u more — flow into the sea"
+    },
+    {
+     "t": "Выбери форму слова",
+     "q": "Uzmi za primer ___.",
+     "o": [
+      "Norveška",
+      "Norveške",
+      "Norvešku",
+      "Norveškoj"
+     ],
+     "a": 2,
+     "e": "accusative: Norvešku"
+    },
+    {
+     "t": "Выбери форму слова",
+     "q": "Kad bi nekako merio bez ___, ispalo bi ti oko 2650 kilometara.",
+     "o": [
+      "fjordovi",
+      "fjordovima",
+      "fjordova",
+      "fjord"
+     ],
+     "a": 2,
+     "e": "bez + genitive plural"
+    },
+    {
+     "t": "Выбери форму слова",
+     "q": "ima drugu najdužu obalu na ___",
+     "o": [
+      "svet",
+      "svetu",
+      "sveta",
+      "svetom"
+     ],
+     "a": 1,
+     "e": "na svetu — in the world (locative)"
+    },
+    {
+     "t": "Выбери вид глагола",
+     "q": "Imaš mnogo ispupčenja i udubljenja koje si ___.",
+     "o": [
+      "propustio",
+      "propuštao",
+      "propustila",
+      "propuste"
+     ],
+     "a": 0,
+     "e": "perfective, masc.: propustio"
+    },
+    {
+     "t": "Выбери форму глагола",
+     "q": "Obale se ___.",
+     "o": [
+      "menja",
+      "menjamo",
+      "menjaš",
+      "menjaju"
+     ],
+     "a": 3,
+     "e": "obale is plural: menjaju se"
+    }
+   ]
+  }
+ ]
+}

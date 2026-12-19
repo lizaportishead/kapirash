@@ -791,6 +791,46 @@ const _builtInVideos = <Video>[
     level: 'B2',
     duration: '7:51',
   ),
+  Video(
+    id: 'WCB2TCs14rg',
+    title: 'EVO KAKO BI JUGOSLAVIJA IZGLEDALA DANAS',
+    channel: 'Ozbiljne teme',
+    topic: 'История',
+    level: 'B2',
+    duration: '5:51',
+  ),
+  Video(
+    id: '03sF9eVphj0',
+    title: 'PRVI SVETSKI RAT | Kako i zašto je zaista počeo?',
+    channel: 'Ozbiljne teme',
+    topic: 'История',
+    level: 'B2',
+    duration: '15:26',
+  ),
+  Video(
+    id: 'dGF9kO36n5Y',
+    title: 'RUSIJA | Sve o Rusiji | Brza Geografija',
+    channel: 'Ozbiljne teme',
+    topic: 'Общество',
+    level: 'B2',
+    duration: '20:15',
+  ),
+  Video(
+    id: 'CB8qZMrfR6s',
+    title: 'Kako su Studenti Pobedili Vučića?',
+    channel: 'Ozbiljne teme',
+    topic: 'Общество',
+    level: 'B2',
+    duration: '35:18',
+  ),
+  Video(
+    id: 'Qy6FQOPZdTU',
+    title: 'Geografska MISTERIJA Koju NIKADA Nećemo Rešiti?',
+    channel: 'Ozbiljne teme',
+    topic: 'Общество',
+    level: 'B2',
+    duration: '3:34',
+  ),
 ];
 
 const _naPosla = 'https://d3ctxlq1ktw2nl.cloudfront.net/staging';

@@ -1,0 +1,305 @@
+{
+ "sections": [
+  {
+   "title": "Meaning",
+   "icon": "idea",
+   "about": "What happens in the video",
+   "questions": [
+    {
+     "q": "What did Gavrilo Princip's act become for Austria-Hungary?",
+     "o": [
+      "A reason to avoid war",
+      "A pretext to pursue its goals",
+      "A reason to ally with Serbia",
+      "The start of negotiations"
+     ],
+     "a": 1,
+     "e": "In the video: \"a postupak Gavrila Principa bio je izgovor Austro-Ugarske da ispuni svoje strateške ciljeve\" — the act was a pretext for its strategic goals."
+    },
+    {
+     "q": "Which alliance did Russia, France and Britain form by 1907?",
+     "o": [
+      "The Triple Entente",
+      "The Triple Alliance",
+      "The Holy Alliance",
+      "The Warsaw Pact"
+     ],
+     "a": 0,
+     "e": "In the video: \"stvorili čuveni vojni savez, Trojnu antantu\" — they created a military alliance, the Triple Entente."
+    },
+    {
+     "q": "What did Austria-Hungary send to Serbia on July 23?",
+     "o": [
+      "Congratulations",
+      "A trade agreement",
+      "A declaration of war",
+      "An ultimatum"
+     ],
+     "a": 3,
+     "e": "In the video: \"Austro-Ugarska šalje ultimatum Srbiji 23. jula\" — On July 23 Austria-Hungary sends Serbia an ultimatum."
+    },
+    {
+     "q": "Which point of the ultimatum did Pašić refuse?",
+     "o": [
+      "The first",
+      "The tenth",
+      "The sixth",
+      "None"
+     ],
+     "a": 2,
+     "e": "In the video: \"predsednik vlade Nikola Pašić odlučuje da prihvati sve osim šeste tačke\" — to accept everything except the sixth point."
+    },
+    {
+     "q": "Whose court did Serbia propose instead of the Austro-Hungarian one?",
+     "o": [
+      "London's",
+      "Paris's",
+      "The Hague's",
+      "Berlin's"
+     ],
+     "a": 2,
+     "e": "In the video: \"umesto austro-ugarskog suda žele da prihvate sud, ali i onaj u Hagu\" — instead of an Austro-Hungarian court, the one in The Hague."
+    },
+    {
+     "q": "Where did the Serbian government move its seat?",
+     "o": [
+      "To Kragujevac",
+      "To Niš",
+      "To Novi Sad",
+      "To Skopje"
+     ],
+     "a": 1,
+     "e": "In the video: \"vlada premešta svoje sedište u Niš\" — the government moves its seat to Niš."
+    },
+    {
+     "q": "Who declared war on Austria-Hungary on August 5?",
+     "o": [
+      "Montenegro",
+      "Greece",
+      "Bulgaria",
+      "Romania"
+     ],
+     "a": 0,
+     "e": "In the video: \"Crna Gora uz izuzetnu hrabrost pokazuje bratstvo sa Srbijom objavom rata protiv Austro-Ugarske 5. avgusta\" — Montenegro shows brotherhood with Serbia."
+    },
+    {
+     "q": "How many lives did this conflict take?",
+     "o": [
+      "About 1 million",
+      "About 100,000",
+      "Over 100 million",
+      "Over 15 million"
+     ],
+     "a": 3,
+     "e": "In the video: \"Konflikt koji je odneo preko 15 miliona života.\" — the conflict took over 15 million lives."
+    }
+   ]
+  },
+  {
+   "title": "Vocabulary",
+   "icon": "translate",
+   "about": "Words from the video and their translations",
+   "questions": [
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Austro-Ugarska šalje *ultimatum* Srbiji",
+     "o": [
+      "gift",
+      "ultimatum",
+      "treaty",
+      "letter"
+     ],
+     "a": 1,
+     "e": "ultimatum — ultimatum"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Naviknite se na ovu *rečenicu*",
+     "o": [
+      "sentence, phrase",
+      "song",
+      "country",
+      "tradition"
+     ],
+     "a": 0,
+     "e": "rečenica — sentence"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Pa dobro, šta se *desilo* taj dan?",
+     "o": [
+      "forgot",
+      "bought",
+      "decided",
+      "happened"
+     ],
+     "a": 3,
+     "e": "desiti se — to happen"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "postupak Gavrila Principa bio je *izgovor* Austro-Ugarske",
+     "o": [
+      "gift",
+      "order",
+      "pretext, excuse",
+      "secret"
+     ],
+     "a": 2,
+     "e": "izgovor — excuse, pretext"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Srbi, Grci i Bugari bili su *ugnjetavani*",
+     "o": [
+      "rewarded",
+      "forgotten",
+      "oppressed",
+      "expelled"
+     ],
+     "a": 2,
+     "e": "ugnjetavati — to oppress"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Telegram iz Beča, koji ukratko *glasi* ovako",
+     "o": [
+      "is silent",
+      "reads, says",
+      "falls",
+      "sings"
+     ],
+     "a": 1,
+     "e": "glasiti — to read, to say"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Svako ima svoje *ciljeve* kao i uvek",
+     "o": [
+      "goals",
+      "debts",
+      "borders",
+      "mistakes"
+     ],
+     "a": 0,
+     "e": "cilj — goal"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Tenzija nikad nije bila *veća*",
+     "o": [
+      "smaller",
+      "longer",
+      "earlier",
+      "greater"
+     ],
+     "a": 3,
+     "e": "veći — bigger, greater"
+    }
+   ]
+  },
+  {
+   "title": "Grammar",
+   "icon": "puzzle",
+   "about": "Cases and prepositions",
+   "questions": [
+    {
+     "t": "Выбери форму слова",
+     "q": "Beč sada ima izuzetno opravdanje da proguta svog ___",
+     "o": [
+      "komšija",
+      "komšiju",
+      "komšije",
+      "komšiji"
+     ],
+     "a": 1,
+     "e": "Accusative animate: svog komšiju"
+    },
+    {
+     "t": "Выбери предлог",
+     "q": "Rusija je bila u savezu ___ Francuskom i Velikom Britanijom",
+     "o": [
+      "sa",
+      "u",
+      "na",
+      "iz"
+     ],
+     "a": 0,
+     "e": "u savezu sa + instrumental"
+    },
+    {
+     "t": "Выбери форму слова",
+     "q": "Srbija je u Balkanskim ratovima osvojila dobar deo ___",
+     "o": [
+      "Albanija",
+      "Albaniju",
+      "Albaniji",
+      "Albanije"
+     ],
+     "a": 3,
+     "e": "deo + genitive: deo Albanije"
+    },
+    {
+     "t": "Выбери форму слова",
+     "q": "Pošto Srbija nije prihvatila ___",
+     "o": [
+      "ultimatuma",
+      "ultimatumu",
+      "ultimatum",
+      "ultimatumom"
+     ],
+     "a": 2,
+     "e": "Accusative inanimate = nominative: ultimatum"
+    },
+    {
+     "t": "Выбери форму глагола",
+     "q": "Ne brini, ___ čak i na ona standardna",
+     "o": [
+      "odgovaram",
+      "odgovorio",
+      "odgovoriću",
+      "odgovarati"
+     ],
+     "a": 2,
+     "e": "Perfective future: odgovoriću"
+    },
+    {
+     "t": "Выбери форму слова",
+     "q": "Gavrilo je znao šta mu je ___",
+     "o": [
+      "misije",
+      "misija",
+      "misiju",
+      "misiji"
+     ],
+     "a": 1,
+     "e": "Nominative: misija"
+    },
+    {
+     "t": "Выбери форму глагола",
+     "q": "bez problema mogle da joj ___ trgovačke rute",
+     "o": [
+      "blokiraju",
+      "blokira",
+      "blokirali",
+      "blokirati"
+     ],
+     "a": 0,
+     "e": "da + present: da blokiraju"
+    },
+    {
+     "t": "Выбери форму слова",
+     "q": "Beograd biva ___",
+     "o": [
+      "evakuisana",
+      "evakuisano",
+      "evakuisani",
+      "evakuisan"
+     ],
+     "a": 3,
+     "e": "Passive participle masc.: evakuisan"
+    }
+   ]
+  }
+ ]
+}

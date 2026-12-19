@@ -1,0 +1,305 @@
+{
+ "sections": [
+  {
+   "title": "Meaning",
+   "icon": "idea",
+   "about": "What happens in the video",
+   "questions": [
+    {
+     "q": "How many time zones does Russia span?",
+     "o": [
+      "5",
+      "11",
+      "7",
+      "24"
+     ],
+     "a": 1,
+     "e": "In the video: \"Rusija je toliko velika da se prostire na 11 vremenskih zona i graniči sa čak 14 država\" — 11 time zones and 14 neighbours."
+    },
+    {
+     "q": "Where is Russia's westernmost point?",
+     "o": [
+      "In the Kaliningrad region",
+      "In Murmansk",
+      "In Crimea",
+      "In Dagestan"
+     ],
+     "a": 0,
+     "e": "In the video: \"Najzapadnija tačka je u oblasti Kaliningrad\" — the westernmost point is the Kaliningrad region."
+    },
+    {
+     "q": "What does it mean that Russia is a federation?",
+     "o": [
+      "One region rules",
+      "Moscow decides everything",
+      "It has no regions",
+      "Many autonomous regions make some decisions themselves"
+     ],
+     "a": 3,
+     "e": "In the video: \"Rusija je federacija, što ukratko znači da postoji dosta autonomnih regiona\" — Russia has many autonomous regions."
+    },
+    {
+     "q": "Under whom did the Tsardom of Russia arise in the 16th century?",
+     "o": [
+      "Peter the Great",
+      "Nicholas II",
+      "Ivan the Terrible",
+      "Lenin"
+     ],
+     "a": 2,
+     "e": "In the video: \"Sredinom 16. veka nastaje Rusko carstvo pod Ivanom Groznim\" — the tsardom arose under Ivan the Terrible."
+    },
+    {
+     "q": "Why does Russia need a warm-water port?",
+     "o": [
+      "It's too hot there",
+      "It has no sea",
+      "The water around its ports freezes in winter",
+      "Ports are too expensive"
+     ],
+     "a": 2,
+     "e": "In the video: \"Voda oko njihovih morskih luka se zamrzava preko zime\" — the water around its seaports freezes in winter."
+    },
+    {
+     "q": "What share of Russia's population are Russians?",
+     "o": [
+      "51%",
+      "81%",
+      "95%",
+      "36%"
+     ],
+     "a": 1,
+     "e": "In the video: \"Rusi naravno čine apsolutnu većinu sa 81% stanovnika\" — Russians make up 81% of inhabitants."
+    },
+    {
+     "q": "What is Russia rich in, according to the author?",
+     "o": [
+      "Gas and oil reserves",
+      "Gold and diamonds",
+      "Only timber",
+      "Only grain"
+     ],
+     "a": 0,
+     "e": "In the video: \"Rusija ima najveće rezerve gasa na svetu i pete najveće rezerve nafte\" — the largest gas reserves and the fifth largest oil reserves."
+    },
+    {
+     "q": "Who does the author name as Russia's best friend after the slip?",
+     "o": [
+      "Serbia",
+      "Turkey",
+      "Japan",
+      "Belarus"
+     ],
+     "a": 3,
+     "e": "In the video: \"Aaaa, grešim, Belorusija\" — he corrects himself — Belarus."
+    }
+   ]
+  },
+  {
+   "title": "Vocabulary",
+   "icon": "translate",
+   "about": "Words from the video and their translations",
+   "questions": [
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Dom je za oko 147 ili 145 miliona *stanovnika*",
+     "o": [
+      "cities",
+      "inhabitants",
+      "republics",
+      "rivers"
+     ],
+     "a": 1,
+     "e": "stanovnik — inhabitant"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Voda oko njihovih morskih luka se *zamrzava* preko zime",
+     "o": [
+      "freezes",
+      "boils",
+      "leaves",
+      "warms up"
+     ],
+     "a": 0,
+     "e": "zamrzavati se — to freeze"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Kad država toliko *zavisi* od izvoza jedne ili dve stvari",
+     "o": [
+      "refuses",
+      "is ashamed",
+      "suffers",
+      "depends"
+     ],
+     "a": 3,
+     "e": "zavisiti od — to depend on"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Rusija takođe ima jako razvijen *turizam*",
+     "o": [
+      "fleet",
+      "market",
+      "tourism",
+      "sport"
+     ],
+     "a": 2,
+     "e": "turizam — tourism"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Ovi prirodni *resursi* se obično nalaze u Sibiru",
+     "o": [
+      "rivers",
+      "inhabitants",
+      "resources",
+      "mountains"
+     ],
+     "a": 2,
+     "e": "resurs — resource"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "ruski BDP se skoro *prepolovio*",
+     "o": [
+      "doubled",
+      "halved",
+      "vanished",
+      "tripled"
+     ],
+     "a": 1,
+     "e": "prepoloviti se — to halve"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Zatim *sankcije* Evrope i SAD-a nad Rusijom",
+     "o": [
+      "sanctions",
+      "visits",
+      "holidays",
+      "elections"
+     ],
+     "a": 0,
+     "e": "sankcija — sanction"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Odnosi počinju da se *poboljšavaju* devedesetih",
+     "o": [
+      "worsen",
+      "stop",
+      "be forgotten",
+      "improve"
+     ],
+     "a": 3,
+     "e": "poboljšavati se — to improve"
+    }
+   ]
+  },
+  {
+   "title": "Grammar",
+   "icon": "puzzle",
+   "about": "Cases and prepositions",
+   "questions": [
+    {
+     "t": "Выбери форму слова",
+     "q": "Rusija je federalna republika u ___ Evropi",
+     "o": [
+      "istočna",
+      "istočnoj",
+      "istočnu",
+      "istočni"
+     ],
+     "a": 1,
+     "e": "u + locative fem.: u istočnoj Evropi"
+    },
+    {
+     "t": "Выбери предлог",
+     "q": "Ogromna je, zapravo ubedljivo najveća ___ svetu",
+     "o": [
+      "na",
+      "u",
+      "po",
+      "iz"
+     ],
+     "a": 0,
+     "e": "najveća na svetu — the biggest in the world"
+    },
+    {
+     "t": "Выбери предлог",
+     "q": "i graniči ___ čak 14 država",
+     "o": [
+      "u",
+      "na",
+      "od",
+      "sa"
+     ],
+     "a": 3,
+     "e": "graničiti sa + instrumental"
+    },
+    {
+     "t": "Выбери форму слова",
+     "q": "Putin vadi Rusiju iz ___",
+     "o": [
+      "recesija",
+      "recesiju",
+      "recesije",
+      "recesijom"
+     ],
+     "a": 2,
+     "e": "iz + genitive: iz recesije"
+    },
+    {
+     "t": "Выбери форму слова",
+     "q": "Najveći gradovi iza ___ su Sankt Peterburg",
+     "o": [
+      "Moskva",
+      "Moskvu",
+      "Moskve",
+      "Moskvom"
+     ],
+     "a": 2,
+     "e": "iza + genitive: iza Moskve"
+    },
+    {
+     "t": "Выбери форму слова",
+     "q": "Rusija je članica još dve ___",
+     "o": [
+      "zajednica",
+      "zajednice",
+      "zajednicu",
+      "zajednici"
+     ],
+     "a": 1,
+     "e": "dve + genitive sg.: dve zajednice"
+    },
+    {
+     "t": "Выбери форму слова",
+     "q": "Rusija izlazi na 13 mora u okviru tri ___",
+     "o": [
+      "okeana",
+      "okean",
+      "okeani",
+      "okeanu"
+     ],
+     "a": 0,
+     "e": "tri + genitive sg.: tri okeana"
+    },
+    {
+     "t": "Выбери форму глагола",
+     "q": "Ako bi SAD ___ Asada i zamenile ga",
+     "o": [
+      "srušio",
+      "srušila",
+      "srušili",
+      "srušile"
+     ],
+     "a": 3,
+     "e": "SAD takes feminine plural: srušile"
+    }
+   ]
+  }
+ ]
+}

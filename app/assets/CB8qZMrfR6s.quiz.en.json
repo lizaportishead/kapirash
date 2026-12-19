@@ -1,0 +1,305 @@
+{
+ "sections": [
+  {
+   "title": "Meaning",
+   "icon": "idea",
+   "about": "What happens in the video",
+   "questions": [
+    {
+     "q": "What happened on November 1, 2024 in Novi Sad?",
+     "o": [
+      "The station caught fire",
+      "The station's concrete canopy collapsed",
+      "The university closed",
+      "Elections were held"
+     ],
+     "a": 1,
+     "e": "In the video: \"srušila se betonska nadstrešnica pravo na ljude koji su stajali ispod nje\" — a concrete canopy collapsed onto the people beneath it."
+    },
+    {
+     "q": "How many victims were there in the end?",
+     "o": [
+      "16",
+      "14",
+      "11",
+      "25"
+     ],
+     "a": 0,
+     "e": "In the video: \"čime je konačan broj žrtava porastao na 16\" — the final number of victims was 16."
+    },
+    {
+     "q": "What did people do in the action 'Zastani, Srbijo'?",
+     "o": [
+      "Sang the anthem",
+      "Marched with flags",
+      "Went on strike for a week",
+      "Stayed silent in memory of the victims"
+     ],
+     "a": 3,
+     "e": "In the video: \"Tada su ćutali u znak sećanja na žrtve\" — they stayed silent in memory of the victims."
+    },
+    {
+     "q": "How many demands did the students make?",
+     "o": [
+      "Two",
+      "Seven",
+      "Four",
+      "Ten"
+     ],
+     "a": 2,
+     "e": "In the video: \"svoja četiri zahteva bez kojih neće obustaviti blokade\" — four demands."
+    },
+    {
+     "q": "How does voting at a plenum work?",
+     "o": [
+      "The leader decides",
+      "Only class reps vote",
+      "Everyone's vote counts equally",
+      "Professors' votes count more"
+     ],
+     "a": 2,
+     "e": "In the video: \"Nema vođe i svačiji glas naravno vredi jednako\" — there's no leader, everyone's vote is equal."
+    },
+    {
+     "q": "How many people did the March 15 protest gather?",
+     "o": [
+      "About 28 thousand",
+      "Between 275 and 325 thousand",
+      "About 100 thousand",
+      "A million"
+     ],
+     "a": 1,
+     "e": "In the video: \"između 275 i 325 hiljada ljudi\" — between 275 and 325 thousand people."
+    },
+    {
+     "q": "For what date did Vučić call the elections?",
+     "o": [
+      "October 25, 2026",
+      "September 9, 2026",
+      "March 15, 2025",
+      "June 28, 2025"
+     ],
+     "a": 0,
+     "e": "In the video: \"Vučić je raspisao izbore za 25. oktobar 2026.\" — elections were called for October 25, 2026."
+    },
+    {
+     "q": "What was the election result in the video?",
+     "o": [
+      "39% for students, 53% for the SNS",
+      "50 to 50",
+      "The SNS won by a landslide",
+      "53% for students, 39% for the SNS"
+     ],
+     "a": 3,
+     "e": "In the video: \"53% za studentsku listu, prema 39% za SNS.\" — 53% for the student list, 39% for the SNS."
+    }
+   ]
+  },
+  {
+   "title": "Vocabulary",
+   "icon": "translate",
+   "about": "Words from the video and their translations",
+   "questions": [
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Biračka mesta *zatvorena* su pre sat i po vremena",
+     "o": [
+      "opened",
+      "closed",
+      "built",
+      "forgotten"
+     ],
+     "a": 1,
+     "e": "zatvoren — closed"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Tada su ćutali u znak sećanja na *žrtve*",
+     "o": [
+      "victims",
+      "victories",
+      "streets",
+      "laws"
+     ],
+     "a": 0,
+     "e": "žrtva — victim"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Studenti su insistirali da institucije ispune samo ove četiri *stavke*",
+     "o": [
+      "streets",
+      "cities",
+      "laws",
+      "items"
+     ],
+     "a": 3,
+     "e": "stavka — item"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Zajedno, oni usaglašavaju i svoja četiri *zahteva*",
+     "o": [
+      "dresses",
+      "films",
+      "demands",
+      "cities"
+     ],
+     "a": 2,
+     "e": "zahtev — demand"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Nema vođe i svačiji *glas* naravno vredi jednako",
+     "o": [
+      "house",
+      "bread",
+      "vote, voice",
+      "wind"
+     ],
+     "a": 2,
+     "e": "glas — vote, voice"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Vlast je prethodnih meseci pokušavala da *konsoliduje* podršku",
+     "o": [
+      "lose",
+      "consolidate",
+      "break",
+      "forget"
+     ],
+     "a": 1,
+     "e": "konsolidovati — to consolidate"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "SNS je već imao godinama razvijanu političku *infrastrukturu*",
+     "o": [
+      "infrastructure",
+      "book",
+      "song",
+      "trip"
+     ],
+     "a": 0,
+     "e": "infrastruktura — infrastructure"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "izlaznost je bila *presudna*",
+     "o": [
+      "low",
+      "random",
+      "hidden",
+      "decisive"
+     ],
+     "a": 3,
+     "e": "presudan — decisive"
+    }
+   ]
+  },
+  {
+   "title": "Grammar",
+   "icon": "puzzle",
+   "about": "Cases and prepositions",
+   "questions": [
+    {
+     "t": "Выбери форму слова",
+     "q": "betonska nadstrešnica pravo na ___ koji su stajali ispod nje",
+     "o": [
+      "ljudima",
+      "ljude",
+      "ljudem",
+      "ljudu"
+     ],
+     "a": 1,
+     "e": "na + accusative (motion): na ljude"
+    },
+    {
+     "t": "Выбери форму слова",
+     "q": "Tačno u 11 časova i 52 ___",
+     "o": [
+      "minuta",
+      "minut",
+      "minute",
+      "minutu"
+     ],
+     "a": 0,
+     "e": "after 52 — genitive plural: minuta"
+    },
+    {
+     "t": "Выбери форму слова",
+     "q": "Dok su okupljeni mirno stajali na ___",
+     "o": [
+      "ulicu",
+      "ulice",
+      "ulicom",
+      "ulici"
+     ],
+     "a": 3,
+     "e": "na + locative (location): na ulici"
+    },
+    {
+     "t": "Выбери форму глагола",
+     "q": "Studenti su ___ da institucije ispune samo ove četiri stavke",
+     "o": [
+      "insistirao",
+      "insistirala",
+      "insistirali",
+      "insistiralo"
+     ],
+     "a": 2,
+     "e": "students — masc. plural: insistirali"
+    },
+    {
+     "t": "Выбери форму слова",
+     "q": "Svim punoletnim ___ po šest hiljada dinara",
+     "o": [
+      "stanovnika",
+      "stanovnici",
+      "stanovnicima",
+      "stanovnikom"
+     ],
+     "a": 2,
+     "e": "dative plural: svim stanovnicima"
+    },
+    {
+     "t": "Выбери форму слова",
+     "q": "da promene političku ___ koja je upravljala institucijama",
+     "o": [
+      "vlasti",
+      "vlast",
+      "vlašću",
+      "vlastima"
+     ],
+     "a": 1,
+     "e": "accusative fem.: političku vlast"
+    },
+    {
+     "t": "Выбери вид глагола",
+     "q": "Vučić je ___ izbore za 25. oktobar 2026.",
+     "o": [
+      "raspisao",
+      "raspisivao",
+      "raspisala",
+      "raspisivala"
+     ],
+     "a": 0,
+     "e": "perfective, masc.: raspisao"
+    },
+    {
+     "t": "Выбери предлог",
+     "q": "Iako se SNS hvalio pobedama ___ svima ovim opštinama",
+     "o": [
+      "na",
+      "iz",
+      "kod",
+      "u"
+     ],
+     "a": 3,
+     "e": "u + locative: u svima opštinama"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "sections": [
+  {
+   "title": "Смысл",
+   "icon": "idea",
+   "about": "Что происходит в ролике",
+   "questions": [
+    {
+     "q": "На скольких часовых поясах раскинулась Россия?",
+     "o": [
+      "5",
+      "11",
+      "7",
+      "24"
+     ],
+     "a": 1,
+     "e": "В ролике: «Rusija je toliko velika da se prostire na 11 vremenskih zona i graniči sa čak 14 država» — 11 часовых поясов и 14 соседей."
+    },
+    {
+     "q": "Где находится самая западная точка России?",
+     "o": [
+      "В Калининградской области",
+      "В Мурманске",
+      "В Крыму",
+      "В Дагестане"
+     ],
+     "a": 0,
+     "e": "В ролике: «Najzapadnija tačka je u oblasti Kaliningrad» — самая западная точка — Калининградская область."
+    },
+    {
+     "q": "Что означает, что Россия — федерация?",
+     "o": [
+      "Страной правит один регион",
+      "Все решения принимает Москва",
+      "У страны нет регионов",
+      "Много автономных регионов принимают решения сами"
+     ],
+     "a": 3,
+     "e": "В ролике: «Rusija je federacija, što ukratko znači da postoji dosta autonomnih regiona» — в России много автономных регионов."
+    },
+    {
+     "q": "При ком возникло Русское царство в XVI веке?",
+     "o": [
+      "При Петре Великом",
+      "При Николае II",
+      "При Иване Грозном",
+      "При Ленине"
+     ],
+     "a": 2,
+     "e": "В ролике: «Sredinom 16. veka nastaje Rusko carstvo pod Ivanom Groznim» — царство возникло при Иване Грозном."
+    },
+    {
+     "q": "Почему России нужен тёплый порт?",
+     "o": [
+      "Там слишком жарко",
+      "У неё нет моря",
+      "Вода у её портов зимой замерзает",
+      "Порты слишком дорогие"
+     ],
+     "a": 2,
+     "e": "В ролике: «Voda oko njihovih morskih luka se zamrzava preko zime» — вода у морских портов зимой замерзает."
+    },
+    {
+     "q": "Какую долю населения России составляют русские?",
+     "o": [
+      "51 %",
+      "81 %",
+      "95 %",
+      "36 %"
+     ],
+     "a": 1,
+     "e": "В ролике: «Rusi naravno čine apsolutnu većinu sa 81% stanovnika» — русские — 81 % жителей."
+    },
+    {
+     "q": "Чем богата Россия по словам автора?",
+     "o": [
+      "Запасами газа и нефти",
+      "Золотом и алмазами",
+      "Только лесом",
+      "Только зерном"
+     ],
+     "a": 0,
+     "e": "В ролике: «Rusija ima najveće rezerve gasa na svetu i pete najveće rezerve nafte» — крупнейшие запасы газа и пятые по величине запасы нефти."
+    },
+    {
+     "q": "Кого автор называет лучшим другом России после оговорки?",
+     "o": [
+      "Сербию",
+      "Турцию",
+      "Японию",
+      "Беларусь"
+     ],
+     "a": 3,
+     "e": "В ролике: «Aaaa, grešim, Belorusija» — поправляется — Беларусь."
+    }
+   ]
+  },
+  {
+   "title": "Лексика",
+   "icon": "translate",
+   "about": "Слова из ролика и их перевод",
+   "questions": [
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Dom je za oko 147 ili 145 miliona *stanovnika*",
+     "o": [
+      "городов",
+      "жителей",
+      "республик",
+      "рек"
+     ],
+     "a": 1,
+     "e": "stanovnik — житель"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Voda oko njihovih morskih luka se *zamrzava* preko zime",
+     "o": [
+      "замерзает",
+      "кипит",
+      "уходит",
+      "теплеет"
+     ],
+     "a": 0,
+     "e": "zamrzavati se — замерзать"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Kad država toliko *zavisi* od izvoza jedne ili dve stvari",
+     "o": [
+      "отказывается",
+      "стыдится",
+      "страдает",
+      "зависит"
+     ],
+     "a": 3,
+     "e": "zavisiti od — зависеть от"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Rusija takođe ima jako razvijen *turizam*",
+     "o": [
+      "флот",
+      "рынок",
+      "туризм",
+      "спорт"
+     ],
+     "a": 2,
+     "e": "turizam — туризм"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Ovi prirodni *resursi* se obično nalaze u Sibiru",
+     "o": [
+      "реки",
+      "жители",
+      "ресурсы",
+      "горы"
+     ],
+     "a": 2,
+     "e": "resurs — ресурс"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "ruski BDP se skoro *prepolovio*",
+     "o": [
+      "удвоился",
+      "сократился вдвое",
+      "исчез",
+      "утроился"
+     ],
+     "a": 1,
+     "e": "prepoloviti se — сократиться вдвое"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Zatim *sankcije* Evrope i SAD-a nad Rusijom",
+     "o": [
+      "санкции",
+      "визиты",
+      "праздники",
+      "выборы"
+     ],
+     "a": 0,
+     "e": "sankcija — санкция"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Odnosi počinju da se *poboljšavaju* devedesetih",
+     "o": [
+      "ухудшаться",
+      "прекращаться",
+      "забываться",
+      "улучшаться"
+     ],
+     "a": 3,
+     "e": "poboljšavati se — улучшаться"
+    }
+   ]
+  },
+  {
+   "title": "Грамматика",
+   "icon": "puzzle",
+   "about": "Падежи и предлоги",
+   "questions": [
+    {
+     "t": "Выбери форму слова",
+     "q": "Rusija je federalna republika u ___ Evropi",
+     "o": [
+      "istočna",
+      "istočnoj",
+      "istočnu",
+      "istočni"
+     ],
+     "a": 1,
+     "e": "u + местн. п. ж. р.: u istočnoj Evropi"
+    },
+    {
+     "t": "Выбери предлог",
+     "q": "Ogromna je, zapravo ubedljivo najveća ___ svetu",
+     "o": [
+      "na",
+      "u",
+      "po",
+      "iz"
+     ],
+     "a": 0,
+     "e": "najveća na svetu — самая большая в мире"
+    },
+    {
+     "t": "Выбери предлог",
+     "q": "i graniči ___ čak 14 država",
+     "o": [
+      "u",
+      "na",
+      "od",
+      "sa"
+     ],
+     "a": 3,
+     "e": "graničiti sa + твор. п."
+    },
+    {
+     "t": "Выбери форму слова",
+     "q": "Putin vadi Rusiju iz ___",
+     "o": [
+      "recesija",
+      "recesiju",
+      "recesije",
+      "recesijom"
+     ],
+     "a": 2,
+     "e": "iz + род. п.: iz recesije"
+    },
+    {
+     "t": "Выбери форму слова",
+     "q": "Najveći gradovi iza ___ su Sankt Peterburg",
+     "o": [
+      "Moskva",
+      "Moskvu",
+      "Moskve",
+      "Moskvom"
+     ],
+     "a": 2,
+     "e": "iza + род. п.: iza Moskve"
+    },
+    {
+     "t": "Выбери форму слова",
+     "q": "Rusija je članica još dve ___",
+     "o": [
+      "zajednica",
+      "zajednice",
+      "zajednicu",
+      "zajednici"
+     ],
+     "a": 1,
+     "e": "dve + род. п. ед.: dve zajednice"
+    },
+    {
+     "t": "Выбери форму слова",
+     "q": "Rusija izlazi na 13 mora u okviru tri ___",
+     "o": [
+      "okeana",
+      "okean",
+      "okeani",
+      "okeanu"
+     ],
+     "a": 0,
+     "e": "tri + род. п. ед.: tri okeana"
+    },
+    {
+     "t": "Выбери форму глагола",
+     "q": "Ako bi SAD ___ Asada i zamenile ga",
+     "o": [
+      "srušio",
+      "srušila",
+      "srušili",
+      "srušile"
+     ],
+     "a": 3,
+     "e": "SAD — мн. ч. ж. р.: srušile"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "sections": [
+  {
+   "title": "Meaning",
+   "icon": "idea",
+   "about": "What happens in the video",
+   "questions": [
+    {
+     "q": "Which Yugoslavia does the author pick out of the many?",
+     "o": [
+      "The 1918 kingdom",
+      "Tito's Yugoslavia (SFRY)",
+      "The 2003 state",
+      "Post-1990 Yugoslavia"
+     ],
+     "a": 1,
+     "e": "In the video: \"a to je Titova Jugoslavija, odnosno SFRJ\" — it's Tito's Yugoslavia, the SFRY."
+    },
+    {
+     "q": "Where would Yugo rank in Europe by area?",
+     "o": [
+      "11th, ahead of Great Britain",
+      "the largest",
+      "the smallest",
+      "5th, ahead of France"
+     ],
+     "a": 0,
+     "e": "In the video: \"U Evropi bila bi čak 11. po veličini, ispred Velike Britanije\" — 11th by size, ahead of Great Britain."
+    },
+    {
+     "q": "Which people would be the most numerous?",
+     "o": [
+      "Croats",
+      "Slovenes",
+      "Albanians",
+      "Serbs"
+     ],
+     "a": 3,
+     "e": "In the video: \"Srbi bi i dalje bili najbrojniji narod sa 36% ukupnog stanovništva\" — Serbs — 36% of the population."
+    },
+    {
+     "q": "Which city would be the capital of New Yugoslavia?",
+     "o": [
+      "Zagreb",
+      "Sarajevo",
+      "Belgrade",
+      "Ljubljana"
+     ],
+     "a": 2,
+     "e": "In the video: \"glavni grad Nove Jugoslavije bio Beograd\" — the capital would be Belgrade."
+    },
+    {
+     "q": "Which country recovered best after the wars?",
+     "o": [
+      "Serbia",
+      "Macedonia",
+      "Slovenia",
+      "Montenegro"
+     ],
+     "a": 2,
+     "e": "In the video: \"jedino je Slovenija ostala gotovo netaknuta početkom rata\" — only Slovenia stayed almost untouched."
+    },
+    {
+     "q": "What would the average Yugoslav income be?",
+     "o": [
+      "80,000 dollars a year",
+      "8,000 dollars a year",
+      "800 dollars a year",
+      "8,000 euros a month"
+     ],
+     "a": 1,
+     "e": "In the video: \"Prosečan nominalni godišnji dohodak jednog Jugoslovena bio bi 8.000 dolara\" — about 8,000 dollars a year."
+    },
+    {
+     "q": "What does the author say about the military of New Yugoslavia?",
+     "o": [
+      "Almost no army, but still ahead of Australia and Canada",
+      "Stronger than before",
+      "The strongest in Europe",
+      "No army at all"
+     ],
+     "a": 0,
+     "e": "In the video: \"ali ipak ispred zemalja poput Australije i Kanade\" — still ahead of Australia and Canada."
+    },
+    {
+     "q": "What is the author's conclusion?",
+     "o": [
+      "Yugoslavia must be recreated at once",
+      "It would be a superpower",
+      "It would get rich",
+      "New Yugoslavia could not match the old one"
+     ],
+     "a": 3,
+     "e": "In the video: \"Nova Jugoslavija ne može da parira nekadašnjoj\" — New Yugoslavia cannot match the former one."
+    }
+   ]
+  },
+  {
+   "title": "Vocabulary",
+   "icon": "translate",
+   "about": "Words from the video and their translations",
+   "questions": [
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Od nekadašnje Juge ostala su samo *sećanja*.",
+     "o": [
+      "words",
+      "memories",
+      "money",
+      "buildings"
+     ],
+     "a": 1,
+     "e": "sećanje — memory"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Možda ipak i *nikad*.",
+     "o": [
+      "never",
+      "always",
+      "sometimes",
+      "at once"
+     ],
+     "a": 0,
+     "e": "nikad — never"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Juga je *obuhvatala* današnjih šest nezavisnih država",
+     "o": [
+      "divided",
+      "left",
+      "feared",
+      "covered"
+     ],
+     "a": 3,
+     "e": "obuhvatati — to cover"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "negativnim prirodnim *priraštajem*",
+     "o": [
+      "spending",
+      "law",
+      "growth",
+      "tax"
+     ],
+     "a": 2,
+     "e": "priraštaj — growth"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "čije se stanovništvo konstantno *smanjuje*",
+     "o": [
+      "grows",
+      "ages",
+      "shrinks",
+      "hides"
+     ],
+     "a": 2,
+     "e": "smanjivati se — to shrink"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "bojkotovanja *popisa* stanovništva",
+     "o": [
+      "elections",
+      "census",
+      "borders",
+      "wars"
+     ],
+     "a": 1,
+     "e": "popis — census"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "ali svejedno je to *dvorac* na vodi",
+     "o": [
+      "castle",
+      "house",
+      "bridge",
+      "island"
+     ],
+     "a": 0,
+     "e": "dvorac na vodi — a castle in the air"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "najveća neto *plata* je u Sloveniji",
+     "o": [
+      "price",
+      "tax",
+      "pension",
+      "salary"
+     ],
+     "a": 3,
+     "e": "plata — salary"
+    }
+   ]
+  },
+  {
+   "title": "Grammar",
+   "icon": "puzzle",
+   "about": "Cases and prepositions",
+   "questions": [
+    {
+     "t": "Выбери форму слова после «od»",
+     "q": "Od nekadašnje ___ ostala su samo sećanja.",
+     "o": [
+      "Juga",
+      "Juge",
+      "Jugu",
+      "Jugom"
+     ],
+     "a": 1,
+     "e": "od + genitive: od Juge"
+    },
+    {
+     "t": "Выбери форму слова после «ispred»",
+     "q": "ispred ___",
+     "o": [
+      "Velike Britanije",
+      "Velika Britanija",
+      "Veliku Britaniju",
+      "Velikoj Britaniji"
+     ],
+     "a": 0,
+     "e": "ispred + genitive: ispred Velike Britanije"
+    },
+    {
+     "t": "Выбери предлог",
+     "q": "najbrojniji narod ___ 36% ukupnog stanovništva",
+     "o": [
+      "u",
+      "na",
+      "iz",
+      "sa"
+     ],
+     "a": 3,
+     "e": "sa + instrumental: with 36%"
+    },
+    {
+     "t": "Выбери форму слова",
+     "q": "Najveća manjinska zajednica bili bi ___",
+     "o": [
+      "Roma",
+      "Romima",
+      "Romi",
+      "Rome"
+     ],
+     "a": 2,
+     "e": "Nominative plural: bili bi Romi"
+    },
+    {
+     "t": "Выбери форму глагола",
+     "q": "da si od baba i deda ___",
+     "o": [
+      "čula",
+      "čuli",
+      "čuo",
+      "čulo"
+     ],
+     "a": 2,
+     "e": "Masculine singular: si čuo"
+    },
+    {
+     "t": "Выбери форму слова",
+     "q": "uporedićemo je sa evropskim ___",
+     "o": [
+      "države",
+      "državama",
+      "državu",
+      "država"
+     ],
+     "a": 1,
+     "e": "sa + instrumental plural: sa državama"
+    },
+    {
+     "t": "Выбери предлог",
+     "q": "dok je u Makedoniji ___ 370",
+     "o": [
+      "ispod",
+      "iznad",
+      "pored",
+      "kroz"
+     ],
+     "a": 0,
+     "e": "ispod — below"
+    },
+    {
+     "t": "Выбери форму слова",
+     "q": "dok je na ___ Crna Gora",
+     "o": [
+      "dno",
+      "dna",
+      "dnom",
+      "dnu"
+     ],
+     "a": 3,
+     "e": "na + locative: na dnu"
+    }
+   ]
+  }
+ ]
+}

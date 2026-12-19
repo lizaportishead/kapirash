@@ -1,0 +1,305 @@
+{
+ "sections": [
+  {
+   "title": "Смысл",
+   "icon": "idea",
+   "about": "Что происходит в ролике",
+   "questions": [
+    {
+     "q": "Что случилось 1 ноября 2024 года в Нови-Саде?",
+     "o": [
+      "Загорелся вокзал",
+      "Обрушился бетонный навес вокзала",
+      "Закрылся университет",
+      "Прошли выборы"
+     ],
+     "a": 1,
+     "e": "В ролике: «srušila se betonska nadstrešnica pravo na ljude koji su stajali ispod nje» — бетонный навес обрушился на людей под ним."
+    },
+    {
+     "q": "Сколько жертв стало в итоге?",
+     "o": [
+      "16",
+      "14",
+      "11",
+      "25"
+     ],
+     "a": 0,
+     "e": "В ролике: «čime je konačan broj žrtava porastao na 16» — окончательное число жертв — 16."
+    },
+    {
+     "q": "Что делали люди в акции «Zastani, Srbijo»?",
+     "o": [
+      "Пели гимн",
+      "Выходили с флагами",
+      "Бастовали неделю",
+      "Молчали в память о жертвах"
+     ],
+     "a": 3,
+     "e": "В ролике: «Tada su ćutali u znak sećanja na žrtve» — молчали в память о жертвах."
+    },
+    {
+     "q": "Сколько требований выдвинули студенты?",
+     "o": [
+      "Два",
+      "Семь",
+      "Четыре",
+      "Десять"
+     ],
+     "a": 2,
+     "e": "В ролике: «svoja četiri zahteva bez kojih neće obustaviti blokade» — четыре требования."
+    },
+    {
+     "q": "Как устроено голосование на пленуме?",
+     "o": [
+      "Решает лидер",
+      "Голосуют только старосты",
+      "Голос каждого стоит одинаково",
+      "Голос профессоров весомее"
+     ],
+     "a": 2,
+     "e": "В ролике: «Nema vođe i svačiji glas naravno vredi jednako» — лидера нет, голос каждого равен."
+    },
+    {
+     "q": "Сколько человек собрал протест 15 марта?",
+     "o": [
+      "Около 28 тысяч",
+      "От 275 до 325 тысяч",
+      "Около 100 тысяч",
+      "Миллион"
+     ],
+     "a": 1,
+     "e": "В ролике: «između 275 i 325 hiljada ljudi» — от 275 до 325 тысяч человек."
+    },
+    {
+     "q": "На какую дату Вучич назначил выборы?",
+     "o": [
+      "25 октября 2026",
+      "9 сентября 2026",
+      "15 марта 2025",
+      "28 июня 2025"
+     ],
+     "a": 0,
+     "e": "В ролике: «Vučić je raspisao izbore za 25. oktobar 2026.» — выборы назначены на 25 октября 2026."
+    },
+    {
+     "q": "Каков итог выборов в видео?",
+     "o": [
+      "39 % за студентов, 53 % за СНС",
+      "50 на 50",
+      "СНС выиграл с большим отрывом",
+      "53 % за студентов, 39 % за СНС"
+     ],
+     "a": 3,
+     "e": "В ролике: «53% za studentsku listu, prema 39% za SNS.» — 53 % за студенческий список, 39 % за СНС."
+    }
+   ]
+  },
+  {
+   "title": "Лексика",
+   "icon": "translate",
+   "about": "Слова из ролика и их перевод",
+   "questions": [
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Biračka mesta *zatvorena* su pre sat i po vremena",
+     "o": [
+      "открыты",
+      "закрыты",
+      "построены",
+      "забыты"
+     ],
+     "a": 1,
+     "e": "zatvoren — закрытый"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Tada su ćutali u znak sećanja na *žrtve*",
+     "o": [
+      "жертвы",
+      "победы",
+      "улицы",
+      "законы"
+     ],
+     "a": 0,
+     "e": "žrtva — жертва"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Studenti su insistirali da institucije ispune samo ove četiri *stavke*",
+     "o": [
+      "улицы",
+      "города",
+      "закона",
+      "пункта"
+     ],
+     "a": 3,
+     "e": "stavka — пункт"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Zajedno, oni usaglašavaju i svoja četiri *zahteva*",
+     "o": [
+      "платья",
+      "фильма",
+      "требования",
+      "города"
+     ],
+     "a": 2,
+     "e": "zahtev — требование"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Nema vođe i svačiji *glas* naravno vredi jednako",
+     "o": [
+      "дом",
+      "хлеб",
+      "голос",
+      "ветер"
+     ],
+     "a": 2,
+     "e": "glas — голос"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "Vlast je prethodnih meseci pokušavala da *konsoliduje* podršku",
+     "o": [
+      "потерять",
+      "консолидировать",
+      "сломать",
+      "забыть"
+     ],
+     "a": 1,
+     "e": "konsolidovati — консолидировать"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "SNS je već imao godinama razvijanu političku *infrastrukturu*",
+     "o": [
+      "инфраструктуру",
+      "книгу",
+      "песню",
+      "поездку"
+     ],
+     "a": 0,
+     "e": "infrastruktura — инфраструктура"
+    },
+    {
+     "t": "Выбери перевод выделенного слова",
+     "q": "izlaznost je bila *presudna*",
+     "o": [
+      "низкой",
+      "случайной",
+      "скрытой",
+      "решающей"
+     ],
+     "a": 3,
+     "e": "presudan — решающий"
+    }
+   ]
+  },
+  {
+   "title": "Грамматика",
+   "icon": "puzzle",
+   "about": "Падежи и предлоги",
+   "questions": [
+    {
+     "t": "Выбери форму слова",
+     "q": "betonska nadstrešnica pravo na ___ koji su stajali ispod nje",
+     "o": [
+      "ljudima",
+      "ljude",
+      "ljudem",
+      "ljudu"
+     ],
+     "a": 1,
+     "e": "na + вин. п. (куда): na ljude"
+    },
+    {
+     "t": "Выбери форму слова",
+     "q": "Tačno u 11 časova i 52 ___",
+     "o": [
+      "minuta",
+      "minut",
+      "minute",
+      "minutu"
+     ],
+     "a": 0,
+     "e": "после 52 — род. п. мн.: minuta"
+    },
+    {
+     "t": "Выбери форму слова",
+     "q": "Dok su okupljeni mirno stajali na ___",
+     "o": [
+      "ulicu",
+      "ulice",
+      "ulicom",
+      "ulici"
+     ],
+     "a": 3,
+     "e": "na + местн. п. (где): na ulici"
+    },
+    {
+     "t": "Выбери форму глагола",
+     "q": "Studenti su ___ da institucije ispune samo ove četiri stavke",
+     "o": [
+      "insistirao",
+      "insistirala",
+      "insistirali",
+      "insistiralo"
+     ],
+     "a": 2,
+     "e": "студенты — мн. ч. м. р.: insistirali"
+    },
+    {
+     "t": "Выбери форму слова",
+     "q": "Svim punoletnim ___ po šest hiljada dinara",
+     "o": [
+      "stanovnika",
+      "stanovnici",
+      "stanovnicima",
+      "stanovnikom"
+     ],
+     "a": 2,
+     "e": "дат. мн.: svim stanovnicima"
+    },
+    {
+     "t": "Выбери форму слова",
+     "q": "da promene političku ___ koja je upravljala institucijama",
+     "o": [
+      "vlasti",
+      "vlast",
+      "vlašću",
+      "vlastima"
+     ],
+     "a": 1,
+     "e": "вин. п. ж. р.: političku vlast"
+    },
+    {
+     "t": "Выбери вид глагола",
+     "q": "Vučić je ___ izbore za 25. oktobar 2026.",
+     "o": [
+      "raspisao",
+      "raspisivao",
+      "raspisala",
+      "raspisivala"
+     ],
+     "a": 0,
+     "e": "сов. вид, м. р.: raspisao"
+    },
+    {
+     "t": "Выбери предлог",
+     "q": "Iako se SNS hvalio pobedama ___ svima ovim opštinama",
+     "o": [
+      "na",
+      "iz",
+      "kod",
+      "u"
+     ],
+     "a": 3,
+     "e": "u + местн. п.: u svima opštinama"
+    }
+   ]
+  }
+ ]
+}

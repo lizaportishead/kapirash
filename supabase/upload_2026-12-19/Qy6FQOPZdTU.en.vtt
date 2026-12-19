@@ -1,0 +1,321 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.290
+70 years ago a British mathematician, never mind which, you won't remember the name, put forward a hypothesis:
+
+2
+00:00:05.340 --> 00:00:08.790
+the longer the border two countries share, the greater the chance they'll go to war.
+
+3
+00:00:09.020 --> 00:00:13.710
+Makes sense. Look at Germany and France, Serbia and Bulgaria, Serbia and Turkey, Serbia and Austria.
+
+4
+00:00:13.900 --> 00:00:17.490
+Yeah, but you have to prove it. You can't just say it because it sounds logical to you.
+
+5
+00:00:17.540 --> 00:00:20.050
+You need concrete figures, concrete border lengths.
+
+6
+00:00:20.260 --> 00:00:23.470
+Got it. You go to the border, take out a tape measure and off you walk.
+
+7
+00:00:23.520 --> 00:00:26.790
+Or you just ask the countries for the official border lengths and don't bother.
+
+8
+00:00:26.920 --> 00:00:30.170
+Let's first, say, ask the Portuguese and the Spaniards about their border.
+
+9
+00:00:30.300 --> 00:00:32.650
+The Portuguese say: 981 kilometres.
+
+10
+00:00:32.820 --> 00:00:36.150
+Let's ask the Spaniards too, just to be thorough, though it can't be different.
+
+11
+00:00:37.680 --> 00:00:38.110
+1214.
+
+12
+00:00:38.440 --> 00:00:40.170
+Maybe there was too much sangria when they measured.
+
+13
+00:00:40.340 --> 00:00:42.230
+Let's ask, say, the Dutch and the Belgians.
+
+14
+00:00:42.360 --> 00:00:42.770
+380.
+
+15
+00:00:43.220 --> 00:00:43.370
+Okay.
+
+16
+00:00:43.660 --> 00:00:45.090
+And 449.
+
+17
+00:00:45.580 --> 00:00:46.210
+What is going on?
+
+18
+00:00:46.360 --> 00:00:48.210
+This, my dear friends, is called the coastline paradox.
+
+19
+00:00:48.380 --> 00:00:52.410
+Something that has always tormented cartographers and mathematicians and probably always will.
+
+20
+00:00:53.520 --> 00:00:56.500
+And not just borders. Look, try measuring the coast of Great Britain.
+
+21
+00:00:56.550 --> 00:00:57.250
+Ugh, do I have to?
+
+22
+00:00:57.380 --> 00:00:59.450
+Not literally, bro, I'm giving an example.
+
+23
+00:00:59.600 --> 00:01:01.370
+So, you have the island of Great Britain.
+
+24
+00:01:01.560 --> 00:01:05.670
+If you're lazy, you'll take a stick like this, 200 km long, and measure.
+
+25
+00:01:05.840 --> 00:01:09.990
+That way you can lay down 12 of them and say the total length is 2400 km.
+
+26
+00:01:10.400 --> 00:01:13.330
+I, for instance, was so lazy that I took this example from Wikipedia.
+
+27
+00:01:13.540 --> 00:01:15.450
+Now, it's obvious that this looks like nothing at all.
+
+28
+00:01:15.620 --> 00:01:18.250
+There are lots of bulges and hollows you missed.
+
+29
+00:01:18.300 --> 00:01:21.290
+So you need a shorter stick to measure those details too.
+
+30
+00:01:21.420 --> 00:01:24.690
+If you take a 100 km stick, you immediately catch the details a bit better,
+
+31
+00:01:24.820 --> 00:01:29.310
+which means the coast is now longer, 2800 km, but it still doesn't look like that.
+
+32
+00:01:29.460 --> 00:01:32.290
+Let's go into more detail. If we lay down 50 km sticks,
+
+33
+00:01:32.600 --> 00:01:35.770
+now it's slowly starting to look like something, still nowhere near precise,
+
+34
+00:01:35.900 --> 00:01:38.550
+but the length increases to 3400 km.
+
+35
+00:01:38.920 --> 00:01:42.930
+Get it? The shorter we make the stick, the more detailed our measurement becomes,
+
+36
+00:01:42.980 --> 00:01:45.560
+because now we've captured what we couldn't before.
+
+37
+00:01:45.610 --> 00:01:47.470
+Which means the coast will keep turning out longer.
+
+38
+00:01:47.660 --> 00:01:50.570
+Think of it as having a curved line that you measure with a straight ruler.
+
+39
+00:01:50.740 --> 00:01:53.730
+The shorter the ruler, the more precisely you can measure the curve.
+
+40
+00:01:53.880 --> 00:01:56.020
+Besides, if you look at Great Britain from here,
+
+41
+00:01:56.070 --> 00:01:58.170
+you can't even see properly how the coast winds.
+
+42
+00:01:58.400 --> 00:02:01.030
+But the more you zoom in, the more details you get.
+
+43
+00:02:01.180 --> 00:02:03.010
+However, how detailed should you go?
+
+44
+00:02:03.180 --> 00:02:05.380
+Because realistically we could zoom in down to atoms
+
+45
+00:02:05.430 --> 00:02:08.250
+and then the length would grow literally to infinity.
+
+46
+00:02:08.440 --> 00:02:10.370
+Bravo, that is exactly the essence of the paradox.
+
+47
+00:02:10.480 --> 00:02:13.890
+How can something that is obviously bounded have an infinite length?
+
+48
+00:02:14.000 --> 00:02:14.950
+But that's not all.
+
+49
+00:02:15.120 --> 00:02:15.930
+Coasts change.
+
+50
+00:02:16.220 --> 00:02:18.770
+You have high and low tides that constantly shift the sand.
+
+51
+00:02:18.960 --> 00:02:20.790
+You have erosion that changes the shape of the coast.
+
+52
+00:02:20.960 --> 00:02:22.610
+What do we do with rivers that flow into the sea?
+
+53
+00:02:22.740 --> 00:02:25.310
+Where exactly does the river end and the sea begin?
+
+54
+00:02:25.480 --> 00:02:26.510
+Take Norway, for example.
+
+55
+00:02:26.660 --> 00:02:28.010
+The worst country for measuring a coastline.
+
+56
+00:02:28.220 --> 00:02:29.450
+1200 fjords.
+
+57
+00:02:29.500 --> 00:02:30.410
+How am I supposed to measure that?
+
+58
+00:02:30.560 --> 00:02:34.710
+If you somehow measured without the fjords, you'd get about 2650 kilometres.
+
+59
+00:02:34.880 --> 00:02:38.250
+But if you count them, you get 29,000.
+
+60
+00:02:38.540 --> 00:02:39.350
+And that's all, right?
+
+61
+00:02:39.700 --> 00:02:40.050
+Not at all.
+
+62
+00:02:40.200 --> 00:02:41.070
+There are the islands too.
+
+63
+00:02:41.200 --> 00:02:42.710
+And I mean, look at what this looks like.
+
+64
+00:02:42.940 --> 00:02:43.790
+How am I supposed to measure this?
+
+65
+00:02:43.920 --> 00:02:46.870
+All in all you get 83,000 kilometres.
+
+66
+00:02:47.100 --> 00:02:47.970
+Or 53,000.
+
+67
+00:02:48.200 --> 00:02:48.870
+Or 100,000.
+
+68
+00:02:49.060 --> 00:02:50.570
+It depends on who measured in how much detail.
+
+69
+00:02:50.740 --> 00:02:51.690
+Yes, it's that bad.
+
+70
+00:02:51.820 --> 00:02:52.770
+There's no answer, you see?
+
+71
+00:02:52.920 --> 00:02:56.090
+Because of this Norway, a country that is only 61st in size,
+
+72
+00:02:56.320 --> 00:02:58.170
+has the second longest coastline in the world.
+
+73
+00:02:59.500 --> 00:03:00.750
+And now you know what you'll say.
+
+74
+00:03:00.820 --> 00:03:04.390
+"The coastline paradox is philosophical bull with no use in real life."
+
+75
+00:03:04.540 --> 00:03:08.850
+And you have no idea how wrong you are: that bull contributed to the discovery of fractals,
+
+76
+00:03:09.040 --> 00:03:14.410
+with which we can predict hurricanes, floods and even earthquakes and volcanic eruptions.
+
+77
+00:03:16.460 --> 00:03:20.350
+And this video won't need much editing, so I hope you're happy now.
+
+78
+00:03:20.480 --> 00:03:23.950
+Because I also find it boring to wait long to put out one video.
+
+79
+00:03:24.100 --> 00:03:25.530
+See you soon, good people. Bye!
+
+80
+00:03:26.580 --> 00:03:26.990
+Subscribe!
