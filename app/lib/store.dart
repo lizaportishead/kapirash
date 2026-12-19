@@ -969,6 +969,8 @@ class AppStore extends ChangeNotifier {
       notifyListeners();
     }
     if (merge || row == null) await _push();
+    // Из аккаунта могли прийти записи по форме («cimaš» рядом с «cimati»): переводим и объединяем снова.
+    await fillLemmas();
   }
 
   // ---- свои ролики ----

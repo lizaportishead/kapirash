@@ -69,4 +69,15 @@ void main() {
     await s.fillLemmas();
     expect((s.words.single.key, s.words.single.heard), ('cimati', 'cimaš'));
   });
+
+  test('«cimaš», вернувшаяся из аккаунта, сливается с «cimati»', () async {
+    TestWidgetsFlutterBinding.ensureInitialized();
+    SharedPreferences.setMockInitialValues({});
+    SavedWord old() => SavedWord(key: 'cimaš', tr: 'паришься', ctx: '', t: 0, video: 'Qy6FQOPZdTU', lemma: 'cimaš', form: '');
+    final s = AppStore()..words = [old()];
+    await s.fillLemmas();
+    s.words = [old(), ...s.words];
+    await s.fillLemmas();
+    expect(s.words.map((w) => w.key), ['cimati']);
+  });
 }
