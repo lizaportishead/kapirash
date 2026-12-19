@@ -516,14 +516,16 @@ class _SaveWord extends StatelessWidget {
     } catch (_) {
       // Без субтитров и словарика слово всё равно сохраняется — с переводом из задания.
     }
+    await SavedWord.loadGlossary();
     store.add(
-      SavedWord(
-        key: key,
+      SavedWord.fromHeard(
+        key,
         tr: (dict[key] as List?)?[0] as String? ?? q.options[q.answer],
         ctx: sentence,
         t: t,
         video: video,
-      )..setLemmaFrom(dict),
+        dict: dict,
+      ),
     );
   }
 

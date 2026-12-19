@@ -186,7 +186,7 @@ class _FlipCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final head = w.lemma ?? w.key;
-    final isForm = head != w.key;
+    final isForm = w.isForm;
     final tr = isForm && w.lemmaTr.isNotEmpty ? w.lemmaTr : w.tr;
     final word = Text(
       store.stressed(head),
@@ -212,7 +212,7 @@ class _FlipCard extends StatelessWidget {
         if (isForm) ...[
           SizedBox(height: 4),
           Text(
-            store.stressed(w.key),
+            store.stressed(w.heard),
             textAlign: TextAlign.center,
             style: TextStyle(fontSize: 15, fontStyle: FontStyle.italic, color: cMuted),
           ),

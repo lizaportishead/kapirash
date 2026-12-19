@@ -321,6 +321,14 @@ class _WordCardState extends State<WordCard> {
   final sheetKey = GlobalKey();
 
   @override
+  void initState() {
+    super.initState();
+    SavedWord.loadGlossary().then((_) {
+      if (mounted) setState(() {});
+    });
+  }
+
+  @override
   Widget build(BuildContext context) {
     final cue = widget.cue, dict = widget.dict, flyTo = widget.flyTo;
     final parts = [
@@ -344,6 +352,12 @@ class _WordCardState extends State<WordCard> {
     final sentenceTr = isPhrase ? ctxTr!.then((c) async => c?.sentence ?? await _translatePhrase(cue.text)) : null;
     final tr = isPhrase ? wordsTr : (entry == null ? '' : entry[0] as String);
     final note = entry == null ? '' : entry[1] as String;
+    // Форма слова: в заголовке показываем начальную, а то, что прозвучало в ролике, — припиской.
+    final lemma = entry == null ? key : SavedWord.lemmaOf(key, note);
+    final isForm = lemma != key;
+    final lemmaTr = isForm ? SavedWord.lemmaTrOf(lemma, note, dict) : '';
+    final form = isForm ? SavedWord.describeForm(note, key: key) : '';
+    final head = isForm ? (store.cyr ? toCyr(lemma) : lemma) : (store.cyr ? cyr : lat);
     final overlay = Overlay.of(context, rootOverlay: true);
     return RepaintBoundary(
       key: sheetKey,
@@ -367,7 +381,7 @@ class _WordCardState extends State<WordCard> {
                   Padding(
                     padding: EdgeInsets.only(right: widget.compact ? 36 : 0),
                     child: Text(
-                      store.cyr ? cyr : lat,
+                      head,
                       style: TextStyle(
                         fontSize: isPhrase ? 26 : 32,
                         fontWeight: FontWeight.w800,
@@ -414,6 +428,39 @@ class _WordCardState extends State<WordCard> {
                   ]
                   else if (entry == null)
                     Text(ui('Этого слова нет в словарике ролика.'), style: TextStyle(fontSize: 14, color: cMuted))
+                  else if (isForm) ...[
+                    if (lemmaTr.isNotEmpty) ...[
+                      Text(
+                        lemmaTr,
+                        style: TextStyle(fontSize: 22, fontWeight: FontWeight.w800, height: 1.25, color: cAccentText),
+                      ),
+                      SizedBox(height: 12),
+                    ],
+                    Container(
+                      padding: EdgeInsets.fromLTRB(14, 10, 14, 10),
+                      decoration: BoxDecoration(color: cBg, borderRadius: BorderRadius.circular(12)),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text.rich(
+                            TextSpan(
+                              children: [
+                                TextSpan(text: '${ui(widget.place == null ? 'В ролике' : 'В тексте')}: '),
+                                TextSpan(
+                                  text: store.cyr ? cyr : lat,
+                                  style: TextStyle(fontWeight: FontWeight.w800),
+                                ),
+                                if (tr.isNotEmpty) TextSpan(text: ' — $tr'),
+                              ],
+                            ),
+                            style: TextStyle(fontSize: 14, height: 1.45, color: cText),
+                          ),
+                          if (form != 'Форма')
+                            Text(formUi(form), style: TextStyle(fontSize: 13, height: 1.45, color: cMuted)),
+                        ],
+                      ),
+                    ),
+                  ]
                   else ...[
                     Text(
                       tr,
@@ -432,7 +479,7 @@ class _WordCardState extends State<WordCard> {
                         LinkButton(
                           icon: Image.asset('assets/glosbe.png', width: 18, height: 18),
                           label: ui('Смотреть в Glosbe'),
-                          url: Uri.https('glosbe.com', '/sr/${store.lang == 'en' ? 'en' : 'ru'}/$cyr'),
+                          url: Uri.https('glosbe.com', '/sr/${store.lang == 'en' ? 'en' : 'ru'}/${isPhrase ? cyr : toCyr(lemma)}'),
                         ),
                         LinkButton(
                           icon: Text(
@@ -448,7 +495,7 @@ class _WordCardState extends State<WordCard> {
                           label: ui('Смотреть в Wiktionary'),
                           url: Uri.https(
                             'en.wiktionary.org',
-                            '/wiki/${SavedWord.lemmaOf(key, note)}',
+                            '/wiki/$lemma',
                           ).replace(fragment: 'Serbo-Croatian'),
                         ),
                       ],
@@ -484,14 +531,16 @@ class _WordCardState extends State<WordCard> {
                         from = box.localToGlobal(Offset.zero) & box.size;
                         img = await box.toImage(pixelRatio: 1);
                       }
+                      await SavedWord.loadGlossary();
                       store.add(
-                        SavedWord(
-                          key: key,
+                        SavedWord.fromHeard(
+                          key,
                           tr: (isPhrase ? await phraseTr : null) ?? tr,
                           ctx: cue.text,
                           t: cue.start,
                           video: widget.videoId,
-                        )..setLemmaFrom(dict),
+                          dict: dict,
+                        ),
                       );
                       if (mounted) widget.onClose();
                       final tb = flyTo?.currentContext?.findRenderObject();

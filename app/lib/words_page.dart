@@ -97,7 +97,7 @@ class _WordsPageState extends State<WordsPage> {
         final q = _norm(_search.text.trim());
         final list = q.isEmpty
             ? all
-            : all.where((w) => _norm('${w.key} ${w.lemma ?? ''} ${w.tr} ${w.lemmaTr} ${w.ctx}').contains(q)).toList();
+            : all.where((w) => _norm('${w.key} ${w.heard} ${w.lemma ?? ''} ${w.tr} ${w.lemmaTr} ${w.ctx}').contains(q)).toList();
         // Слова группируются по ролику (группы — по самому свежему слову); заголовок — строка, слово — SavedWord.
         final groups = <String, List<SavedWord>>{};
         for (final w in list) {
@@ -442,14 +442,11 @@ class _WordCard extends StatelessWidget {
                             ),
                           ),
                         ),
-                      if (w.lemma != null && w.lemma != w.key)
+                      if (w.isForm)
                         Padding(
                           padding: EdgeInsets.only(top: 2),
                           child: Text(
-                            ui('{0} от {1}', [
-                              formUi(w.form == null || w.form!.isEmpty ? 'Форма' : w.form!),
-                              store.conv(w.lemma!),
-                            ]),
+                            _heardLine(w),
                             maxLines: 2,
                             overflow: TextOverflow.ellipsis,
                             style: TextStyle(fontSize: 12, height: 1.35, color: cMuted),
@@ -592,14 +589,13 @@ class _WordSheet extends StatelessWidget {
                 style: TextStyle(fontSize: 22, fontWeight: FontWeight.w800, height: 1.25, color: cAccentText),
               ),
             ],
-            if (w.lemma != null && w.lemma != w.key) ...[
+            if (w.isForm) ...[
               SizedBox(height: 10),
               Text(
-                ui('{0} от {1}', [
-                      formUi(w.form == null || w.form!.isEmpty ? 'Форма' : w.form!),
-                      store.conv(w.lemma!),
-                    ]) +
-                    (w.lemmaTr.isEmpty ? '' : ' — ${w.lemmaTr}'),
+                // У старых записей в заголовке сама форма: там по-прежнему называем начальную.
+                w.seen != null
+                    ? _heardLine(w)
+                    : ui('{0} от {1}', [_formName(w), store.conv(w.lemma!)]) + (w.lemmaTr.isEmpty ? '' : ' — ${w.lemmaTr}'),
                 style: TextStyle(fontSize: 14, height: 1.45, color: cMuted),
               ),
             ],
@@ -616,7 +612,7 @@ class _WordSheet extends StatelessWidget {
                   child: Text.rich(
                     TextSpan(
                       children: [
-                        ..._WordsPageState._ctxSpans(store.conv(w.ctx), {w.key, if (w.form != null) w.form!}),
+                        ..._WordsPageState._ctxSpans(store.conv(w.ctx), {w.key, w.heard, ...w.forms}),
                         if (onOpen != null) ...[
                           TextSpan(text: ' '),
                           WidgetSpan(
@@ -690,3 +686,10 @@ class _WordSheet extends StatelessWidget {
     );
   }
 }
+
+String _formName(SavedWord w) => formUi(w.form == null || w.form!.isEmpty ? 'Форма' : w.form!);
+
+/// Подпись под начальной формой: что прозвучало. У старых записей — чья это форма.
+String _heardLine(SavedWord w) => w.seen != null
+    ? '${store.conv(w.heard)} — ${_formName(w)}'
+    : ui('{0} от {1}', [_formName(w), store.conv(w.lemma!)]);

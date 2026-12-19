@@ -25,6 +25,8 @@ class SavedWord {
     this.lemma,
     this.lemmaTr = '',
     this.form,
+    this.seen,
+    this.forms = const [],
     this.learned = false,
     this.starred = false,
   });
@@ -44,6 +46,53 @@ class SavedWord {
   /// Чем слово является по отношению к начальной форме: «Винительный падеж», «3 лицо мн. числа». '' — ничем / неизвестно.
   String? form;
 
+  /// Форма, на которой нажали, если в [key] лежит начальная («gomila», а в ролике — «gomilu»).
+  final String? seen;
+
+  /// Все формы этого слова из словарика ролика: они тоже считаются сохранёнными.
+  final List<String> forms;
+
+  /// Слово так, как оно прозвучало. У записей, сохранённых по форме, это сам [key].
+  String get heard => seen ?? key;
+
+  /// Прозвучала не начальная форма.
+  bool get isForm => heard != (lemma ?? key);
+
+  bool matches(String x) => key == x || lemma == x || forms.contains(x);
+
+  /// Запись словарика для начальной формы слова [heard]; [tr] — перевод самой формы.
+  static SavedWord fromHeard(
+    String heard, {
+    required String tr,
+    required String ctx,
+    required double t,
+    required String video,
+    required Map<String, dynamic> dict,
+  }) {
+    final entry = dict[heard] as List?;
+    final note = entry != null && entry.length > 1 ? entry[1] as String : '';
+    final lemma = lemmaOf(heard, note);
+    final isForm = lemma != heard;
+    final lemmaTr = isForm ? lemmaTrOf(lemma, note, dict) : tr;
+    return SavedWord(
+      key: lemma,
+      // Перевода начальной формы нет нигде: оставляем перевод того, что прозвучало.
+      tr: lemmaTr.isEmpty ? tr : lemmaTr,
+      ctx: ctx,
+      t: t,
+      video: video,
+      lemma: lemma,
+      lemmaTr: lemmaTr,
+      form: isForm ? describeForm(note, key: heard) : '',
+      seen: isForm ? heard : null,
+      forms: [
+        for (final e in dict.entries)
+          if (e.key != lemma && e.value is List && (e.value as List).length > 1 && lemmaOf(e.key, e.value[1] as String) == lemma) e.key,
+        if (isForm && entry == null) heard,
+      ],
+    );
+  }
+
   Map<String, dynamic> toJson() => {
     'key': key,
     'tr': tr,
@@ -53,6 +102,8 @@ class SavedWord {
     if (lemma != null) 'lemma': lemma,
     if (lemmaTr.isNotEmpty) 'lemmaTr': lemmaTr,
     if (form != null) 'form': form,
+    if (seen != null) 'seen': seen,
+    if (forms.isNotEmpty) 'forms': forms,
     if (learned) 'learned': true,
     if (starred) 'starred': true,
   };
@@ -65,6 +116,8 @@ class SavedWord {
     lemma: j['lemma'],
     lemmaTr: j['lemmaTr'] ?? '',
     form: j['form'],
+    seen: j['seen'],
+    forms: ((j['forms'] as List?) ?? const []).cast<String>(),
     learned: j['learned'] == true,
     starred: j['starred'] == true,
   );
@@ -85,9 +138,33 @@ class SavedWord {
     final note = entry != null && entry.length > 1 ? entry[1] as String : '';
     lemma = lemmaOf(key, note);
     final own = lemma == key ? tr : '';
-    final other = dict[lemma] as List?;
-    lemmaTr = other != null ? other[0] as String : own;
-    form = lemma == key ? '' : describeForm(note);
+    final other = lemmaTrOf(lemma!, note, dict);
+    lemmaTr = other.isEmpty ? own : other;
+    form = lemma == key ? '' : describeForm(note, key: key);
+  }
+
+  /// Переводы начальных форм, собранные из всех словариков (tools/build_lemmas.py): нужны, когда
+  /// в словарике этого ролика есть только форма («gomilu»), а самой «gomila» нет.
+  static final glossary = <String, Map<String, String>>{};
+
+  static Future<void> loadGlossary() async {
+    final lang = store.lang == 'en' ? 'en' : 'ru';
+    if (glossary.containsKey(lang)) return;
+    try {
+      final raw = await rootBundle.loadString(lang == 'en' ? 'assets/lemmas.en.json' : 'assets/lemmas.json');
+      glossary[lang] = (jsonDecode(raw) as Map<String, dynamic>).cast<String, String>();
+    } catch (_) {}
+  }
+
+  /// Перевод начальной формы: из словарика ролика, из самой заметки («raspad — распад; …»)
+  /// или из общего списка; '' — неизвестен.
+  static String lemmaTrOf(String lemma, String note, Map<String, dynamic> dict) {
+    final own = dict[lemma] as List?;
+    if (own != null) return own[0] as String;
+    final inline = RegExp(r'^[^;—–,:(]+[—–]\s*([^;(]+)').firstMatch(note)?.group(1)?.trim();
+    // После тире бывает не перевод, а пояснение («biti, 3 л.: sela su — сёла — это…»): берём только «lemma — перевод».
+    if (inline != null && inline.isNotEmpty) return inline;
+    return glossary[store.lang == 'en' ? 'en' : 'ru']?[lemma] ?? '';
   }
 
   static const _cases = {
@@ -98,7 +175,15 @@ class SavedWord {
     'твор': 'творительный',
     'тв': 'творительный',
     'предл': 'предложный',
+    'мест': 'предложный',
+    'местн': 'предложный',
     'зват': 'звательный',
+  };
+
+  static const _bePresent = {
+    'sam', 'si', 'je', 'smo', 'ste', 'su',
+    'jesam', 'jesi', 'jeste', 'jest', 'jesmo', 'jesu',
+    'nisam', 'nisi', 'nije', 'nismo', 'niste', 'nisu',
   };
 
   static const _enPos = {
@@ -160,13 +245,17 @@ class SavedWord {
 
   /// Разбирает заметку словарика («pas; вин. падеж», «biti, 3 л. мн. ч.») в короткое описание формы.
   /// Результат всегда русский: на язык интерфейса его переводит [formUi].
-  static String describeForm(String note) {
+  static String describeForm(String note, {String key = ''}) {
     var n = _enNoteToRu(note.toLowerCase());
     n = n.replaceAll(RegExp(r'\([^)]*\)|[«"][^»"]*[»"]'), ' ');
     final colon = n.indexOf(':');
     if (colon > 0) n = n.substring(0, colon);
     final parts = <String>[];
-    final cm = RegExp(r'((?:(?:им|род|дат|вин|твор|тв|предл|зват)\.?\s*/?\s*)+)\s*падеж', unicode: true).firstMatch(n);
+    // Падеж пишут по-разному: «вин. падеж», «мест. п.», «род. мн. ч.».
+    final cm = RegExp(
+      r'(?<![а-я])((?:(?:им|род|дат|вин|твор|тв|предл|местн|мест|зват)(?![а-я])\.?\s*/?\s*)+)\s*(?:падеж|п\.|(?=(?:мн|ед)\.\s*ч))',
+      unicode: true,
+    ).firstMatch(n);
     final person = RegExp(r'([123])\s*л\.').firstMatch(n);
     final plural = RegExp(r'мн\.\s*ч\.').hasMatch(n);
     final singular = RegExp(r'ед\.\s*ч\.').hasMatch(n);
@@ -204,6 +293,17 @@ class SavedWord {
     }
     final g = RegExp(r'(?<![а-я])([мжс]|ср)\.\s*р\.', unicode: true).firstMatch(n);
     if (g != null) parts.add({'м': 'муж. род', 'ж': 'жен. род', 'с': 'ср. род', 'ср': 'ср. род'}[g.group(1)]!);
+    // Число в заметках пишут только множественное, а настоящее время не пишут вовсе: дополняем.
+    final pastGender = n.contains('прош. вр') && RegExp(r'[мжс]\.\s*р\.|ср\.\s*р\.').hasMatch(n);
+    if ((cm != null || pastGender) && person == null && !plural && !singular) {
+      // Число стоит перед родом: «Прошедшее время, ед. число, жен. род».
+      final at = parts.indexWhere((p) => p.endsWith(' род'));
+      parts.insert(at < 0 ? parts.length : at, 'ед. число');
+    }
+    // У biti личные формы бывают и будущими (budem), и аористом (bih): время дописываем только настоящему.
+    final otherTense = RegExp(r'аорист|имперфект|прош|буд|повел|сослагат|условн').hasMatch(n);
+    final beFuture = n.startsWith('biti') && !_bePresent.contains(key);
+    if (person != null && !otherTense && !beFuture) parts.add('настоящее время');
     if (parts.isEmpty) return 'Форма';
     final s = parts.join(', ');
     return s[0].toUpperCase() + s.substring(1);
@@ -384,7 +484,7 @@ class AppStore extends ChangeNotifier {
     if (st == null) return conv(s);
     return conv(lat[0] != lat[0].toLowerCase() ? st[0].toUpperCase() + st.substring(1) : st);
   }
-  bool isSaved(String key) => words.any((x) => x.key == key);
+  bool isSaved(String key) => words.any((x) => x.matches(key));
 
   void add(SavedWord w) {
     if (isSaved(w.key)) return;
@@ -407,8 +507,10 @@ class AppStore extends ChangeNotifier {
     _saveWords();
   }
 
+  /// Убирает запись с таким ключом, а если такой нет — ту, куда это слово входит формой.
   void remove(String key) {
-    words.removeWhere((x) => x.key == key);
+    final exact = words.any((x) => x.key == key);
+    words.removeWhere((x) => exact ? x.key == key : x.matches(key));
     _saveWords();
   }
 
