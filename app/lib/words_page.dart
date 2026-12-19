@@ -584,103 +584,109 @@ class _WordSheet extends StatelessWidget {
               ],
             ),
             if (w.tr.isNotEmpty) ...[
-              SizedBox(height: 14),
+              SizedBox(height: 4),
               Text(
                 w.tr,
                 style: TextStyle(fontSize: 22, fontWeight: FontWeight.w800, height: 1.25, color: cAccentText),
               ),
             ],
-            if (w.isForm) ...[
-              SizedBox(height: 10),
-              Text(
-                // У старых записей в заголовке сама форма: там по-прежнему называем начальную.
-                w.seen != null
-                    ? _heardLine(w)
-                    : ui('{0} от {1}', [_formName(w), store.conv(w.lemma!)]) + (w.lemmaTr.isEmpty ? '' : ' — ${w.lemmaTr}'),
-                style: TextStyle(fontSize: 14, height: 1.45, color: cMuted),
-              ),
-            ],
-            VerbFormsSection(lemma: w.lemma ?? w.key, links: links),
-            if (!w.key.contains(' ')) SynonymsSection(word: w.lemma ?? w.key, sentence: w.ctx),
-            SizedBox(height: 22),
+            SizedBox(height: 18),
             Material(
               color: cBg,
               borderRadius: BorderRadius.circular(14),
+              clipBehavior: Clip.antiAlias,
               child: InkWell(
-                borderRadius: BorderRadius.circular(14),
                 onTap: onOpen,
                 child: Padding(
                   padding: EdgeInsets.all(16),
-                  child: Text.rich(
-                    TextSpan(
-                      children: [
-                        ..._WordsPageState._ctxSpans(store.conv(w.ctx), {w.key, w.heard, ...w.forms}),
-                        if (onOpen != null) ...[
-                          TextSpan(text: ' '),
-                          WidgetSpan(
-                            alignment: PlaceholderAlignment.middle,
-                            child: Icon(Icons.arrow_forward_rounded, size: 16, color: cViolet),
-                          ),
-                        ],
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      Text.rich(
+                        TextSpan(children: _WordsPageState._ctxSpans(store.conv(w.ctx), {w.key, w.heard, ...w.forms})),
+                        style: TextStyle(fontSize: 14, height: 1.45, color: cMuted),
+                      ),
+                      if (w.isForm) ...[
+                        SizedBox(height: 6),
+                        Text(
+                          // У старых записей в заголовке сама форма: там по-прежнему называем начальную.
+                          w.seen != null
+                              ? _heardLine(w)
+                              : ui('{0} от {1}', [_formName(w), store.conv(w.lemma!)]) +
+                                    (w.lemmaTr.isEmpty ? '' : ' — ${w.lemmaTr}'),
+                          style: TextStyle(fontSize: 12, height: 1.35, color: cMuted),
+                        ),
                       ],
-                    ),
-                    style: TextStyle(fontSize: 14, height: 1.45, color: cMuted),
+                      if (story != null || video != null) ...[
+                        SizedBox(height: 12),
+                        Divider(height: 1, color: cFaint.withValues(alpha: 0.25)),
+                        SizedBox(height: 10),
+                        Row(
+                          children: [
+                            Icon(
+                              story != null
+                                  ? Icons.menu_book_rounded
+                                  : video!.podcast
+                                  ? Icons.mic_rounded
+                                  : Icons.play_circle_outline_rounded,
+                              size: 16,
+                              color: cFaint,
+                            ),
+                            SizedBox(width: 6),
+                            Expanded(
+                              child: Text(
+                                story != null
+                                    ? ui('{0} · стр. {1}', [story.title, w.t.toInt()])
+                                    : (video?.title ?? ''),
+                                style: TextStyle(fontSize: 12, fontWeight: FontWeight.w700, color: cFaint),
+                              ),
+                            ),
+                            if (onOpen != null) Icon(Icons.arrow_forward_rounded, size: 16, color: cViolet),
+                          ],
+                        ),
+                      ],
+                    ],
                   ),
                 ),
               ),
             ),
-            if (story != null || video != null) ...[
-              SizedBox(height: 16),
-              Row(
-                children: [
-                  Icon(
-                    story != null
-                        ? Icons.menu_book_rounded
-                        : video!.podcast
-                        ? Icons.mic_rounded
-                        : Icons.play_circle_outline_rounded,
-                    size: 16,
-                    color: cFaint,
-                  ),
-                  SizedBox(width: 6),
-                  Expanded(
-                    child: Text(
-                      story != null ? ui('{0} · стр. {1}', [story.title, w.t.toInt()]) : (video?.title ?? ''),
-                      style: TextStyle(fontSize: 12, fontWeight: FontWeight.w700, color: cFaint),
+            SizedBox(height: 8),
+            VerbFormsSection(lemma: w.lemma ?? w.key),
+            if (!w.key.contains(' ')) SynonymsSection(word: w.lemma ?? w.key, sentence: w.ctx, row: true),
+            SizedBox(height: 16),
+            Divider(height: 1, color: cFaint.withValues(alpha: 0.25)),
+            SizedBox(height: 10),
+            Wrap(
+              alignment: WrapAlignment.spaceBetween,
+              crossAxisAlignment: WrapCrossAlignment.center,
+              spacing: 8,
+              children: [
+                Wrap(spacing: 8, children: links),
+                Wrap(
+                  children: [
+                    if (w.learned)
+                      TextButton.icon(
+                        icon: Icon(Icons.undo_rounded, size: 18, color: cMuted),
+                        label: Text(ui('Вернуть в изучение'), style: TextStyle(color: cMuted)),
+                        onPressed: () {
+                          store.setLearned(w.key, false);
+                          Navigator.of(context).pop();
+                        },
+                      ),
+                    TextButton.icon(
+                      icon: Icon(Icons.delete_outline_rounded, size: 18, color: Color(0xFFD32F2F)),
+                      label: Text(
+                        ui('Удалить слово'),
+                        style: TextStyle(color: Color(0xFFD32F2F), fontWeight: FontWeight.w700),
+                      ),
+                      onPressed: () {
+                        store.remove(w.key);
+                        Navigator.of(context).pop();
+                      },
                     ),
-                  ),
-                ],
-              ),
-            ],
-            SizedBox(height: 28),
-            if (w.learned) ...[
-              TextButton.icon(
-                style: TextButton.styleFrom(padding: EdgeInsets.symmetric(vertical: 14)),
-                icon: Icon(Icons.undo_rounded, size: 18, color: cMuted),
-                label: Text(ui('Вернуть в изучение'), style: TextStyle(color: cMuted)),
-                onPressed: () {
-                  store.setLearned(w.key, false);
-                  Navigator.of(context).pop();
-                },
-              ),
-              SizedBox(height: 8),
-            ],
-            TextButton.icon(
-              style: TextButton.styleFrom(
-                backgroundColor: Color(0xFFFDE8E8),
-                minimumSize: Size.fromHeight(52),
-                padding: EdgeInsets.symmetric(horizontal: 16),
-                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
-              ),
-              icon: Icon(Icons.delete_outline_rounded, size: 18, color: Color(0xFFD32F2F)),
-              label: Text(
-                ui('Удалить слово'),
-                style: TextStyle(color: Color(0xFFD32F2F), fontWeight: FontWeight.w700),
-              ),
-              onPressed: () {
-                store.remove(w.key);
-                Navigator.of(context).pop();
-              },
+                  ],
+                ),
+              ],
             ),
           ],
         ),

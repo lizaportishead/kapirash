@@ -8,6 +8,7 @@ import 'store.dart';
 import 'subs.dart';
 import 'supabase_config.dart';
 import 'theme.dart';
+import 'verb_forms.dart';
 
 typedef Synonym = ({String word, String tr});
 
@@ -42,7 +43,10 @@ Future<List<Synonym>?> loadSynonyms(String word, String sentence) {
 
 /// Кнопка «Показать синонимы»: ищем только по нажатию.
 class SynonymsSection extends StatefulWidget {
-  const SynonymsSection({super.key, required this.word, required this.sentence});
+  const SynonymsSection({super.key, required this.word, required this.sentence, this.row = false});
+
+  /// Строкой на всю ширину (карточка слова), а не текстовой кнопкой.
+  final bool row;
   final String word, sentence;
 
   @override
@@ -80,7 +84,9 @@ class _SynonymsSectionState extends State<SynonymsSection> {
 
   @override
   Widget build(BuildContext context) {
-    if (_found == null) return _button('Показать синонимы');
+    if (_found == null) {
+      return widget.row ? ExpandRow(label: ui('Показать синонимы'), onTap: _search) : _button('Показать синонимы');
+    }
     return FutureBuilder<List<Synonym>?>(
       future: _found,
       builder: (_, snap) {

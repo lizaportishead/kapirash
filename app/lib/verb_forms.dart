@@ -132,12 +132,38 @@ class VerbForms {
   }
 }
 
-/// Строка ссылок под переводом и формы глагола под ней. Формы скрыты, пока не нажата кнопка рядом со ссылками;
-/// кнопки нет у не-глаголов и при ошибке сети.
+/// Строка-раскрывашка в карточке слова: подпись слева, стрелка справа.
+class ExpandRow extends StatelessWidget {
+  const ExpandRow({super.key, required this.label, required this.onTap, this.open = false});
+  final String label;
+  final VoidCallback onTap;
+  final bool open;
+
+  @override
+  Widget build(BuildContext context) => InkWell(
+    borderRadius: BorderRadius.circular(8),
+    onTap: onTap,
+    child: Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 12),
+      child: Row(
+        children: [
+          Expanded(
+            child: Text(
+              label,
+              style: TextStyle(fontSize: 13, fontWeight: FontWeight.w600, color: cViolet),
+            ),
+          ),
+          Icon(open ? Icons.expand_less_rounded : Icons.expand_more_rounded, size: 18, color: cViolet),
+        ],
+      ),
+    ),
+  );
+}
+
+/// Формы глагола в карточке слова. Скрыты, пока не нажата строка; строки нет у не-глаголов и при ошибке сети.
 class VerbFormsSection extends StatefulWidget {
-  const VerbFormsSection({super.key, required this.lemma, required this.links});
+  const VerbFormsSection({super.key, required this.lemma});
   final String lemma;
-  final List<Widget> links;
 
   @override
   State<VerbFormsSection> createState() => _VerbFormsSectionState();
@@ -154,39 +180,17 @@ class _VerbFormsSectionState extends State<VerbFormsSection> {
     future: _forms,
     builder: (_, snap) {
       final v = snap.data?['app.ms'] == null ? null : snap.data;
-      if (v == null && widget.links.isEmpty) return const SizedBox.shrink();
-      return Padding(
-        padding: const EdgeInsets.only(top: 18),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            Wrap(
-              spacing: 8,
-              children: [
-                ...widget.links,
-                if (v != null)
-                  TextButton.icon(
-                    style: TextButton.styleFrom(
-                      padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 8),
-                      minimumSize: Size.zero,
-                      tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-                    ),
-                    icon: Icon(_open ? Icons.expand_less_rounded : Icons.expand_more_rounded, size: 18, color: cViolet),
-                    label: Text(
-                      ui('Формы глагола'),
-                      style: TextStyle(fontSize: 13, fontWeight: FontWeight.w600, color: cViolet),
-                    ),
-                    onPressed: () => setState(() => _open = !_open),
-                  ),
-              ],
-            ),
-            AnimatedSize(
-              duration: const Duration(milliseconds: 180),
-              alignment: Alignment.topCenter,
-              child: _open && v != null ? _VerbCard(v) : const SizedBox(width: double.infinity),
-            ),
-          ],
-        ),
+      if (v == null) return const SizedBox.shrink();
+      return Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          ExpandRow(label: ui('Формы глагола'), open: _open, onTap: () => setState(() => _open = !_open)),
+          AnimatedSize(
+            duration: const Duration(milliseconds: 180),
+            alignment: Alignment.topCenter,
+            child: _open ? _VerbCard(v) : const SizedBox(width: double.infinity),
+          ),
+        ],
       );
     },
   );
