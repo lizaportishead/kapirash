@@ -516,13 +516,11 @@ class _WordSheet extends StatelessWidget {
         ? () => open(() => _openSource(context, w.video, t: w.t))
         : null;
     final links = w.key.contains(' ')
-        ? null
-        : Wrap(
-            spacing: 8,
-            children: [
+        ? <Widget>[]
+        : <Widget>[
               LinkButton(
                 icon: Image.asset('assets/glosbe.png', width: 18, height: 18),
-                label: ui('Смотреть в Glosbe'),
+                label: 'Glosbe',
                 url: Uri.https('glosbe.com', '/sr/${store.lang == 'en' ? 'en' : 'ru'}/${toCyr(toLat(w.key))}'),
               ),
               LinkButton(
@@ -536,14 +534,13 @@ class _WordSheet extends StatelessWidget {
                     color: cMuted,
                   ),
                 ),
-                label: ui('Смотреть в Wiktionary'),
+                label: 'Wiktionary',
                 url: Uri.https(
                   'en.wiktionary.org',
                   '/wiki/${toLat(w.lemma ?? w.key)}',
                 ).replace(fragment: 'Serbo-Croatian'),
               ),
-            ],
-          );
+          ];
     return SafeArea(
       child: SingleChildScrollView(
         padding: EdgeInsets.fromLTRB(28, 24, 28, 28),
@@ -606,8 +603,7 @@ class _WordSheet extends StatelessWidget {
                 style: TextStyle(fontSize: 14, height: 1.45, color: cMuted),
               ),
             ],
-            VerbFormsBlock(lemma: w.lemma ?? w.key),
-            if (links != null) ...[SizedBox(height: 18), links],
+            VerbFormsSection(lemma: w.lemma ?? w.key, links: links),
             SizedBox(height: 22),
             Material(
               color: cBg,

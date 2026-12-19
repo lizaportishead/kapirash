@@ -116,14 +116,7 @@ class VerbForms {
     return seen.take(3).join(' / ');
   }
 
-  static const _marks = {
-    'àáȁȃāâ': 'a',
-    'èéȅȇēê': 'e',
-    'ìíȉȋīî': 'i',
-    'òóȍȏōô': 'o',
-    'ùúȕȗūû': 'u',
-    'ȑȓŕ': 'r',
-  };
+  static const _marks = {'àáȁȃāâ': 'a', 'èéȅȇēê': 'e', 'ìíȉȋīî': 'i', 'òóȍȏōô': 'o', 'ùúȕȗūû': 'u', 'ȑȓŕ': 'r'};
 
   static String _plain(String s) {
     s = s.replaceAll(RegExp('[̀-ͯ]'), '');
@@ -139,26 +132,64 @@ class VerbForms {
   }
 }
 
-/// Блок «Формы глагола» в карточке слова. Для не-глаголов и при ошибке сети ничего не показывает.
-class VerbFormsBlock extends StatelessWidget {
-  const VerbFormsBlock({super.key, required this.lemma});
+/// Строка ссылок под переводом и формы глагола под ней. Формы скрыты, пока не нажата кнопка рядом со ссылками;
+/// кнопки нет у не-глаголов и при ошибке сети.
+class VerbFormsSection extends StatefulWidget {
+  const VerbFormsSection({super.key, required this.lemma, required this.links});
   final String lemma;
+  final List<Widget> links;
 
   @override
-  Widget build(BuildContext context) {
-    if (!VerbForms.looksLikeInfinitive(lemma)) return const SizedBox.shrink();
-    return FutureBuilder<VerbForms?>(
-      future: VerbForms.load(lemma),
-      builder: (_, snap) {
-        final v = snap.data;
-        return AnimatedSize(
-          duration: const Duration(milliseconds: 180),
-          alignment: Alignment.topCenter,
-          child: v == null ? const SizedBox(width: double.infinity) : _VerbCard(v),
-        );
-      },
-    );
-  }
+  State<VerbFormsSection> createState() => _VerbFormsSectionState();
+}
+
+class _VerbFormsSectionState extends State<VerbFormsSection> {
+  late final Future<VerbForms?>? _forms = VerbForms.looksLikeInfinitive(widget.lemma)
+      ? VerbForms.load(widget.lemma)
+      : null;
+  bool _open = false;
+
+  @override
+  Widget build(BuildContext context) => FutureBuilder<VerbForms?>(
+    future: _forms,
+    builder: (_, snap) {
+      final v = snap.data?['app.ms'] == null ? null : snap.data;
+      if (v == null && widget.links.isEmpty) return const SizedBox.shrink();
+      return Padding(
+        padding: const EdgeInsets.only(top: 18),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Wrap(
+              spacing: 8,
+              children: [
+                ...widget.links,
+                if (v != null)
+                  TextButton.icon(
+                    style: TextButton.styleFrom(
+                      padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 8),
+                      minimumSize: Size.zero,
+                      tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                    ),
+                    icon: Icon(_open ? Icons.expand_less_rounded : Icons.expand_more_rounded, size: 18, color: cViolet),
+                    label: Text(
+                      ui('Формы глагола'),
+                      style: TextStyle(fontSize: 13, fontWeight: FontWeight.w600, color: cViolet),
+                    ),
+                    onPressed: () => setState(() => _open = !_open),
+                  ),
+              ],
+            ),
+            AnimatedSize(
+              duration: const Duration(milliseconds: 180),
+              alignment: Alignment.topCenter,
+              child: _open && v != null ? _VerbCard(v) : const SizedBox(width: double.infinity),
+            ),
+          ],
+        ),
+      );
+    },
+  );
 }
 
 String _show(String? s) {
@@ -166,26 +197,24 @@ String _show(String? s) {
   return s.split(' / ').map((x) => store.stressed(x)).join(' / ');
 }
 
-class _VerbCard extends StatefulWidget {
+class _VerbCard extends StatelessWidget {
   const _VerbCard(this.v);
   final VerbForms v;
 
-  @override
-  State<_VerbCard> createState() => _VerbCardState();
-}
-
-class _VerbCardState extends State<_VerbCard> {
-  bool _open = false;
-
   Widget _cell(String label, String? form) => Expanded(
-    child: Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
+    child: Row(
+      crossAxisAlignment: CrossAxisAlignment.baseline,
+      textBaseline: TextBaseline.alphabetic,
       children: [
-        Text(label, style: TextStyle(fontSize: 12, color: cMuted)),
-        const SizedBox(height: 2),
-        Text(
-          _show(form),
-          style: TextStyle(fontSize: 17, fontWeight: FontWeight.w800, height: 1.2, color: cText),
+        SizedBox(
+          width: 48,
+          child: Text(label, style: TextStyle(fontSize: 12, color: cMuted)),
+        ),
+        Expanded(
+          child: Text(
+            _show(form),
+            style: TextStyle(fontSize: 14, fontWeight: FontWeight.w400, height: 1.2, color: cText),
+          ),
         ),
       ],
     ),
@@ -195,7 +224,7 @@ class _VerbCardState extends State<_VerbCard> {
     children: [
       for (var i = 0; i < items.length; i += 2)
         Padding(
-          padding: const EdgeInsets.only(bottom: 10),
+          padding: const EdgeInsets.only(bottom: 6),
           child: Row(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
@@ -208,14 +237,15 @@ class _VerbCardState extends State<_VerbCard> {
   );
 
   Widget _title(String t) => Padding(
-    padding: const EdgeInsets.only(bottom: 10),
-    child: Text(t, style: TextStyle(fontSize: 12, fontWeight: FontWeight.w700, color: cFaint)),
+    padding: const EdgeInsets.only(bottom: 8),
+    child: Text(
+      t,
+      style: TextStyle(fontSize: 12, fontWeight: FontWeight.w700, color: cFaint),
+    ),
   );
 
   @override
   Widget build(BuildContext context) {
-    final v = widget.v;
-    if (v['app.ms'] == null) return const SizedBox(width: double.infinity);
     final aspect = switch (v.aspect) {
       'impf' => ui('несовершенный вид'),
       'pf' => ui('совершенный вид'),
@@ -224,7 +254,7 @@ class _VerbCardState extends State<_VerbCard> {
     };
     final hasPresent = v['pr.1s'] != null;
     return Padding(
-      padding: const EdgeInsets.only(top: 18),
+      padding: const EdgeInsets.only(top: 10),
       child: Material(
         color: cBg,
         borderRadius: BorderRadius.circular(14),
@@ -240,48 +270,23 @@ class _VerbCardState extends State<_VerbCard> {
                 (ui('ср. р.'), v['app.ns']),
                 (ui('мн. ч.'), v['app.mp']),
               ]),
-              if (hasPresent)
-                AnimatedSize(
-                  duration: const Duration(milliseconds: 180),
-                  alignment: Alignment.topCenter,
-                  child: _open
-                      ? Column(
-                          crossAxisAlignment: CrossAxisAlignment.stretch,
-                          children: [
-                            const SizedBox(height: 4),
-                            _title(ui(v.aspect == 'pf' ? 'Будущее простое' : 'Настоящее время')),
-                            _grid([
-                              ('ja', v['pr.1s']),
-                              ('mi', v['pr.1p']),
-                              ('ti', v['pr.2s']),
-                              ('vi', v['pr.2p']),
-                              ('on / ona / ono', v['pr.3s']),
-                              ('oni', v['pr.3p']),
-                            ]),
-                            if (v['impt.2s'] != null) ...[
-                              _title(ui('Повелительное наклонение')),
-                              _grid([
-                                ('ti', v['impt.2s']),
-                                ('mi', v['impt.1p']),
-                                ('vi', v['impt.2p']),
-                              ]),
-                            ],
-                          ],
-                        )
-                      : const SizedBox(width: double.infinity),
-                ),
-              if (hasPresent)
-                TextButton.icon(
-                  style: TextButton.styleFrom(foregroundColor: cViolet, visualDensity: VisualDensity.compact),
-                  icon: Icon(_open ? Icons.expand_less_rounded : Icons.expand_more_rounded, size: 20),
-                  label: Text(
-                    _open ? ui('Скрыть спряжение') : ui('Показать спряжение'),
-                    style: const TextStyle(fontWeight: FontWeight.w700),
-                  ),
-                  onPressed: () => setState(() => _open = !_open),
-                )
-              else
-                const SizedBox(height: 8),
+              if (hasPresent) ...[
+                const SizedBox(height: 4),
+                _title(ui(v.aspect == 'pf' ? 'Будущее простое' : 'Настоящее время')),
+                _grid([
+                  ('ja', v['pr.1s']),
+                  ('mi', v['pr.1p']),
+                  ('ti', v['pr.2s']),
+                  ('vi', v['pr.2p']),
+                  ('on', v['pr.3s']),
+                  ('oni', v['pr.3p']),
+                ]),
+              ],
+              if (v['impt.2s'] != null) ...[
+                const SizedBox(height: 4),
+                _title(ui('Повелительное наклонение')),
+                _grid([('ti', v['impt.2s']), ('mi', v['impt.1p']), ('vi', v['impt.2p'])]),
+              ],
             ],
           ),
         ),
