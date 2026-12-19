@@ -214,8 +214,6 @@ class HomeShell extends StatefulWidget {
 }
 
 class _HomeShellState extends State<HomeShell> {
-  // Свёрнутое меню при наведении раскрывается поверх страницы.
-  bool _navHover = false;
   final _tabN = ValueNotifier<int>(0);
   final _navKey = GlobalKey<NavigatorState>();
   int get _tab => _tabN.value;
@@ -538,10 +536,7 @@ class _HomeShellState extends State<HomeShell> {
           borderRadius: BorderRadius.circular(16),
           clipBehavior: Clip.antiAlias,
           child: InkWell(
-            onTap: onTap ?? () {
-              if (_navHover) setState(() => _navHover = false);
-              _select(page);
-            },
+            onTap: onTap ?? () => _select(page),
             child: Padding(
               padding: EdgeInsets.symmetric(horizontal: 16, vertical: 14),
               child: collapsed ? Center(child: glyph) : Row(
@@ -584,17 +579,13 @@ class _HomeShellState extends State<HomeShell> {
 
     Widget toggle(bool collapsed) => IconButton(
       tooltip: ui(collapsed ? 'Развернуть меню' : 'Свернуть меню'),
-      icon: CustomPaint(size: Size(22, 22), painter: _SidebarIconPainter(cMuted, pointRight: collapsed)),
-      onPressed: () => setState(() {
-        _navHover = false;
-        store.setNavCollapsed(!stored);
-      }),
+      icon: CustomPaint(size: Size(22, 22), painter: _SidebarIconPainter(Colors.grey, pointRight: collapsed)),
+      onPressed: () => setState(() => store.setNavCollapsed(!stored)),
     );
 
     Widget sidebar(bool collapsed) => Container(
             width: collapsed ? 76 : 260,
             decoration: BoxDecoration(
-              color: Theme.of(context).scaffoldBackgroundColor,
               border: Border(right: BorderSide(color: cLine)),
             ),
             child: SafeArea(
@@ -695,28 +686,10 @@ class _HomeShellState extends State<HomeShell> {
           );
 
     return Scaffold(
-      body: Stack(
+      body: Row(
         children: [
-          Row(
-            children: [
-              stored ? MouseRegion(onEnter: (_) => setState(() => _navHover = true), child: sidebar(true)) : sidebar(false),
-              content,
-            ],
-          ),
-          if (stored && _navHover)
-            Positioned(
-              left: 0,
-              top: 0,
-              bottom: 0,
-              child: MouseRegion(
-                onExit: (_) => setState(() => _navHover = false),
-                child: Material(
-                  elevation: 12,
-                  shadowColor: Colors.black38,
-                  child: sidebar(false),
-                ),
-              ),
-            ),
+          sidebar(stored),
+          content,
         ],
       ),
     );
