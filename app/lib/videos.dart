@@ -153,6 +153,7 @@ void setCatalog(Map<String, dynamic> j) {
 
 const _builtInCreators = <String, Creator>{
   'Ozbiljne teme': Creator('OzbiljneTeme'),
+  'RTS TV serije': Creator('RTSSerije', '96WKGvpYU4M9BWPdUrZG9GGd8cxjChPLkho5uWeOG0hNyaxkmSI-TorLb_alu-vW295Bve-efA'),
   'Balkanska Uvjerenja by Danijela': Creator('danijelaostojic.psiholog'),
   'notAleksa': Creator('noaleksa', '5cXh0bO0fYWZZY7M9A-GYlN_xH7OpQF9tmUMFqxuxsPXtJLKdi7JsRLH78_53Fa2YbPQkH4Btw'),
   'Dario Kesegi': Creator(
@@ -830,6 +831,14 @@ const _builtInVideos = <Video>[
     topic: 'Общество',
     level: 'B2',
     duration: '3:34',
+  ),
+  Video(
+    id: '3QsPAH8JvIg',
+    title: 'Montevideo, Bog te video! | Epizoda 1',
+    channel: 'RTS TV serije',
+    topic: 'Сериалы',
+    level: 'B2',
+    duration: '1:20:09',
   ),
 ];
 
