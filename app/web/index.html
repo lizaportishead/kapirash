@@ -70,21 +70,101 @@
     <span class="sh"><span id="kap-ch">s</span><svg class="caron" id="kap-mark" viewBox="0 0 20 12" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="butt" stroke-linejoin="miter"><path id="kap-mark-p" d="M1.5 1.5l8.5 8.5 8.5-8.5"/></svg></span>
   </div></div>
   <script>
-    window.addEventListener('flutter-first-frame', function () {
-      var el = document.getElementById('kap-loader');
-      if (!el) return;
-      el.classList.add('done');
-      setTimeout(function () { el.remove(); }, 400);
-    });
-    // Если за 20 секунд первого кадра нет (медленная сеть, блокировка), не оставляем вечный лоадер без объяснений.
-    setTimeout(function () {
-      var el = document.getElementById('kap-loader');
-      if (!el || el.classList.contains('done')) return;
-      var p = document.createElement('div');
-      p.style.cssText = 'position:absolute;left:0;right:0;bottom:12%;text-align:center;font:500 15px/1.4 -apple-system,Inter,Arial,sans-serif;color:inherit;padding:0 24px';
-      p.innerHTML = 'Загрузка идёт дольше обычного. Проверьте интернет или <a href="" style="color:inherit;text-decoration:underline">обновите страницу</a>.';
-      el.appendChild(p);
-    }, 20000);
+    // Заставка живёт до первого кадра Flutter. Если кадра нет (не догрузился файл, упал движок — подозрение на
+    // встроенные браузеры Threads и Instagram), один раз перезагружаемся сами, потом объясняем, что делать,
+    // и шлём причину в PostHog, чтобы не гадать по скриншотам.
+    (function () {
+      var drawn = false, failing = false, gaveUp = false, error = '', started = Date.now();
+      var inApp = /Barcelona|Instagram|FBAN|FBAV|FB_IAB|TikTok|musical_ly/.test(navigator.userAgent);
+      var lang = (navigator.language || 'ru').slice(0, 2);
+      try { lang = JSON.parse(localStorage.getItem('flutter.kap.lang')) || lang; } catch (e) {}
+      var ru = /^(ru|uk|be)$/.test(lang);
+
+      // Отметка «уже перезагружались». Если хранилище недоступно ('off'), не перезагружаемся, чтобы не зациклиться.
+      function retryMark(v) {
+        try {
+          if (v === undefined) return sessionStorage.getItem('kap.retry') || '';
+          if (v) sessionStorage.setItem('kap.retry', v); else sessionStorage.removeItem('kap.retry');
+          return v;
+        } catch (e) { return 'off'; }
+      }
+      function report(name, extra) {
+        if (!window.posthog) return;
+        var p = { seconds: Math.round((Date.now() - started) / 1000), error: error, in_app_browser: inApp, retried: retryMark() === '1' };
+        for (var k in extra) p[k] = extra[k];
+        window.posthog.capture(name, p);
+      }
+      function help(text) {
+        var el = document.getElementById('kap-loader');
+        if (drawn || !el) return;
+        var p = document.getElementById('kap-help');
+        if (!p) {
+          p = document.createElement('div');
+          p.id = 'kap-help';
+          p.style.cssText = 'position:absolute;left:0;right:0;bottom:12%;text-align:center;font:500 15px/1.45 -apple-system,Inter,Arial,sans-serif;color:inherit;padding:0 28px';
+          el.appendChild(p);
+        }
+        var html = text;
+        if (inApp) html += '<br>' + (ru
+          ? 'Если не открывается, нажмите ⋯ вверху и выберите «Открыть в браузере».'
+          : 'If it does not open, tap ⋯ at the top and choose “Open in browser”.');
+        html += '<br><button type="button" style="margin-top:14px;border:0;border-radius:999px;padding:12px 28px;font:600 15px -apple-system,Inter,Arial,sans-serif;background:#fff;color:#7357F6">'
+          + (ru ? 'Обновить' : 'Reload') + '</button>';
+        p.innerHTML = html;
+        p.querySelector('button').onclick = function () { location.reload(); };
+      }
+      function failed() {
+        if (drawn || gaveUp) return;
+        var reload = !retryMark();
+        if (reload && retryMark('1') === '1') {
+          report('load_failed', { auto_reload: true });
+          setTimeout(function () { location.reload(); }, 600); // даём событию уйти
+          return;
+        }
+        report('load_failed', { auto_reload: false });
+        gaveUp = true;
+        help(ru ? 'Не получилось загрузить приложение.' : 'The app failed to load.');
+      }
+      function note(message, fatal) {
+        if (drawn || gaveUp) return;
+        error = error || String(message).slice(0, 300);
+        // Ошибка ещё не значит, что всё пропало: ждём кадр несколько секунд.
+        if (fatal && !failing) { failing = true; setTimeout(failed, 5000); }
+      }
+
+      window.addEventListener('error', function (e) {
+        var el = e.target;
+        if (el && el !== window) { // не загрузился файл; чужие скрипты (аналитика) не в счёт
+          if (el.tagName === 'SCRIPT' && el.src.indexOf(location.origin) === 0) note('script ' + el.src, true);
+          return;
+        }
+        note(e.message, false);
+      }, true);
+      window.addEventListener('unhandledrejection', function (e) {
+        var m = String(e.reason);
+        note(m, /wasm|canvaskit|main\.dart|Failed to fetch|Load failed|WebGL|import/i.test(m));
+      });
+
+      setTimeout(function () {
+        if (!gaveUp) help(ru ? 'Загружаем, это может занять немного времени…' : 'Loading, this may take a moment…');
+      }, 10000);
+      // Полминуты без кадра — считаем зависанием. Сами не перезагружаем: на медленной сети загрузка началась бы заново.
+      setTimeout(function () {
+        if (drawn || gaveUp) return;
+        report('load_stuck');
+        help(ru ? 'Загрузка идёт дольше обычного. Проверьте интернет.' : 'This is taking longer than usual. Check your connection.');
+      }, 30000);
+
+      window.addEventListener('flutter-first-frame', function () {
+        drawn = true;
+        if (retryMark() === '1' || Date.now() - started > 10000) report('load_recovered');
+        retryMark('');
+        var el = document.getElementById('kap-loader');
+        if (!el) return;
+        el.classList.add('done');
+        setTimeout(function () { el.remove(); }, 400);
+      });
+    })();
   </script>
   <!--
     You can customize the "flutter_bootstrap.js" script.
