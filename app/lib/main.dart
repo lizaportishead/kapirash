@@ -688,7 +688,10 @@ class _HomeShellState extends State<HomeShell> {
     return Scaffold(
       body: Row(
         children: [
-          sidebar(stored),
+          ValueListenableBuilder<bool>(
+            valueListenable: playerImmersive,
+            builder: (_, hidden, _) => hidden ? SizedBox.shrink() : sidebar(stored),
+          ),
           content,
         ],
       ),

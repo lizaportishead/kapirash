@@ -3,6 +3,7 @@ import 'dart:math' as math;
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:pointer_interceptor/pointer_interceptor.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'package:youtube_player_iframe/youtube_player_iframe.dart';
@@ -23,6 +24,7 @@ import 'videos.dart';
 import 'analytics.dart';
 import 'deep_link.dart';
 import 'install_banner.dart';
+import 'fullscreen_io.dart' if (dart.library.js_interop) 'fullscreen_web.dart';
 import 'install_io.dart' if (dart.library.js_interop) 'install_web.dart' show isStandalone;
 import 'l10n.dart';
 
@@ -40,6 +42,9 @@ void openVideo(BuildContext context, Video v, {double? startAt, bool replace = f
   );
   replace ? Navigator.of(context).pushReplacement(route) : Navigator.of(context).push(route);
 }
+
+/// Видео развёрнуто на весь экран: десктопная оболочка прячет боковое меню.
+final playerImmersive = ValueNotifier<bool>(false);
 
 class PlayerPage extends StatefulWidget {
   const PlayerPage({super.key, required this.video, this.startAt});
@@ -59,6 +64,9 @@ class _PlayerPageState extends State<PlayerPage> {
   List<Cue> _sr = [], _ru = [];
   bool _subsLoading = true;
   bool _roughClosed = false;
+  // Десктоп: видео на весь экран, субтитры снизу на чёрном.
+  bool _full = false;
+  late final void Function() _offFullscreenExit;
   Map<String, dynamic> _dict = {};
   List<QuizSection> _quiz = [];
   // Какие строки субтитров показывать — настраивается кнопкой в шапке.
@@ -91,6 +99,9 @@ class _PlayerPageState extends State<PlayerPage> {
   void initState() {
     super.initState();
     store.addListener(_onStore);
+    _offFullscreenExit = onBrowserFullscreenExit(() {
+      if (mounted && _full) _setFull(false);
+    });
     _yt = YoutubePlayerController(
       params: YoutubePlayerParams(
         enableCaption: false,
@@ -138,6 +149,12 @@ class _PlayerPageState extends State<PlayerPage> {
   @override
   void dispose() {
     store.removeListener(_onStore);
+    _offFullscreenExit();
+    if (_full) {
+      setBrowserFullscreen(false);
+      // Во время разбора дерева оболочку перестраивать нельзя.
+      Future.microtask(() => playerImmersive.value = false);
+    }
     _rate.removeListener(_applyRate);
     _rate.dispose();
     _savePos(leaving: true);
@@ -210,9 +227,37 @@ class _PlayerPageState extends State<PlayerPage> {
     return j >= 0 ? _ru[j].text : '';
   }
 
+  void _setFull(bool on) {
+    _word.value = null;
+    setBrowserFullscreen(on);
+    playerImmersive.value = on;
+    setState(() => _full = on);
+  }
+
+  // На весь экран правой колонки нет: карточка слова открывается по центру, поверх видео.
+  void _openWordFull(String raw, Cue cue) {
+    showDialog<void>(
+      context: context,
+      builder: (c) => Center(
+        child: ConstrainedBox(
+          constraints: BoxConstraints(maxWidth: 520, maxHeight: MediaQuery.sizeOf(c).height - 48),
+          child: PointerInterceptor(
+            child: Material(
+              color: cCard,
+              borderRadius: BorderRadius.circular(12),
+              clipBehavior: Clip.antiAlias,
+              child: WordCard(raw: raw, cue: cue, dict: _dict, videoId: videoId, onClose: () => Navigator.pop(c)),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+
   void _openWord(String raw, Cue cue, Rect at) {
     if (cleanWord(raw).isEmpty) return;
     _yt.pauseVideo();
+    if (_full) return _openWordFull(raw, cue);
     if (MediaQuery.sizeOf(context).width >= 960) {
       final w = _word.value;
       // Повторное нажатие на то же слово закрывает карточку.
@@ -248,7 +293,7 @@ class _PlayerPageState extends State<PlayerPage> {
       if (isStandalone()) return _landscapeBottom(player, cue);
       return _landscape(player, cue);
     }
-    if (size.width >= 960) return _desktop(framed, cue);
+    if (size.width >= 960) return _full ? _fullscreen(player, cue) : _desktop(framed, cue);
     return Scaffold(
       body: SafeArea(
         bottom: false,
@@ -426,6 +471,77 @@ class _PlayerPageState extends State<PlayerPage> {
               ),
             ),
           ],
+        ),
+      ),
+    );
+  }
+
+  Widget _fullscreen(Widget player, Cue? cue) {
+    final ru = cue != null && _showRu ? _ruFor(cue) : '';
+    return CallbackShortcuts(
+      bindings: {const SingleActivator(LogicalKeyboardKey.escape): () => _setFull(false)},
+      child: Focus(
+        autofocus: true,
+        child: Scaffold(
+          backgroundColor: Colors.black,
+          body: Column(
+            children: [
+              Expanded(
+                child: LayoutBuilder(
+                  builder: (context, c) {
+                    final w = math.min(c.maxWidth, c.maxHeight * 16 / 9);
+                    return Center(child: SizedBox(width: w, height: w * 9 / 16, child: player));
+                  },
+                ),
+              ),
+              // Высота постоянная, чтобы видео не прыгало при смене фразы.
+              SizedBox(
+                height: 150,
+                child: Row(
+                  children: [
+                    SizedBox(width: 16),
+                    _stepArrow(-1),
+                    IconButton(
+                      tooltip: ui('Ещё раз'),
+                      icon: Icon(KIcons.refresh, size: 22, color: cOnInk),
+                      onPressed: () => _step(0),
+                    ),
+                    _stepArrow(1),
+                    Expanded(
+                      child: Center(
+                        child: SingleChildScrollView(
+                          padding: EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+                          child: Column(
+                            mainAxisSize: MainAxisSize.min,
+                            children: [
+                              if (cue != null && _showSr)
+                                PhraseWords(cue, onSelectStart: _yt.pauseVideo, onWord: (w, at) => _openWord(w, cue, at), center: true, color: cOnInk),
+                              if (ru.isNotEmpty) ...[
+                                SizedBox(height: 6),
+                                Text(
+                                  ru,
+                                  textAlign: TextAlign.center,
+                                  style: TextStyle(fontSize: 16, fontWeight: FontWeight.w600, height: 1.4, color: cOnInk.withValues(alpha: 0.75)),
+                                ),
+                              ],
+                            ],
+                          ),
+                        ),
+                      ),
+                    ),
+                    ValueListenableBuilder(valueListenable: _rate, builder: (context, rate, _) => _speedMenu(rate, color: cOnInk)),
+                    SizedBox(width: 8),
+                    IconButton(
+                      tooltip: ui('Выйти из полноэкранного режима'),
+                      icon: Icon(Icons.fullscreen_exit_rounded, size: 28, color: cOnInk),
+                      onPressed: () => _setFull(false),
+                    ),
+                    SizedBox(width: 16),
+                  ],
+                ),
+              ),
+            ],
+          ),
         ),
       ),
     );
@@ -642,13 +758,27 @@ class _PlayerPageState extends State<PlayerPage> {
         Expanded(child: steps),
         SizedBox(width: 16),
         ValueListenableBuilder(valueListenable: _rate, builder: (context, rate, _) => _speedMenu(rate)),
+        SizedBox(width: 8),
+        Tooltip(
+          message: ui('На весь экран'),
+          child: InkWell(
+            customBorder: CircleBorder(),
+            onTap: () => _setFull(true),
+            child: Ink(
+              width: 38,
+              height: 38,
+              decoration: ShapeDecoration(shape: CircleBorder(side: BorderSide(color: cInk.withValues(alpha: 0.16), width: 1.5))),
+              child: Icon(Icons.fullscreen_rounded, size: 22, color: cInk),
+            ),
+          ),
+        ),
       ],
     );
   }
 
-  Widget _speedMenu(double rate) {
+  Widget _speedMenu(double rate, {Color color = cInk}) {
     String label(double r) => r == 1 ? '1×' : '$r×';
-    final style = TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: cInk);
+    final style = TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: color);
     return PopupMenuButton<double>(
       tooltip: ui('Скорость'),
       initialValue: rate,
@@ -666,14 +796,14 @@ class _PlayerPageState extends State<PlayerPage> {
         height: 38,
         padding: EdgeInsets.only(left: 16, right: 10),
         decoration: ShapeDecoration(
-          shape: StadiumBorder(side: BorderSide(color: cInk.withValues(alpha: 0.16), width: 1.5)),
+          shape: StadiumBorder(side: BorderSide(color: color.withValues(alpha: 0.16), width: 1.5)),
         ),
         child: Row(
           mainAxisSize: MainAxisSize.min,
           children: [
             Text(label(rate), style: style),
             SizedBox(width: 4),
-            Icon(Icons.expand_more, size: 18, color: cInk),
+            Icon(Icons.expand_more, size: 18, color: color),
           ],
         ),
       ),

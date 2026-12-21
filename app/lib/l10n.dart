@@ -295,6 +295,8 @@ const _en = <String, String>{
   'Книги': 'Books',
   'Подкасты': 'Podcasts',
   'Сериалы': 'Series',
+  'На весь экран': 'Full screen',
+  'Выйти из полноэкранного режима': 'Exit full screen',
   'Перейти ко всем видео': 'See all videos',
   'Все видео': 'All videos',
   'Ролики в других категориях': 'Videos in other categories',
