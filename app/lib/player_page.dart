@@ -246,7 +246,21 @@ class _PlayerPageState extends State<PlayerPage> {
               color: cCard,
               borderRadius: BorderRadius.circular(12),
               clipBehavior: Clip.antiAlias,
-              child: WordCard(raw: raw, cue: cue, dict: _dict, videoId: videoId, onClose: () => Navigator.pop(c)),
+              child: Stack(
+                children: [
+                  // compact оставляет справа в заголовке место под крестик.
+                  WordCard(raw: raw, cue: cue, dict: _dict, videoId: videoId, compact: true, onClose: () => Navigator.pop(c)),
+                  Positioned(
+                    top: 8,
+                    right: 8,
+                    child: IconButton(
+                      tooltip: ui('Закрыть'),
+                      icon: Icon(Icons.close, size: 20, color: cMuted),
+                      onPressed: () => Navigator.pop(c),
+                    ),
+                  ),
+                ],
+              ),
             ),
           ),
         ),
