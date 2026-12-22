@@ -1,0 +1,732 @@
+0|Что-нибудь|Something|Nešto
+1|поинтереснее футбола для журнала.|more interesting for the newsreel than football.|interesantnije za žurnal od fudbala.
+2|Им бы сообщать людям, когда кто-то сделает в жизни что-то умное. Например, станет доктором или учёным.|They should tell people when someone does something clever in life. Say, becomes a doctor or a scholar.|Trebalo bi da obaveste ljude kad neko uradi nešto pametno u životu. Recimo, kad postane doktor i učenjak.
+3|Что-то ты мне подозрителен. Милутин подозрителен. Он никогда не подозрителен. Он даже политически не подозрителен.|You strike me as a bit suspicious. Milutin, suspicious. He's never suspicious. He isn't even politically suspicious.|Nešto si mi ti sumnjiv. Milutin sumnjiv. On nikad nije sumnjiv. On čak ni politički nije sumnjiv.
+4|Я не ревную, просто она не может найти никого, кто бы его терпел. Меня больше волнует, что его интересуют вещи поопаснее.|I'm not jealous, it's just that she can't find anyone else to put up with him. What worries me more is that he's into more dangerous things.
+5|Не от всех.|Not from everyone.
+6|Что смотрим?|What are we watching?
+7|«На Западном фронте без перемен». Комедия?|All Quiet on the Western Front. A comedy?|Na zapadu ništa novo. Komedija?
+8|Какая комедия, Акшич. Поучительный фильм о трагических последствиях войны.|Some comedy, Akšić. An instructive film about the tragic consequences of war.|Nije komedija, Akšiću. Poučan film o tragičnim posledicama rata.
+9|Поучительный фильм о трагических последствиях войны.|An instructive film about the tragic consequences of war.|Poučan film o tragičnim posledicama rata.
+10|Люди, если вы хотите в кино сами, могли бы так и сказать.|People, if you want to go to the pictures on your own, you could just say so.|Ljudi, ako želite sami da idete u bioskop, mogli ste lepo da kažete.
+11|Ай, брат.|Oh, come on.
+12|Можно|Couldn't
+13|нам отсесть и посмотреть фильм про любовь?|we move away and watch a love film?|da se odvojimo da gledamo ljubavni film?
+14|С немного смелыми сценами.|With a few daring scenes.
+15|Я жаловался на жизнь.|I was complaining about life.|Žalio sam se na život.
+16|Торжественный день.|A solemn day.|Svečan dan.
+17|Говорят, по воскресеньям даже Бог ничего не делает.|They say not even God does anything on Sundays.
+18|А я представлял Бога, который и тогда не сидит сложа руки, а ест пирожное и ждёт дерби.|But I imagined a God who doesn't sit with folded arms even then, but eats cake and waits for the derby.|A ja sam zamišljao Boga, koji ni nedeljom ne sedi skrštenih ruku, već jede kolač i čeka derbi.
+19|Дамы, господа и прочие, все мы знаем, что в давнем прошлом великим изобретением человеческого ума было что, Станислав?|Ladies, gentlemen and others, we all know that in the distant past the great invention of the human mind was what, Stanislav?
+20|Бритва, хозяин. Колесо, Станислав, колесо.|The razor, boss. The wheel, Stanislav, the wheel.|Britva, gazda. Točak, Stanislave, točak.
+21|А с тех пор и до нынешнего дня ничего более великого не изобрели, чем что, Станислав?|And from then to this very day nothing greater has been invented than what, Stanislav?
+22|Футбол, хозяин.|Football, boss.|Fudbal, gazda.
+23|Футбол не изобретён, Станислав.|Football wasn't invented, Stanislav.|Fudbal nije izmišljen, Stanislave.
+24|Футбол — это подарок от Бога, когда роду людскому грозила опасность вымереть от скуки.|Football is a gift from God, given when the human race was in danger of dying of boredom.|Fudbal je poklon od Boga kada je ljudskom rodu pretila opasnost da izumre od dosade.
+25|Тогда не знаю.|Then I don't know.
+26|Радио, Станислав, радио.|The radio, Stanislav, the radio.
+27|Сейчас вы своими ушами услышите силу прогресса.|Now you'll hear the power of progress with your own ears.
+28|Давай, Станислав.|Go on, Stanislav.
+29|Всыпь ему.|Get at it.|Udri po njemu.
+30|Воткни его в ток.|Plug it into the current.
+31|Воткнуто?|Plugged in?
+32|Воткнуто. Дальше идут кнопки.|Plugged in. Then there are knobs.
+33|Великий ум придумал кнопки.|A great mind invented knobs.
+34|Вот так, чисто как хрусталь. Прибавь, Станислав.|There, clear as crystal. Turn it up, Stanislav.
+35|Сейчас вы станете свидетелями уникального события.|You are about to witness a unique event.
+36|Там, на стадионе, будет идти матч, а мы будем сидеть здесь.|Over there at the stadium a match will be played, and we'll be sitting here.
+37|По радио будем слушать, что происходит на дерби.|We'll hear on the radio what's happening at the derby.
+38|Сосед, я хочу смотреть, а не слушать.|Neighbour, I want to watch, not listen.|Komšija, ja bih da gledam, ne bih da slušam.
+39|Что ж, господин Исак, надо чем-то жертвовать ради прогресса.|Well, Mr Isak, we must sacrifice something for progress.
+40|Сосед, дерби я пожертвовать не могу.|Neighbour, I can't sacrifice the derby.|Komšija, derbi ne mogu da žrtvujem.
+41|Всего доброго.|All the best.
+42|Хозяин, я бы на дерби.|Boss, I'd like to go to the derby.
+43|Ты остаёшься здесь.|You're staying here.
+44|В то время отмечали уйму праздников.|In those days a great many holidays were celebrated.|U to vreme slavilo se sijaset praznika.
+45|День Объединения, именины короля, Видовдан, Рождество и Пасху.|Unification Day, the King's name day, Vidovdan, Christmas and Easter.
+46|У нас на Чубуре больше всего праздновали Святого Николая.|With us in Čubura, Saint Nicholas was celebrated most of all.|Kod nas na Čuburi najviše se slavio Sveti Nikola.
+47|А для меня стал существовать только один праздник.|But for me there came to be only one holiday.
+48|Футбольный. Дерби БСК — «Югославия».|A football one. The BSK and Jugoslavija derby.|Fudbalski. Derbi BSK Jugoslavija.
+49|Мама, пожелай мне удачи и плесни воды.|Mum, wish me luck and pour water after me.|Majka, hoćeš da mi poželiš sreću i da mi poliješ vodu?
+50|Мама завтра плеснёт воды, когда пойдёшь к Мане, портному.|Mum will pour water tomorrow, when you go to Mane the tailor.|Majka će sutra da polije vodu, kad pođeš kod Maneta krojača.
+51|Не забыл, что обещал?|You haven't forgotten what you promised?
+52|Нет, мама, я своё слово держу.|No, Mum, I keep my word.|Nisam, majka, ja držim svoju reč.
+53|Приходи посмотреть, у меня для тебя билет.|Come and watch, I've got a ticket for you.|Hoćeš da dođeš da gledaš, imam kartu za tebe.
+54|Кому-то в этом доме надо и работать.|Somebody in this house has to work.|Neko u ovoj kući mora i da radi.
+55|Бог создал воскресенье для вас, мужчин, а не для женщин.|God made Sunday for you men, not for women.|Bog je nedelju stvorio za vas, muškarce, a ne za žene.
+56|Тирке, что такое счастье?|Tirke, what is happiness?|Tirke, šta je to sreća?
+57|Не знаю.|I don't know.
+58|Но сообщу тебе, как только узнаю.|But I'll let you know as soon as I find out.|Ali javiću ti čim saznam.
+59|А я знаю.|I know.
+60|Счастье — это когда мы с тобой вместе идём на дерби.|Happiness is when you and I go to the derby together.|Sreća je kad ti i ja zajedno idemo na derbi.
+61|Спасибо|Thank
+62|вам.|you.
+63|Прославил ты Чубуру.|You've done Čubura proud.|Osvetlao je obraz Čuburi.
+64|Доброе утро, дядя Богдан.|Good morning, Uncle Bogdan.|Dobro jutro, čika Bogdane.
+65|Держись молодцом, сосед.|Be brave, neighbour.
+66|Спасибо, сосед.|Thanks, neighbour.
+67|Спасибо, сосед.|Thanks, neighbour.
+68|Спасибо.|Thanks.
+69|Тирке, иди сюда.|Tirke, come here.|Tirke, dođi ovamo.
+70|Давай, разлей.|Come on, pour.|Hajde, razlij.
+71|Станислав, сделай радио погромче, а то не слышно, что говорят.|Stanislav, turn the radio up, we can't hear what they're saying.|Stanislave, pojačaj malo radio, da ne slušamo šta pričaju.
+72|Спасибо за ракию.|Thanks for the rakija.|Hvala na rakiji.
+73|Тирке,|Tirke,
+74|прямо перед этим она и растрогалась.|just before that she got all sad.|pred tim se i rastužio.
+75|Когда я уходил на войну, было ли у меня кого-то рядом?|When I went to war, did I have anyone?|Kad sam ja išao u rat, jesam li imao nekog?
+76|Был у меня кто-то, кто бы мне что-то сказал.|Did I have someone to tell me something?
+77|Ладно, не пойду я на войну, Райко.|All right, I won't go to war, Rajko.|Dobro, neću ja u rat, Rajko.
+78|Пойдёшь на войну, ещё как.|You're going to war, oh yes.|Hoćeš u rat, nego šta.
+79|Мой Душан не дожил до этого дня, чтобы тебя увидеть,|My Dušan didn't live to see you on this day,|Moj Dušan ne dočeka ovaj dan da te vidi,
+80|он умер у меня на руках.|he died in my arms.|nego izdahnuo mi je na rukama.
+81|Вижу, ты с раннего утра приложился к ракии.|I see you've been at the rakija since early morning.
+82|Я пью со вчерашнего дня.|I've been drinking since yesterday.
+83|Я дам тебе совет,|I'll give you a piece of advice,
+84|какой мне дал мой отец, когда я уходил на войну.|the one my father gave me when I went to war.|kakav je meni moj otac dao kad sam ja išao u rat.
+85|Доброе утро.|Good morning.
+86|Подожди, у меня для тебя кое-что есть. Жди меня здесь.|Wait, I've got something for you. Wait here.
+87|Эй, какая ты хозяйственная.|Hey, aren't you hard-working.
+88|Как же.|As if.|Kobajagi.
+89|А ты?|And you?
+90|Куда это ты в такую рань?|Where are you off to so early?
+91|Ухожу на войну.|I'm off to war.
+92|На какую войну?|What war?
+93|Тебе будет жалко, если я погибну?|Would you be sorry if I got killed?|Bi li ti bilo žao ako poginem?
+94|Да не погибнешь же.|Surely you won't.|Nećeš valjda.
+95|Я бы не хотел. Но всякое бывает.|I'd rather not. But it happens.|Ne bih ja. Može da se desi.
+96|Мне жалко, даже когда вижу, как поросёнка режут.|I feel sorry even when I watch a pig being slaughtered.|Meni je žao kad gledam kad prase kolju.
+97|И тебя будет жалко.|I'll be sorry for you too.
+98|Нет, правда, на какую это войну ты идёшь?|Seriously, what war are you going to?
+99|На футбольную, играю за БСК.|The football one, I play for BSK.|Fudbalski, igram za BSK.
+100|У тебя была какая-нибудь булавка?|Did you have a pin or something?|Jesi li imala neku iglicu?
+101|Чтобы пришла.|So you'd come.
+102|На счастье.|For luck.
+103|Роса! Роса, прибери здесь!|Rosa! Rosa, tidy up over here!
+104|Видишь эту Росу?|See that Rosa?|Vidiš ovu Rosu?
+105|Вижу, красивая.|I do, she's pretty.
+106|И красивая, и честная, и добрая, и...|Pretty, honest, kind, and...
+107|бедная.|poor.
+108|Хоть бы петь умела.|If only she could sing.
+109|Но что поделаешь.|But what can you do.
+110|Слушай, мы тут написали Моше одно письмо.|Listen, we've written Moša a letter.|Slušaj, napisali smo Moši jedno pismo.
+111|Какое письмо?|What letter?
+112|Любовное.|A love one.|Ljubavno.
+113|Я этого не писала!|I didn't write that!
+114|«Без тебя!»|"Without you!"
+115|Ты ему и передашь.|You'll give it to him.
+116|Он не женат.|He isn't married.
+117|Нет, насколько я знаю.|Not as far as I know.
+118|Ну вот, а я его женю.|Well then, I'll marry him off.|A eto, ja ću da ga oženim.
+119|Ты ведь уже женат.|You're already married.
+120|Замуж, я. Сама тебе это несу. Вот, тут всё написано.|To be married, me. I'm bringing you this myself. Here, it's all written down.|Udala, ja. Sama ti ovo dajem. Evo, tu sve piše.
+121|Давай. Погоди, погоди, погоди. Я же не дал тебе отцовского совета.|Go on. Wait, wait, wait. I haven't given you a father's advice.|E, hajde. Čekaj, čekaj, čekaj. Pa nisam ti dao očinski savet.
+122|Задайте им как следует.|Give them hell.
+123|Спасибо.|Thanks.
+124|Зная, как долго собирается Эли, поспеешь ко второму тайму.|Knowing how long Eli takes to get ready, you'll make it for the second half.|Znajući koliko se Eli dugo sprema, stići ćeš na drugo poluvreme.
+125|Милутин? Что стоите, садитесь.|Milutin? Why are you standing, sit down.
+126|Дружище?|Comrade?
+127|Я?|Me?
+128|Прошу тебя, поторопитесь, видишь, парень уже вспотел.|Please hurry up, can't you see the boy's sweating.|Hajde, molim te, požuri, vidiš da se momak preznojava.
+129|Вот.|There.
+130|Спасибо вам, господин Попс.|Thank you, Mr Pops.
+131|Фридрих. Милутин, подай-ка мне тряпочку.|Friedrich. Milutin, hand me a cloth, will you.|Fridrih. Milutine, daj molim te, dodaj mi krpicu.
+132|Ты левша.|You're left-handed.
+133|Да, говорю, он пользуется левой рукой.|Yes, I'm saying he uses his left hand.|Hoće, kažem, služi se levom rukom.
+134|Давай, положи это сюда.|Come on, put that there.
+135|Вот так.|There we are.
+136|Слышу, ты бросаешь футбол, чтобы заняться последними экзаменами.|I hear you're giving up football to concentrate on your final exams.
+137|Похоже на то.|Looks that way.
+138|Считаешь, футбол мешает мне получить диплом?|You think football is stopping me from graduating?|Jel misliš da me fudbal sprečava da diplomiram?
+139|А ты что думаешь, Милутин?|And what do you think, Milutin?
+140|Мне футбол важен.|Football matters to me.|Meni je fudbal važan.
+141|Вот она.|Here she is.
+142|Сколько раз он посмотрел на часы?|How many times did he look at his watch?
+143|Миллион раз.|A million times.
+144|Я красивая?|Am I pretty?|Jesam li lepa?
+145|Да, но прошу тебя.|You are, but please.
+146|Приятного.|Have a nice time.
+147|Приятного.|Have a nice time.
+148|Эй, Эли, душа моя!|Hey, Eli, darling!
+149|Не перехвали себя.|Don't get too full of yourself.
+150|Мама, я не ребёнок.|Mum, I'm not a baby.
+151|Ну как?|So?
+152|Я?|Me?
+153|БСК-овцы, мы готовы?|BSK boys, are we ready?|Beskovci, jesmo li spremni?
+154|Готовы!|Ready!
+155|Давай!|Come on!
+156|Эй, смотри, как хорохорится.|Look how he's puffing himself up.|Ej, vidi kako se nadimlje.
+157|Посмотрим, каким он вернётся.|We'll see how he comes back.|A videćemo ga kad se vrati.
+158|О, подожди! Подожди!|Oh, wait! Wait!
+159|Джурджа!|Đurđa!
+160|Джурджа, брось мне зонтик!|Đurđa, throw me down the umbrella!|Đurđa, baci mi kišobran!
+161|Зачем тебе зонтик, чёрный Райко?|What do you want an umbrella for, Rajko?|Šta će ti kišobran, crni Rajko?
+162|Тебя не спросили, брось мне, вдруг дождь, не пойду же я на матч с голыми руками.|Nobody asked you, throw it down, it might rain, I'm not going to the match empty-handed.|Nisam te pitao, baci mi, ako bude kiše, neću golorukе na utakmicu.
+163|Так оно тебе и надо, у них свои причиндалы, у него отличный набор.|Serves you right, they've got their bits and pieces, he's got a fine set.
+164|Ладно, оставь ракию.|Come on, leave the rakija.|Ajde, pusti rakiju.
+165|Не хочешь смотреть матч на этой коробке?|Won't you watch the match on that box?|Nećeš da gledaš na toj kutiji utakmicu?
+166|Это не коробка, это радио.|It isn't a box, it's a radio.
+167|И его не смотрят, а слушают, но ты, деревенщина, этого не знаешь.|And you don't watch it, you listen to it, but you bumpkin wouldn't know.|I on se ne gleda, nego se sluša, ali ti, seljačino, to ne znaš.
+168|Что со мной было, не знаю, где я теперь стою.|What got into me, I don't know where I'm standing now.
+169|Мы это здорово потрепали, не знаю.|We've really worn that out, I don't know.
+170|Самое главное в футболе — отпор.|The most important thing in football is the defence.|Najvažnija ti je u fudbalu odbrana.
+171|Райко!|Rajko!
+172|Вот тебе, дождевик.|Here you are, your rain thing.|Evo ti, kišobran.
+173|Теперь я в полном комплекте.|Now I'm complete.|Sad sam kompletan.
+174|Не лезь в давку.|Don't get into the crush.|Nemoj u gužvu.
+175|Не лезь в давку, я иду на дерби. О, безумная женщина, пошли, люди!|Don't get into the crush, I'm off to the derby. Oh, you mad woman, let's go, folks!|Nemoj u gužvu, idem na derbi. O, luda ženo, ajmo ljudi!
+176|Пошли, пошли!|Let's go, let's go!
+177|Идите, идите.|Off you go, off you go.
+178|Будет вам, как в прошлый раз.|You'll get it like last time.|Biće vam ko prošli put.
+179|Дядя, я тоже с тобой.|Uncle, I'm coming with you.
+180|Ты, малец? Это же дерби.|You, young one? It's the derby.
+181|У тебя на это нет билета.|You haven't got a ticket for it.|Nemaš ti kartu za to.
+182|Есть билет. Пошли.|I've got a ticket. Let's go.
+183|Давай, давай, чтоб мы этим брадобреям всыпали пять штук.|Come on, let's stick five goals on those barbers.
+184|Мечтай, Райко, мечтай.|Dream on, Rajko, dream on.
+185|Станислав, налей людям по рюмке ракии.|Stanislav, pour everyone a rakija.|Stanislave, sipaj ljudima po rakiju.
+186|Станислав, где этот?|Stanislav, where is that one?
+187|Сколько себя помню, я не пропустил ни одного дерби.|As long as I can remember, I haven't missed a single derby.|Od kad znam za sebe, ne sećam se da sam propustio jedan derbi.
+188|Но этот я буду помнить всю жизнь.|But this one I'll remember all my life.|Ali ovaj ću da pamtim celoga života.
+189|Мой лучший друг Тирке впервые сыграл в дерби.|My best friend Tirke played in the derby for the first time.
+190|А я, я впервые прошёл на стадион по билету.|And I got into the stadium with a ticket for the first time.
+191|Андрейка, это ровно двадцать тысяч.|Andrejka, that's exactly twenty thousand.|Andrejka, to je tačno dvadeset hiljada.
+192|Полный стадион.|A full stadium.
+193|Мы становимся клубом.|We're becoming a club.
+194|Отлично, отлично.|Excellent, excellent.
+195|Носа заболел, отложи ему тысячу.|Noša is ill, put aside a thousand for him.|Noša je bolestan, odvoji mu hiljadu.
+196|Балерине хозяин не даёт тренироваться, отложи ему тысячу, чтобы заплатил за квартиру.|Ballerina's boss won't let him train, put a thousand aside for him to pay the rent.|Balerini gazda ne da da trenira, odvoji njemu hiljadu da može da plati kiriju.
+197|Неуклюжего учат тренироваться.|Teach Clumsy to train.
+198|И моему тестю пятнадцать тысяч, за то что он подписал нам вексель.|And fifteen thousand to my father-in-law for signing our promissory note.|I mom tastu petnaest hiljada, što nam je potpisao menicu.
+199|Нам остаётся всего три тысячи.|That leaves us only three thousand.
+200|Три тысячи игрокам на премии.|Three thousand for the players' bonuses.
+201|Пахнет победой, Живкович.|I can smell victory, Živković.|Miriše na pobedu, Živkoviću.
+202|Андрейка, не будем приучать их к деньгам.|Andrejka, let's not get them used to money.
+203|Живкович, давайте наслаждаться, смотреть футбол.|Živković, let's enjoy ourselves and watch the football.|Živkoviću, hajmo da uživamo, da gledamo fudbal.
+204|Хотели бы делать деньги, открыли бы кафану или банк.|If we'd wanted to make money, we'd have opened a kafana or a bank.
+205|Сосед Райко, берегу вам место.|Neighbour Rajko, I'm saving you a seat.|Komšija Rajko, čuvam vam mesto.
+206|Спасибо, спасибо.|Thank you, thank you.
+207|Прошу.|Please.|Molim.
+208|Добрый день.|Good afternoon.
+209|Спасибо, спасибо.|Thank you, thank you.
+210|Спасибо, спасибо.|Thank you, thank you.
+211|Стой, по буквам.|Hold on, letter by letter.
+212|Где твой хозяин Богдан?|Where's your boss Bogdan?
+213|Хозяин будет смотреть по радио.|The boss is going to watch on the radio.
+214|Алло!|Hello!
+215|И ляжем костьми из-за этих голозадых.|And we'll die on account of these whippersnappers.|I da izginemo zbog ovih golobradih.
+216|Алло, почта!|Hello, post office!
+217|Господина Чивовича.|Mr Čivović.
+218|Соедините меня с радиостанцией.|Put me through to the radio station.|Teraj mi ovu vezu u radio stanicu.
+219|Господина Чивовича, прошу.|Mr Čivović, please.|Gospodina Čivovića, molim.
+220|Не сегодня, сынок, завтра, приятель, завтра.|Not today, son, tomorrow, friend, tomorrow.|Ne može danas, sine, sutra, prijatelju, sutra.
+221|Матч вот-вот начнётся, соединяй немедленно.|The match is about to start, connect me at once.|Hoće utakmica da počne, teraj odmah bre.
+222|Господина Чивовича, прошу.|Mr Čivović, please.|Gospodina Čivovića, molim.
+223|Что тебе?|What do you want?
+224|Что за напасть.|What a pest.
+225|Хочешь в историю?|Do you want to go down in history?
+226|Да я и есть вход в историю.|I am the way into history.
+227|Потерпи, дай мне поработать.|Be patient, let me work.
+228|Э,|Hey,
+229|дай мне конфетку.|give me a sweet.|daj mi bombonu.
+230|Вы любите?|Do you like them?|Vi volite?
+231|Чего?|What?
+232|Хочешь конфетку, самую старую?|Want a sweet, a really old one?|Hoćeš ti bombonu, staru, staru?
+233|Некую.|Some.
+234|Только смотришь — лижи.|Don't just look, lick it.|Šta gledaš, liži.
+235|Добрый день, господа.|Good afternoon, gentlemen.
+236|Ну, мы готовы к новой победе?|So, are we ready for a new victory?|Jel smo li spremni za novu pobedu?
+237|Ещё нет, Балерина принимает душ.|Not yet, Ballerina's in the shower.
+238|Что поделать, люди, если я единственный футболист в мире, который должен мыться перед матчем?|What can I do, folks, if I'm the only footballer in the world who has to wash before a match?|Šta ću, ljudi, kad sam jedini fudbaler na svetu koji mora da se kupa pre utakmice?
+239|Чтоб её, эту литейку.|Damn that foundry.
+240|Тебе ещё тереть и тереть, сажа осталась.|You've still got to scrub, there's soot left.|Moraš još da trljaš, ostalo ti gareži.
+241|Где?|Where?
+242|А нет, извини, это у тебя хозяйство.|Oh no, sorry, that's your tackle.
+243|Малой, ты кто? Портной или футболист?|Kid, what are you? A tailor or a footballer?|Mali, šta si ti? Šnajder ili fudbaler?
+244|А я узнаю по типу.|I'll know by the type.
+245|Это тебя видят?|Is that you they see?
+246|Английские.|English.
+247|Эх, не забью — вот так и буду шить.|If I don't score, I'll be sewing like that.|E, ako ne dam gol, tako ću da šijem.
+248|Если я не забью, я банкрот.|If I don't score, I'm bankrupt.|Ako ja ne dam gol, bankrotirao sam.
+249|Забьёшь — вот так и буду носить.|If you score, that's how I'll wear it.|Ako daš gol, tako ću da nosim.
+250|Мне и говорить вам не надо, кто эти из БСК.|I don't need to tell you who this BSK lot are.
+251|Состав у нас есть.|We've got our line-up.|Sastav imamo.
+252|Жду победы, хотя и ничья будет неплохо.|I expect a win, though a draw would be fine too.
+253|Да победа, что вы, неужели не сможете.|A win, come on, surely you can.|Ma, pobeda, šta, zar ne možete?
+254|Значит, победа?|So it's a win?
+255|Тогда ловлю тебя на слове, Милутинац.|Then I'll hold you to it, Milutinac.|Onda vas držim za reč, Milutinac.
+256|Будь капитаном.|Be a captain.
+257|Потому что мы...|Because we...
+258|Если да.|If so.
+259|Есть билеты?|Got tickets?
+260|Если так, соколы, только культурно, за мной.|In that case, Sokols, follow me, and behave.
+261|Добрый день.|Good afternoon.
+262|Вот так, опусти теперь. Вот, отсюда есть звук.|That's it, lower it now. There, you've got sound from here.
+263|Давай, соединяй.|Go on, connect.
+264|Соединяй, вот тебе.|Connect, here you are.
+265|Хочу только спросить вас, прежде чем начнём.|I just want to ask you something before we start.|Hteo sam da vas pitam samo pre nego što počnemo.
+266|Может это быть опасно из-за дождя, если пойдёт?|Could this be dangerous if it rains?|Je li može da bude opasno ovo zbog kiše ako padne?
+267|Может, но, вижу, вы уже мокрый изнутри, так что вам всё равно, пейте.|It could, but I see you're already wet on the inside, so it makes no odds, drink up.
+268|Давай.|Come on.
+269|Эй, осторожно с носом, прошу.|Hey, mind your nose, please.
+270|Да, да, да. Что он говорит?|Yes, yes, yes. What does he say?
+271|Говорит, чтобы вы берегли нос, коллега.|He says mind your nose, colleague.
+272|Добрый день, господа спортивные труженики.|Good afternoon, gentlemen, toilers of sport.|Dobar dan, gospodo sportski trudbenici.
+273|О, добрый день, господин начальник.|Oh, good afternoon, chief.
+274|Посмотрите, какая дивная картина, полный стадион.|Look what a marvellous sight, a full stadium.
+275|Да, да, дивно, дивно.|Yes, yes, marvellous.
+276|Поскольку его величество король запретил массовые собрания,|Since His Majesty the King has banned mass gatherings,|Ako je njegovo veličanstvo kralj zabranio masovna okupljanja,
+277|должен признать, что эта картина мне совсем не нравится.|I must admit I don't like this sight at all.
+278|Он запретил политические собрания, а это футбол.|He banned political gatherings, this is football.
+279|Всё это хорошо, мой Андрейевич, пока не начнут скандировать|That's all very well, my dear Andrejević, until they start chanting|Sve je to u redu, moj Andrejeviću, dok ne počnu da skandiraju
+280|против короля и отечества.|against king and country.|protiv kralja i otadžbine.
+281|Ну, этого всё же не случится.|Well, that won't happen.
+282|Искренне надеюсь ради вашего здоровья, господа, что не случится,|For the sake of your health, gentlemen, I sincerely hope it won't,
+283|потому что в таком случае я первыми арестовал бы вас.|because in that case I'd arrest you first.|jer bih u tom slučaju prvo vas pohapsio.
+284|Шарац.|Šarac.
+285|Наливай же, это мои соратники, мои друзья, так?|Pour, these are my comrades, my friends, right?|Sipaj, pa jeste moji saborci, moji prijatelji, tako?
+286|Ах ты боже.|Good Lord.
+287|Вот, вылакай.|Here, gulp it down.
+288|Что это?|What's this?
+289|Шампанское.|Champagne.
+290|Давайте, уберите это, принесите ракии.|Come on, take that away, bring some rakija.|Hajde, maknite mi to, donesite po rakiju.
+291|Что это с ракией, Живкович?|What's all this about rakija, Živković?
+292|Спасович.|Spasović.
+293|У тебя голова болит?|Have you got a headache?
+294|Немного, Жиго меня.|A bit, I've got a throbbing one.|Malo, žiga me.
+295|Немного.|A bit.|Malo.
+296|Ты?|You?
+297|Я.|Me.
+298|Ну крепко же чабрец, когда дядя...|Well, thyme is strong when uncle...
+299|Давай, тебе сюда.|Come on, here you go.
+300|Ты, Гусар, с похмелья?|You, Gusar, are you hungover?
+301|Нет, честное слово, Милутин.|No, on my honour, Milutin.|Nisam, časti mi, Milutine.
+302|Товарищи устроили нам вчера вечером особую подготовку к матчу.|The comrades gave us a special preparation for the match last night.
+303|Поверь мне. Да я Моше в карман положу.|Believe me. I'll put Moša in my pocket.|Veruj mi. Ma Mošu u džep da stavim.
+304|Хорошо, хорошо, посмотрим.|All right, all right, we'll see.|Dobro, dobro, videćemo.
+305|А ну, пустите этого новенького, поприветствую его немного.|Now let me at this new lad and give him a little welcome.
+306|Пошли.|Let's go.
+307|Письмо.|A letter.
+308|Коллега, вы комментируете первый тайм.|Colleague, you'll do the first half.|Kolega, vi prenosite prvo poluvreme.
+309|Прошу к аппаратуре.|The equipment is yours.
+310|Ей-богу, я видел в кинохронике|Honestly, I saw in the newsreel|Boga mi, gledao sam u filmskom žurnalu,
+311|тот американский электрический стул.|that American electric chair.|onu američku električnu stolicu.
+312|Это мне его немного напоминает.|This reminds me of it a bit.|Malo me podseća na ovo.
+313|Слышите?|Can you hear?
+314|Давай, Боже, помоги.|Come on, God help me.
+315|Да дайте мне какой-нибудь сигнал.|Well, give me some signal.
+316|Спрашиваю, слышите меня?|I'm asking, can you hear me?
+317|Слышим.|We hear you.
+318|Ага, тебя слышит? Я вас слышу отлично.|Aha, he hears you? I hear you perfectly.
+319|Как по телефону, да, что за... начинаем, да?|Like on the telephone, yes, so we're starting, are we?
+320|Начинаем.|We're starting.
+321|Уважаемые слушатели, добрый день.|Dear listeners, good afternoon.
+322|Вот игроки обеих команд как раз выходят на поле|The players of both teams are just coming onto the pitch|Evo igrači obe ekipe upravo izlaze na teren
+323|перед переполненными трибунами Белградского спортивного клуба.|before the packed stands of the Belgrade Sports Club.
+324|Это моя лучшая игра.|This is my best game.
+325|Это тебе новый Моша, а?|Is this the new Moša, eh?
+326|Я выбираю его.|I pick him.
+327|Ты мой, и ты тоже мой.|You're mine, and you're mine too.
+328|Хочешь, расцелую тебя?|Want me to give you a kiss?
+329|Удачи, малой.|Good luck, kid.
+330|Ого, сколько народу.|Wow, what a crowd.
+331|Как на скотном рынке.|Like at the cattle market.|Ko na stočnom pazaru.
+332|Вот это я насмотрюсь на матч.|I'm really going to feast my eyes on this match.
+333|А ну, я же тебе говорил.|There, I told you.
+334|Смотри на Мошу.|Look at Moša.
+335|Он самый красивый.|He's the handsomest.
+336|А?|Eh?
+337|Есть и покрасивее.|There are handsomer ones.
+338|Оп, оп, оп.|Hup, hup, hup.
+339|Вот это грубость.|What roughness.|Evo tolika grubost.
+340|Давай, играй.|Come on, play.
+341|Ой, Якша простудится.|Oh, Jakša will catch cold.
+342|Эх, простудится.|Yes, he'll catch cold.
+343|Матч постепенно разгорается, вот «Югославия» в нападении, и хорошем нападении, хороший момент, однако один игрок БСК, это, говорят, талантливый Тирнанич, но вот, вот как...|The match is slowly heating up, Jugoslavija are attacking, and attacking well, a good chance, but one BSK player, they say it's the talented Tirnanić, but look, look how...|Utakmica se polako zahuktava, evo, Jugoslavija je u napadu i to u dobrom napadu, dobra je prilika, međutim, jedan igrač BSK, to kažu talentovani Tirnanić, ali evo, evo kako...
+344|Иско Сливкович разбирается с этим распалившимся Тирнаничем, ему бы ещё, ей-богу, дозреть.|Sljivković deals with the fired-up Tirnanić, who, by God, still has some ripening to do.
+345|Коллега, прошу, эти сливы ещё ранние.|Colleague, please, these plums are still early ones.
+346|Это ведь самое начало...|It's only just begun...
+347|Сходи, Райна, давай, будем о вас слушать матч вместе.|Off you go, Rajna, let's listen to the match together.
+348|Да нет у меня времени на эти глупости.|I haven't time for this nonsense.|Ma, nemam ja vremena za te gluposti.
+349|Ну, идите, идите сюда.|Come, come over here.
+350|Идите, идите, садитесь.|Come, sit down.
+351|Давайте, прошу вас.|Come on, please.
+352|Вот, прошу.|Here you are.|Evo, izvolite.
+353|Давайте, прошу, и послушаем вместе.|Come on, please, and we'll listen together.
+354|Нет, товарищ, брат, ты же видишь, что я, младший повстанец, не смотрю.|No, comrade, can't you see I'm not looking.
+355|Что, всем жалко, что Милутин бросает футбол?|So, is everyone sorry that Milutin is giving up football?|Jel svima žao što Milutin ostavlja fudbal?
+356|Ну не то чтобы мне было всё равно.|Well, it's not as if I don't care.
+357|Да знаю, Якша, но пора.|I know, Jakša, but it's time.
+358|Гусар!|Gusar!
+359|Нам надо думать о будущем.|We have to think about the future.|Mi moramo da razmišljamo o budućnosti.
+360|Дурной знак.|A bad sign.
+361|Что?|What?
+362|Ну это, как оно называется?|Well, that, what's it called?
+363|Крыса на корабле, а женщина на стадионе.|A rat on a ship and a woman at a stadium.
+364|Дурной знак.|A bad sign.
+365|Следим за отличной атакой футболистов «Югославии».|We're watching a splendid attack by the Jugoslavija players.|Pratimo odličnu akciju fudbalera Jugoslavije.
+366|Вот красивая, сейчас, вот удар!|A lovely one, now, here's the shot!
+367|Ооо!|Ooh!
+368|Чуть выше перекладины.|Just over the bar.
+369|Микрофон, коллега, микрофон.|The microphone, colleague, the microphone.
+370|Давайте чуть объективнее, коллега.|A little objectivity, colleague.
+371|Чуть выше перекладины.|Just over the bar.
+372|Итак, я вас веду прямо в небо, под облака.|And so I take you right into the sky, up to the clouds.
+373|Вы присутствуете на первой прямой трансляции спортивного события в стране, и...|You are present at the first live broadcast of a sporting event, and...|Vi prisustvujete prvom prenosu sportskog događaja i...
+374|Поэтому, если будут какие-то трудности, проявите понимание.|So if there are any difficulties, please be understanding.|Zato, ukoliko bude nekih poteškoća, imajte razumevanja.
+375|А я надеюсь, что скоро голкипер БСК решит вернуть мяч в игру.|And I hope the BSK goalkeeper will soon decide to put the ball back into play.|A ja se nadam da će uskoro golman BSK odlučiti da vrati loptu u igru.
+376|Должен признать, что футболистам «Югославии» действительно очень жаль этого шанса.|I must say the Jugoslavija players must really regret that chance.|Moram da priznam da je zaista veliki žal za ovom šansom futbolera Jugoslavije.
+377|Ты в порядке?|Are you all right?|Jesi dobro?
+378|Моша, Моша, гол!|Moša, Moša, goal!
+379|Кто-то играет в футбол, а кто-то голый.|Some people play football and some are naked.
+380|Если кого обороне «Югославии» и надо было опекать, так это Благое.|If there was anyone the Jugoslavija defence had to watch, it was Blagoje.|Ako je o kome trebalo da vodi računa odbrana Jugoslavije, to je o Blagoju.
+381|Эдо, твою мать.|Edo, damn you.
+382|Извините, прошу вас, госпожа Райна, прошу.|I beg your pardon, Mrs Rajna, please.|Izvinite, molim vas, gospođo Rajna, molim.
+383|Какое ещё солнце, барабское, какое.|What sunshine, you rascal, what.
+384|За кого это болеют, кто поймёт?|Who's that for, who can tell?
+385|Немного за короля, немного за отечество, мой Степанович.|A bit for the king and a bit for the country, my dear Stepanović.|Malo za kralja, a malo za otadžbinu, moj Stepanoviću.
+386|Поздравляю.|Congratulations.
+387|Может быть, может быть.|Maybe, maybe.
+388|Давайте, парни, давайте, мы лучше.|Come on, lads, we're better.
+389|Ещё немного соберусь.|Let me get a bit more.
+390|Переборщил.|Overdone it.
+391|«Югославия» снова полностью владеет инициативой и не раз угрожала...|Jugoslavija have fully regained the initiative and have threatened several times...|Jugoslavija ima potpuno ponovo inicijativu i više puta je zapretila...
+392|Это мой папа гол забил?|Did my dad score?|Je li to moj tata dao gol?
+393|Он не забил гол, а отдал пас.|He didn't score, he passed the ball.|Nije dao gol, nego je dodao loptu.
+394|Это, по сути, одно и то же.|That comes to the same thing, surely.
+395|Не одно и то же, но...|It doesn't come to the same, but...
+396|Плод чистой случайности — выбор вашего гардероба.|The choice of your wardrobe is the fruit of pure chance.
+397|Да, да, это прелести прямой трансляции.|Yes, yes, those are the charms of live broadcasting.|Da, da, to su draži živog prenosa.
+398|В данный момент на поле ничего особенного не происходит,|At the moment nothing much is happening on the pitch,|Trenutno se na terenu ništa posebno ne događa,
+399|а переполненные трибуны с нетерпением ждут продолжения встречи.|and the packed stands impatiently await the rest of the encounter.|a prepune tribine sa nestrpljenjem očekuju nastavak ovog susreta.
+400|Надеемся, им будет на что посмотреть.|We hope they'll have something to see.
+401|Добрый вам день, друзья.|Good day to you, friends.
+402|Добрый вам день, друзья.|Good day to you, friends.
+403|Здравствуй, дорогой мой.|Hello, my dear fellow.
+404|Простите, что опоздал, поезд из Загреба на два часа опоздал.|Forgive me for being late, the train from Zagreb was two hours behind.|Oprostite što kasnim, iz Zagreba vlak kasnio dva sata.
+405|Вы не поездом приехали.|You didn't come by train.
+406|И что это такое, братец? «Влак» или «воз»?|And which is it, brother, vlak or voz?
+407|Знаю, господин селектор, то есть избраник, я пошутил, знаю.|I know, Mr Selector, or Izbornik, I was joking, I know.|Znam, gospodine selektore, izborniče, šalio sam se, znam.
+408|Эх, нет у вас, хорватов, чувства юмора.|Ah, you Croats have no sense of humour.|E bre, kako vi Hrvati nemate smisla za humor.
+409|Ты должен увидеть одного малого.|You've got to see one kid.
+410|Сейчас мяч у него.|He's got the ball now.
+411|10 динаров, вдвое, кривоногий.|10 dinars, double, the bandy-legged one.
+412|Сейчас пойдёт влево.|Now he'll go left.
+413|Играй в футбол, ящерка.|Play football, you little lizard.
+414|Боже мой.|My God.
+415|Тётя?|Auntie?
+416|В первый раз.|First time.
+417|Бог тебя видел. Что вы делаете, Ивкович?|God saw you. What are you doing, Ivković?
+418|Ты, Милутинац, гоняй своих коммуняк, а не нас!|You, Milutinac, go after those commies of yours, not us!
+419|Оле, господа, господа! Тише, господа!|Gentlemen, gentlemen! Quiet, gentlemen!
+420|Тише!|Quiet!
+421|Какой позор.|What a disgrace.
+422|Зачем ему это понадобилось?|What did he need that for?|Šta mu je ovo trebalo?
+423|Ивкович!|Ivković!
+424|Браво, судья!|Well done, ref!
+425|Что это, люди? Что эти тираны себе думают?|What's this, people? What do these tyrants think?
+426|Футбол — это цирк, это скандал.|Football's a circus, this is a scandal.|Fudbal je cirkus, ovo je skandal.
+427|Не надо, коллеги, держитесь.|Don't, colleagues, contain yourselves.
+428|Макаранич и Панивкович — это не кто попало.|Makah and Panivković are not just anybody.
+429|Что?|What?
+430|Поспешное решение судьи|A hasty decision by the referee|Ishitrena odluka sudije
+431|привело к тому, что команда «Югославии»|has led to the Jugoslavija team|dovela je do toga da je ekipa Jugoslavije
+432|ослаблена, и это на славу|being weakened,
+433|в этой встрече, где всё ещё ведут 1:0.|in this encounter, where the score is still 1–0.
+434|Ну да, ловкач.|Oh yes, very clever.
+435|А?|Eh?
+436|Ничего, ничего.|Nothing, nothing.
+437|Чудо будет, если. Чудо будет, если.|It'll be a wonder if. It'll be a wonder if.
+438|Чудо будет, если его найдём.|It'll be a wonder if we find him.
+439|Бошко нашёл его на улице.|Boško found him in the street.
+440|Бошко, коллега мой дорогой.|Boško, my dear colleague.
+441|Чтоб тебя бог любил.|God love you.
+442|Спасибо. Спасибо, Анте.|Thank you. Thank you, Ante.
+443|То, что вы мне говорите, для меня большой комплимент.|What you're telling me is a great compliment.|To što mi vi kažete za mene je veliki kompliment.
+444|Знаете, как меня зовут, Данстер?|You know what they call me? Dunster.
+445|Данстер, ты Данстер.|Dunster, you're a Dunster.
+446|Знаешь, как зовут меня в Загребе?|Do you know what they call me in Zagreb?|Znaš kako mene zovu u Zagrebu?
+447|Как?|What?
+448|Анте-педик.|Ante the queer.
+449|Но это должно быть дополнительным стимулом.|But that should be an extra incentive.
+450|Бог дал тебе самое важное для тренера, чтобы распознать талант.|God gave you what matters most in a coach, an eye for talent.
+451|Найти на улице такой алмаз.|To find such a gem in the street.
+452|Поздравляю, ей-богу, ещё по одной.|Congratulations, honestly, another round.|Čestitam ti, Boga mi, još jedan po toči.
+453|Спасибо.|Thank you.
+454|Хорош наш сосед, лучше Моши.|Our neighbour's good, better than Moša.
+455|Хорош, хорош.|He's good, he's good.
+456|Да, но Моша есть Моша.|Yes, but Moša is Moša.
+457|А что и куда?|So what's what?
+458|Твоя очередь.|It's yours.
+459|Будет играть за тебя, Милутин.|He'll play for you, Milutin.
+460|Извините, ребята, что вам сказать.|Sorry, lads, what can I say.
+461|Кому-то повезло.|Someone's had a bit of luck.
+462|А мне и неплохо.|It's not bad for me.
+463|Пдакович с начальником Ватина.|Pandaković with the Vatin chief.
+464|Приятно познакомиться.|Pleased to meet you.
+465|И мне приятно.|Pleased to meet you too.
+466|Рад, что вы пришли посмотреть на этих наших футболистов,|I'm glad you came to see these footballers of ours,|Drago mi je što ste došli da pogledate ove naše fudbalere,
+467|только вы всё пихаете своих «ногометашей» в сборную.|only you keep shoving your nogometaši into the national team.|samo te vaše nogometaše trpate u reprezentaciju.
+468|Позвольте, начальник, я избраник, я селектор.|Excuse me, chief, I'm the izbornik, I'm the selector.
+469|Меня политика не интересует.|Politics doesn't interest me.
+470|Разумно, приветствую, господин Пандакович.|Wise, my compliments, Mr Pandaković.
+471|Напротив, в этой, как бы сказать, деликатной ситуации|On the contrary, in this, how shall I put it, delicate situation
+472|сохранить сборную.|we must preserve the national team.
+473|А вы о бойкоте хорватских клубов говорите, да?|And you're talking about the boycott by the Croatian clubs, are you?
+474|Я кое-что об этом слышал.|I've heard something about that.
+475|Андреевич, а почему бы вам не зайти как-нибудь после обеда, чтобы решить эту проблему.|Andrejević, why don't you drop by one afternoon so we can solve this problem.|Andrejeviću, a što vi lepo ne dođete jedno popodne da rešimo taj problem.
+476|Попробуем сами. В любом случае спасибо.|We'll try ourselves. Thank you anyway.
+477|Угощайся.|Be my guest.
+478|Богдан, покажешь мне, где этот матч?|Bogdan, will you show me where the match is?
+479|Ну ладно, Ивкович, ну ладно.|Come on, Ivković, come on.
+480|Что?|What?
+481|Да он тебя спровоцировал, гад.|He provoked you, the swine.
+482|Уф, подвёл ты нас под красную.|Oof, you've landed us a red card.
+483|Вот как сделаем.|Here's what we'll do.
+484|Лубурич, Арсениевич, держи Лубурича покрепче.|Luburić, Arsenijević, mark Luburić tighter.
+485|Он от тебя раз десять убежал, не меньше.|He's got away from you ten times at least.|Deset puta ti je najmanje pobegao.
+486|Десять раз.|Ten times.
+487|Давайте, люди, молодцы.|Come on, folks, you've been good.
+488|Молодцы.|You've been good.
+489|Если победим, пойдём на «Хайдук» и «Граджански».|If we win, we take on Hajduk and Građanski.
+490|Давай, Лубурич.|Come on, Luburić.
+491|А эти, что тебя десять раз обошли.|And as for him getting past you ten times.
+492|Будем чемпионами страны, если только этот мундиаль.|We'll be national champions, unless that World Cup.
+493|Давайте же.|Come on now.
+494|Только осторожно, без наскоков.|Just careful, no rushing in.|Samo pazi, oprezno, bez zaletanja.
+495|Давайте, люди.|Come on, folks.
+496|Без наскоков.|No rushing in.
+497|Шеф, ты подписал вексель?|Boss, have you signed the note?
+498|За гол.|For a goal.
+499|Бедняги.|Poor things.
+500|Давай, отвези туда.|Go on, tie it up over there.
+501|Тирнанич, ты останься.|Tirnanić, you stay.|Tirnaniću, ti ostani.
+502|Не волнуйтесь, господин Андреевич, вколотим им ещё две штуки.|Don't worry, Mr Andrejević, we'll stick two more on them.
+503|Хотя бы.|At least.
+504|То, что ты сделал Милутинцу, показало, что ты уже большой футболист,|What you did to Milutinac showed you're already a great footballer,|To što si uradio Milutincu svedoči da si već veliki fudbaler,
+505|но ты ещё не большой человек.|but you're not yet a great man.|ali nisi veliki čovek.
+506|А иногда только это и считается, сынок.|And sometimes that's all that counts, son.
+507|Давай, иди играй в футбол.|Go on, go and play football.|Ajde, idi, igraj fudbal.
+508|И запомни: это рыцарская игра.|And remember, it's a chivalrous game.|I zapamti da je to viteška igra.
+509|Закрой дверь.|Shut the door.|Zatvori vrata.
+510|Позор, что ты целуешь, молодого парня, старая, девка.|Shameful, kissing a young lad, an old woman like you.
+511|Или, малой, что это ты делаешь?|Or, kid, what are you doing?
+512|Проваливай, проваливай, не стану я тут за тебя отвечать.|Clear off, clear off, I'm not answering for you here.
+513|Отруби ток, а то...|Cut the current, or...
+514|Иди, а то я.|Go, or I will.
+515|Уважаемые слушатели, добрый день.|Dear listeners, good afternoon.
+516|Вот мы под древними стенами Белградской крепости,|Here we are beneath the ancient walls of Belgrade Fortress,
+517|которая за своё долгое существование, уверен, помнит|which in its long existence surely remembers
+518|и приход римских легионов...|the arrival of the Roman legions...
+519|Ты откуда взялся, человече?|Where have you popped up from, man?
+520|Гуннов, аваров, мавров, готов, а ей-богу, и вестготов.|The Huns, Avars, Moors, Goths and, by God, the Visigoths.
+521|Спасибо, спасибо.|Thank you, thank you.
+522|Всё дошло до гола моего сына.|It all came down to my son's goal.|Sve je došlo do gola mog sina.
+523|Мир окончательно сошёл с ума.|The world has gone completely mad.|Svet je načisto poludeo.
+524|Спасибо, спасибо.|Thank you, thank you.
+525|Спасибо, спасибо.|Thank you, thank you.
+526|Спасибо.|Thank you.
+527|Спасибо, спасибо.|Thank you, thank you.
+528|Спасибо, спасибо.|Thank you, thank you.
+529|Спасибо.|Thank you.
+530|Спасибо, спасибо.|Thank you, thank you.
+531|Спасибо, спасибо.|Thank you, thank you.
+532|Спасибо, спасибо.|Thank you, thank you.
+533|Ешь его.|Get him.
+534|Не знаю, было ли слышно.|I don't know if that came through.|Ne znam je li se čulo.
+535|Что?|What?
+536|Ведём один — ноль.|We're one–nil up.|Vodimo jedan nula.
+537|Из офсайда.|From offside.|Iz ofsajda.
+538|Вот это мой Тирнанич.|That's my Tirnanić.|Sad se moj Tirnanić.
+539|Соседка, вы откуда тут?|Neighbour, where have you come from?|Komšinice, otkud vi?
+540|Только не говори моему балбесу, что я здесь.|Only don't tell that oaf of mine I'm here.|Ali nemoj onom mom mamlazu reći da sam ovde.
+541|Прошу тебя.|Please.
+542|Не беспокоюсь. Он у меня заговорит.|I'm not worried. I won't say a thing.|Ne brini.
+543|Чтоб этот «Телефункен».|Damn that Telefunken.
+544|А играет хорошо.|He plays well, though.
+545|Э, портного из него никогда не выйдет.|Well, he'll never make a tailor.
+546|Умелый.|Skilful.
+547|Да.|Yes.
+548|И Ода.|And Oda.
+549|Ода?|Oda?
+550|Опозорил и себя, и её.|I've disgraced myself and her.|Obrukah i sebe i nju.
+551|Эй, Милутинац, хочешь быть доктором, мужем, менять мир.|Hey, Milutinac, you want to be a doctor, a husband, to change the world.|Ej, Milutinac, hoćeš da budeš doktor, muž, da menjaš svet.
+552|Всё это тебе ни к чему, если ты дурак.|None of it's any use if you're stupid.
+553|Да посмотри на меня.|Just look at me.
+554|Я тоже дурак.|I'm stupid too.
+555|Да ещё и голкипер.|And a goalkeeper on top of it.
+556|Лучший друг футболиста.|A footballer's best friend.
+557|Посмотри, как играют.|Look how they're playing.|Pogledaj kako igraju.
+558|Играют за тебя.|They're playing for you.|Igraju za tebe.
+559|Пошли!|Come on!
+560|И если в первой половине встречи лучи солнца своим теплом|And if in the first half of the match the sun's rays with their warmth|I dok su u prvom delu susreta sunčevi zraci svojom toplinom
+561|будили прекраснейшие чувства в человеке, то теперь краски неба стали как-то приглушены, а стужа, которую ветер несёт с Дуная...|awoke the finest feelings in man, now the colours of the sky have grown somehow dim, and the chill the wind brings from the Danube...|budili najlepša čuvstva u čoveku, sada su boje neba postale nekako zagasite, a studen koju nam vetar donosi sa Dunava...
+562|Какая стужа, это же не прогноз погоды, дай мне мяч в игре!|What chill, this isn't a weather forecast, give me the play!|Ma kakva studen, pa nije vremenska prognoza!
+563|Стужа, которую несёт нам кошава с Дуная, всем нам потихоньку пробирает кости.|The chill the košava brings us from the Danube is slowly getting into all our bones.|Studen koju nam košava donosi sa Dunava nam svima polako ulazi u kosti.
+564|Коллега Костудич, дайте мне комментировать, идите вы к такой-то матери.|Colleague Kostudić, let me commentate, and go to hell.|Kolega Kostudiću, pustite me da prenosim, nosite se u tri lepe materine.
+565|Хорошо.|All right.
+566|Когда в своё время в Сенеке...|When once upon a time Seneca...
+567|Да подвинься ты, человек.|Move over, man.
+568|Подвинься.|Move over.
+569|Придётся мне бросить курить.|I'll have to give up smoking.|Moraću da ostavim duvan.
+570|Я же тебе говорил, завтрак — самое важное.|I told you, breakfast is the most important.|Rekao sam ti, čoveče, doručak je najbitniji.
+571|Ещё немного до конца, давай, держись.|Just a bit to go, come on, hang on.|Još malo do kraja, hajde, izdrži.
+572|Господин, если позволите, господин.|Sir, if I may, sir.
+573|Я тебе могу переломать все кости, ещё немного.|I could break every bone in your body, just a bit more.
+574|Давай, утри слезу, бедняга.|Come on, wipe your tears, you poor thing.
+575|Сынок, погибель.|Son, it's a disaster.
+576|Что это, судья, ты защищаешь этот цирк?|What's this, ref, are you protecting this circus?
+577|Без комментариев, попрошу.|No comments, if you please.
+578|Что ты мне, босяк?|What are you to me, you ruffian?
+579|Хочешь, я тебя потом обратно на Шар-планину отправлю?|Want me to send you back to the Šar mountains afterwards?|Hoćeš da te posle pošaljem nazad na Šar-planinu?
+580|Господа, господа, не будем ссориться.|Gentlemen, gentlemen, let's not quarrel.
+581|Спасибо, сосед, не знаю, радоваться мне или плакать.|Thank you, neighbour, I don't know whether to laugh or cry.
+582|Он всегда был грустным мальчиком, с тех пор как погиб его отец.|He was always a sad boy, ever since his father was killed.
+583|А посмотри на него теперь.|And look at him now.
+584|Э, когда этот наш не умеет ловить.|Well, when this one of ours can't keep goal.
+585|Райна, хорошо, Райна, хорошо.|Rajna, good, Rajna, good.
+586|Этак, господин, вы чуть не убили величайшего сербского писателя.|Like that, sir, you nearly killed the greatest Serbian writer.|Ovako, gospodine, umalo da ubijete najvećeg srpskog pisca.
+587|Что, неужто ты Негош?|What, are you Njegoš?|Što, da nisi Njegoš?
+588|Не Негош, Црнянский это был.|Not Njegoš, it was Crnjanski.|Nije Njegoš, Crnjanski je bio.
+589|А что ты пишешь, раз не Негош?|So what are you writing if you're not Njegoš?|A što pišeš kad nisi Njegoš?
+590|Да не пишу, смотрю футбол.|I'm not writing, I'm watching football.|Pa ne pišem, gledam fudbal.
+591|О, это умно.|Oh, that's clever.
+592|А за кого болеешь?|And who do you support?|A za koga navijaš?
+593|За «Югославию».|Jugoslavija.
+594|Да,|Yes,
+595|видно, что ты не Негош.|it shows you're not Njegoš.|vidi se da nisi Njegoš.
+596|Как говаривал самый популярный англичанин из всех британцев,|As the most popular Englishman of all Britons,
+597|премудрый Уильям Шекспир,|the most wise William Shakespeare,
+598|в своё время, что весь мир — театр.|once used to say, all the world is a stage.|znao je svojevremeno reći kako je čitav svet jedno pozorište.
+599|Так я бы сегодня осмелился сказать, что весь мир — одна большая футбольная арена.|So today I would dare to say that all the world is one great football arena.|Ja bih se danas usudio reći kako je čitav svet jedna velika fudbalska arena.
+600|Итак, БСК — «Югославия», один — ноль.|So, BSK and Jugoslavija, one–nil.|Dakle, BSK, Jugoslavija, jedan nula.
+601|С вами были Вили и Моё Маленькос, Бора Йованович и мой коллега|With you were Vili and Moje Malenkos, Bora Jovanović and my colleague
+602|Джордже Костудич.|Đorđe Kostudić.
+603|Всего доброго и до новых встреч.|Goodbye and until next time.
+604|Эх, Джоко. Поздравляю.|Well, Đoko. Congratulations.
+605|Величественная победа БСК.|A magnificent victory for BSK.
+606|Что за победа с этим судьёй?|What sort of victory is it with that referee?
+607|За всё я крайний.|I'm to blame for everything.|Za sve sam ja kriv.
+608|Да нам всё равно, Милутинац.|We don't care, Milutinac.|Ma boli nas briga, Milutinac.
+609|Ты вот так бросаешь футбол,|You give up football just like that,
+610|а я играю в «Курчевом соколе».|and I'm left playing for some rubbish Sokol.
+611|Да бросьте, хорваты.|Come off it, Croats.
+612|А что они, так вот, лучше нас?|What, are they better than us just like that?
+613|Но мне жаль,|But I'm sorry,
+614|говорят, что эти южноамериканки,|they say those South American women,
+615|как это называется, живой огонь.|what's it called, are pure fire.
+616|Я правда прошу прощения, господин.|I really do beg your pardon, sir.|Ja se stvarno izvinjavam, gospodine.
+617|Да, да, а что, почему, парень?|Yes, yes, and why not, man?
+618|Пусть вспомнят о молодости.|Let them think of their youth.
+619|Только бы не обернулось против его величества.|As long as it doesn't turn against His Majesty.|Samo nek se ne okrene protiv njegovog veličanstva.
+620|Это моя единственная забота.|That's my only concern.
+621|Этот маленький новенький.|This new little one.
+622|Жаль.|Pity.
+623|Тирке, отлично.|Tirke, excellent.
+624|Жаль.|Pity.
+625|Господин селектор, простите, господин избраник.|Mr Selector, forgive me, Mr Izbornik.
+626|Так и говорите, да?|That's how you say it, is it?
+627|Всегда есть какой-то выбор. Слава это или красивая голова, так?|There's always some choice. Fame or a pretty head, right?
+628|Всё-таки чувство юмора — жестокая вещь.|Humour really is a cruel thing.
+629|Ты над кем это издеваешься, Лубурич, кого ты будешь дразнить?|Who are you messing with, Luburić?|Koga zajebavaš, Luburiću?
+630|Не суйся, малой, сейчас увидишь, как это делается.|Don't butt in, kid, now you'll see how it's done.|Ne mešaj se, mali, sad ćeš da vidiš kako se to radi.
+631|Обгадился, обгадился, эх, муж...|He's botched it, botched it, oh, what a man...
+632|Дора, нет, вот именно так.|Dora, no, just like this.
+633|Чтоб тебя, будто я три смены отработал, а не в футбол играл.|Damn, it's as if I'd worked three shifts instead of playing football.|Jebo ti ovo, kao da sam radio tri smene, a ne igrao fudbal.
+634|Ой, сегодня ночью третья смена.|Oh no, third shift tonight.
+635|Что мне делают?|What are they doing to me?
+636|Да ладно, пойдёт.|Ah, it'll do.
+637|Ещё болтай об этом чемпионате мира.|Go on blathering about that World Cup.
+638|Пусть эти из правления едут и играют, если им охота.|Let the board go and play if they feel like it.|Nek idu ovi iz uprave, pa nek igraju ako im se igra.
+639|Где тот чемпионат для рабочего класса?|Where's that championship for the working class?
+640|Морочат нам голову.|They're fooling us.
+641|Вот именно.|Exactly.
+642|А Гусара я лично отправлю в эту Латинскую Америку.|And I'll personally ship Gusar off to that Latin America.|Pa Gusara ću ja lično da pošaljem u tu Latinsku Ameriku.
+643|Будьте здоровы.|Cheers.
+644|Ребята, в понедельник тренировка в 12.|Lads, training on Monday at 12.|Momci, ponedeljak trening u 12.
+645|Ну ладно это, люди.|All right then, folks.
+646|Жаль, что мы не поедем в этот Монтевидео.|A shame we're not going to that Montevideo.
+647|Я слышал, что южноамериканки...|I've heard that South American women...
+648|Что? Что ты слышал?|What? What have you heard?
+649|Ну что? Немного того.|Well, what? A bit of that.
+650|А-а!|Ooh!
+651|Зачем нам это, когда у нас есть лекарство?|What do we need that for when we've got the remedy?
+652|Это тебе.|This is for you.
+653|Что это?|What is it?
+654|Письмо.|A letter.
+655|Не счёт какой-нибудь?|Not some bill?
+656|Нет, любовное письмо.|No, a love letter.
+657|А, любовное письмо?|Oh, a love letter?
+658|Не пахнет.|It doesn't smell.|Ne miriše.
+659|Обычно внутрь вроде как духи кладут.|Usually they put some perfume inside.|Obično stave kao parfem unutra.
+660|От кого?|Who's it from?
+661|От хозяина Райко. Он держит кафану внизу у нас в квартале.|From Mr Rajko. He runs a kafana down in our neighbourhood.|Od gazda Rajka. Drži kafanu dole kod nas u kraju.
+662|Хозяин Райко пишет мне любовное письмо.|Mr Rajko is writing me a love letter.|Gazda Rajko mi piše ljubavno pismo.
+663|Вообще-то его родственница.|Actually, his relative.
+664|Какая она?|What's she like?
+665|Хорошая.|She's nice.
+666|Хорошая.|Nice.
+667|Вот и хорошо.|That's good then.
+668|Недавно приехала в Белград.|She came to Belgrade recently.|Skoro je došla u Beograd.
+669|И уже влюбилась.|And she's already in love.
+670|Белград — это чудо.|Belgrade is a marvel.
+671|Ну не знаю, влюбилась ли.|Well, I don't know if she's in love.
+672|Вот тебе письмо, прочитай.|Here's the letter, read it.
+673|Прочту, может, попозже.|I will, maybe later.
+674|Что?|What?
+675|Пойдёшь в кафану вечером к хозяину Райко?|Will you come to Rajko's kafana tonight?|Hoćeš u kafanu večeras kod gazda Rajka?
+676|Не могу, извини.|I can't, sorry.
+677|У меня уже кое-что назначено.|I've already got something arranged.
+678|Прогуляешь до зари, веди моих ребят.|You'll be carousing till dawn, take my lads.
+679|Я бы хотел, да не выйдет.|I'd like to, but it's no good.
+680|Доведут меня женщины.|Women will be the death of me.|Doći će mi žene glave.
+681|Может, загляну попозже.|Maybe I'll drop in later.|Možda svratim kasnije.
+682|Ты был сегодня хорош.|You were good today.|Bio si dobar danas.
+683|Пока вам.|Bye, all.
+684|Пока, Моша.|Bye, Moša.
+685|Спасибо,|Thanks,
+686|Моша.|Moša.
+687|Спасибо, спасибо.|Thank you, thank you.
+688|Спасибо, спасибо.|Thank you, thank you.
+689|Вы же|You
+690|победили!|won!
+691|Глядишь, кровь кипит, когда побеждаете.|The blood's up when you win.
+692|Да это ещё что. Видела бы ты остальных.|That's nothing. You should see the others.
+693|Вот тебе немного, чтобы расслабиться.|Here's a little something to help you relax.
+694|Что это?|What's this?
+695|Какое-то любовное письмо. Какая-то поклонница.|Some love letter. Some admirer.
+696|Ты уже привык.|You're used to it.|Navikao si.
+697|А я и не догадывалась.|And I never suspected.|A nisam ni slutila.
+698|Где твоя машина?|Where's your car?
+699|Отвези меня, убьёшь...|Take me, you'll be the death of me...
+700|А что дают?|What's showing?
+701|«Грешница без греха». Наш фильм.|A Sinner Without Sin. One of ours.|Grešnica bez greha. Naš film.
+702|Не знаю, как это возможно без греха, но, может, чему-то и научусь.|I don't know how that's possible without sin, but maybe I'll learn something.
+703|Убери руки.|Hands down.
+704|Загорайся, лишь бы не было тесно.|Get fired up, just so long as it isn't tight.
+705|Что, ты бы ещё добавил?|What, you'd like more?
+706|Ну, если можно.|Well, if possible.
+707|Через три дня будет в программе.|It'll be on the programme in three days.
+708|Э, вы слышали про этих девушек в Уругвае?|Hey, have you heard about those girls in Uruguay?|E, jeste li čuli za te devojke u Urugvaju?
+709|Что с ними?|What about them?
+710|Знаете, какие они.|You know what they're like.
+711|Живой огонь.|Pure fire.
+712|Слышал.|I've heard.
+713|Но знаю, что наши и красивее, и лучше.|But I know ours are prettier and better.
+714|А, подлость это.|Ah, that's mean.
+715|Спокойной ночи.|Good night.|Laku noć.
+716|Спокойной ночи, Тирке.|Good night, Tirke.|Laku noć, Tirke.
+717|Но это, когда произносишь,|But when you say it,
+718|Монтевидео звучит как-то...|Montevideo sounds somehow...
+719|Так прошло и дерби.|And so the derby passed too.
+720|Монтевидео.|Montevideo.
+721|Одни радуются, другие плачут,|Some rejoice, others weep,|Jedni se raduju, drugi plaču
+722|и в основном все напиваются.|and mostly everyone gets drunk.
+723|Кто от счастья, кто от горя.|Some from happiness, some from grief.
+724|Нас ждало ещё много побед|Many more victories awaited us,
+725|и ещё больше поражений.|and even more defeats.
+726|Ждал нас и этот Монтевидео.|And that Montevideo awaited us too.
+727|А мы не знали даже, что это такое,|Though we didn't even know what it was,
+728|нигде.|anywhere.
+729|Не знали даже, существует ли он.|We didn't even know if it existed.
+730|-|-
+731|-|-

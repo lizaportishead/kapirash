@@ -840,6 +840,22 @@ const _builtInVideos = <Video>[
     level: 'B2',
     duration: '1:20:09',
   ),
+  Video(
+    id: 'mquIKe5rvYk',
+    title: 'Montevideo, Bog te video! | Epizoda 2',
+    channel: 'RTS TV serije',
+    topic: 'Сериалы',
+    level: 'B2',
+    duration: '50:18',
+  ),
+  Video(
+    id: 'hPHZgGxNSbo',
+    title: 'Montevideo, Bog te video! | Epizoda 3',
+    channel: 'RTS TV serije',
+    topic: 'Сериалы',
+    level: 'B2',
+    duration: '49:07',
+  ),
 ];
 
 const _naPosla = 'https://d3ctxlq1ktw2nl.cloudfront.net/staging';
